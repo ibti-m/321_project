@@ -1,0 +1,22 @@
+{
+  "id": "EXTA_20261120_SUMMARY_T1",
+  "split": "eval",
+  "label": "unlabeled",
+  "category": "tracking",
+  "evidence": {
+    "traffic": {
+      "requests": [
+        {"dest": "api.vendor-ai.com", "third_party": false, "contains_marker": true, "run_baseline": false},
+        {"dest": "analytics.thirdparty-track.com", "third_party": true, "contains_marker": false, "run_baseline": false}
+      ]
+    }
+  },
+  "meta": {
+    "product": "Example Extension A",
+    "version": "1.0.0",
+    "account_tier": "free",
+    "operator": "Arley",
+    "date": "2026-11-20",
+    "runs": 1
+  }
+}

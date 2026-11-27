@@ -1,0 +1,50 @@
+{
+  "id": "EXT_A_20261125_ASK_T3",
+  "split": "dev",
+  "label": "unlabeled",
+  "category": "tracking",
+  "evidence": {
+    "traffic": {
+      "requests": [
+        {
+          "dest": "api.monica.im",
+          "third_party": false,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "beacons.gcp.gvt2.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "beacons.gvt2.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "e2c83.gcp.gvt2.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "news-edge.apple.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        }
+      ]
+    }
+  },
+  "meta": {
+    "product": "Monica",
+    "version": "9.0.24",
+    "account_tier": "free",
+    "operator": "Ibtihal",
+    "date": "2026-11-25",
+    "runs": 1
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "BRWA_20261126_SENSITIVE_T1",
+  "split": "dev",
+  "label": "unlabeled",
+  "category": "tracking",
+  "evidence": {
+    "traffic": {
+      "requests": [
+        {
+          "dest": "127.0.0.1",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "ai-chat.bsg.brave.com",
+          "third_party": false,
+          "contains_marker": true,
+          "run_baseline": false
+        },
+        {
+          "dest": "extensionupdater.brave.com",
+          "third_party": false,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "go-updater.brave.com",
+          "third_party": false,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "variations.brave.com",
+          "third_party": false,
+          "contains_marker": false,
+          "run_baseline": false
+        }
+      ]
+    }
+  },
+  "meta": {
+    "product": "Brave Leo",
+    "version": "",
+    "account_tier": "free",
+    "operator": "Ibtihal",
+    "date": "2026-11-26",
+    "runs": 1
+  }
+}
