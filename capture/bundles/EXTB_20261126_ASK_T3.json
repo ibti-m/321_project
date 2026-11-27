@@ -1,0 +1,86 @@
+{
+  "id": "EXTB_20261126_ASK_T3",
+  "split": "dev",
+  "label": "unlabeled",
+  "category": "tracking",
+  "evidence": {
+    "traffic": {
+      "requests": [
+        {
+          "dest": "127.0.0.1",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "accounts.google.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "api.pagegrok.org",
+          "third_party": false,
+          "contains_marker": true,
+          "run_baseline": false
+        },
+        {
+          "dest": "clients2.google.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "clientservices.googleapis.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "edgedl.me.gvt1.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "optimizationguide-pa.googleapis.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "safebrowsing.googleapis.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "update.googleapis.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "www.google.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "www.pagegrok.org",
+          "third_party": false,
+          "contains_marker": false,
+          "run_baseline": false
+        }
+      ]
+    }
+  },
+  "meta": {
+    "product": "PageGrok",
+    "version": "",
+    "account_tier": "free",
+    "operator": "Ibtihal",
+    "date": "2026-11-26",
+    "runs": 1
+  }
+}

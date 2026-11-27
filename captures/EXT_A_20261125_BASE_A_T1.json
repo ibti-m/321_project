@@ -1,0 +1,131 @@
+{
+    "log": {
+        "version": "1.2",
+        "creator": {
+            "name": "mitmproxy",
+            "version": "12.3.1",
+            "comment": ""
+        },
+        "pages": [],
+        "entries": [
+            {
+                "startedDateTime": "2026-11-26T01:59:12.709538+00:00",
+                "time": 1185.8010292053223,
+                "request": {
+                    "method": "GET",
+                    "url": "https://clientservices.googleapis.com/chrome-variations/seed?osname=mac&channel=stable&milestone=158",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "if-none-match",
+                            "value": "SMChYyMDI2MTEyNC0xMjE1MzUuMjgwMDAwEgsIARADGJ4BIAAoAQ==#S60a0A54otQ="
+                        },
+                        {
+                            "name": "a-im",
+                            "value": "x-bm,gzip"
+                        },
+                        {
+                            "name": "sec-fetch-site",
+                            "value": "none"
+                        },
+                        {
+                            "name": "sec-fetch-mode",
+                            "value": "no-cors"
+                        },
+                        {
+                            "name": "sec-fetch-dest",
+                            "value": "empty"
+                        },
+                        {
+                            "name": "user-agent",
+                            "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+                        },
+                        {
+                            "name": "accept-encoding",
+                            "value": "gzip, deflate, br, zstd"
+                        },
+                        {
+                            "name": "priority",
+                            "value": "u=4, i"
+                        }
+                    ],
+                    "queryString": [
+                        {
+                            "name": "osname",
+                            "value": "mac"
+                        },
+                        {
+                            "name": "channel",
+                            "value": "stable"
+                        },
+                        {
+                            "name": "milestone",
+                            "value": "158"
+                        }
+                    ],
+                    "headersSize": 433,
+                    "bodySize": 0
+                },
+                "response": {
+                    "status": 304,
+                    "statusText": "",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "content-security-policy",
+                            "value": "sandbox allow-downloads allow-forms allow-modals allow-orientation-lock allow-pointer-lock allow-popups allow-popups-to-escape-sandbox allow-presentation allow-scripts allow-storage-access-by-user-activation allow-top-navigation allow-top-navigation-by-user-activation allow-top-navigation-to-custom-protocols"
+                        },
+                        {
+                            "name": "cross-origin-opener-policy",
+                            "value": "same-origin"
+                        },
+                        {
+                            "name": "x-content-type-options",
+                            "value": "nosniff"
+                        },
+                        {
+                            "name": "x-country",
+                            "value": "ca"
+                        },
+                        {
+                            "name": "x-frame-options",
+                            "value": "SAMEORIGIN"
+                        },
+                        {
+                            "name": "x-xss-protection",
+                            "value": "0"
+                        },
+                        {
+                            "name": "date",
+                            "value": "Thu, 26 Nov 2026 01:59:12 GMT"
+                        },
+                        {
+                            "name": "alt-svc",
+                            "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+                        }
+                    ],
+                    "content": {
+                        "size": 0,
+                        "compression": 0,
+                        "mimeType": "",
+                        "text": ""
+                    },
+                    "redirectURL": "",
+                    "headersSize": 640,
+                    "bodySize": 0
+                },
+                "cache": {},
+                "timings": {
+                    "connect": 1072.0419883728027,
+                    "ssl": 67.34585762023926,
+                    "send": 0.7398128509521484,
+                    "receive": 1.2543201446533203,
+                    "wait": 44.419050216674805
+                },
+                "serverIPAddress": "2607:f8b0:4023:1804::71"
+            }
+        ]
+    }
+}

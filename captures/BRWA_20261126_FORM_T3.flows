@@ -1,0 +1,1426 @@
+8369:9:websocket;0:~8:response;860:6:reason;0:,11:status_code;3:304#13:timestamp_end;18:1795739982.5443578^15:timestamp_start;17:1795739982.543434^8:trailers;0:~7:content;0:,7:headers;679:20:6:server,8:AmazonS3,]50:13:last-modified,29:Wed, 25 Nov 2026 02:32:27 GMT,]41:28:x-amz-server-side-encryption,6:AES256,]56:16:x-amz-version-id,32:xsdgUOcZP2x0gpm_K0LY.3GbODRk9_kI,]17:9:x-country,2:ca,]12:2:im,4:gzip,]120:16:x-seed-signature,96:MEUCIQDfl8sVoB86pUvVbZeojLooUu0rzCRxkFqja6TgNlenCgIgUE1bT0Q8FPHSH4E2KjsH0ukwl1yRrJ82GjF9Novp/0o=,]40:4:date,29:Fri, 27 Nov 2026 00:39:42 GMT,]43:4:etag,32:e1bd4f2f22fad8c6bb4e157d099426c0,]74:3:via,64:1.1 1469d4976bc2a36b5840519c9e3dbad6.cloudfront.net (CloudFront),]14:3:age,5:79624,]33:7:x-cache,19:Hit from cloudfront,]27:12:x-amz-cf-pop,8:YTO50-P1,]75:11:x-amz-cf-id,56:TwdV2a8ihXU_zu0odlqTureJICtQO1XZ3hsFT0kB-d_dPJLh4nra3w==,]]12:http_version;8:HTTP/2.0,}7:request;793:4:path;45:/seed?osname=mac&channel=stable&milestone=158,9:authority;20:variations.brave.com,6:scheme;5:https,6:method;3:GET,4:port;3:443#4:host;20:variations.brave.com;13:timestamp_end;18:1795739982.5233312^15:timestamp_start;17:1795739982.521373^8:trailers;0:~7:content;0:,7:headers;477:53:13:if-none-match,32:e1bd4f2f22fad8c6bb4e157d099426c0,]19:4:a-im,9:x-bm,gzip,]28:14:x-seed-key-ids,7:1,2,3,0,]55:15:braveservicekey,32:qztbjzBqJueQZLFkwTTJrieu8Vw3789u,]25:14:sec-fetch-site,4:none,]28:14:sec-fetch-mode,7:no-cors,]26:14:sec-fetch-dest,5:empty,]136:10:user-agent,117:Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36,]46:15:accept-encoding,23:gzip, deflate, br, zstd,]20:8:priority,6:u=4, i,]]12:http_version;8:HTTP/2.0,}6:backup;0:~17:timestamp_created;17:1795739982.521952^7:comment;0:;8:metadata;0:}6:marked;0:;9:is_replay;0:~11:intercepted;5:false!11:server_conn;5927:3:via;0:~19:timestamp_tcp_setup;17:1795739982.408639^7:address;30:20:variations.brave.com;3:443#]19:timestamp_tls_setup;16:1795739982.47539^13:timestamp_end;0:~15:timestamp_start;18:1795739982.3901582^3:sni;20:variations.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_128_GCM_SHA256;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;5304:2065:-----BEGIN CERTIFICATE-----
+MIIFyTCCBLGgAwIBAgIQDl7/GguV63EaBDFtglwifzANBgkqhkiG9w0BAQsFADA8
+MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRwwGgYDVQQDExNBbWF6b24g
+UlNBIDIwNDggTTA0MB4XDTI2MDgxODAwMDAwMFoXDTI3MDMwMzIzNTk1OVowHzEd
+MBsGA1UEAxMUdmFyaWF0aW9ucy5icmF2ZS5jb20wggEiMA0GCSqGSIb3DQEBAQUA
+A4IBDwAwggEKAoIBAQDBiXACdb2x5t/G0oB7zmcd9TfU1iNUDOodm8pNSlv8c26c
+OhrXDO+U7AfQs2VD7MLH7YO5rRESJg5qPDw6jqLxbAfSM0KSY7FhZwRhIm0CQXY6
+SmniORJAvtnLI3lKoKJFr3ahv/i0gamSqgsK48PGNC6O630ihKYUxWVVkRdUwVGx
+BsfpDv5ce1yPUzDJn7VvALbczr9yWEm0WZflSVOTVqpGBqMRoetQohv3QOqlhh1d
+OKuzxL2XEBWDUWO7UYuB0K9ajtnM2ykEimJ0mQWg3d7on45dBovBRt7JGFSsdPNN
+6AAcxPdRs6XwEP0GRxRzfhhSOdibt0f3fqzz41dvAgMBAAGjggLiMIIC3jAfBgNV
+HSMEGDAWgBQfUpJhVoJUf4Fm2B09CqoyXIfdCDAdBgNVHQ4EFgQU8+gNUwuuE/LI
+Jf17j0k3JQSuVo4wHwYDVR0RBBgwFoIUdmFyaWF0aW9ucy5icmF2ZS5jb20wEwYD
+VR0gBAwwCjAIBgZngQwBAgEwDgYDVR0PAQH/BAQDAgWgMBMGA1UdJQQMMAoGCCsG
+AQUFBwMBMDsGA1UdHwQ0MDIwMKAuoCyGKmh0dHA6Ly9jcmwucjJtMDQuYW1hem9u
+dHJ1c3QuY29tL3IybTA0LmNybDB1BggrBgEFBQcBAQRpMGcwLQYIKwYBBQUHMAGG
+IWh0dHA6Ly9vY3NwLnIybTA0LmFtYXpvbnRydXN0LmNvbTA2BggrBgEFBQcwAoYq
+aHR0cDovL2NydC5yMm0wNC5hbWF6b250cnVzdC5jb20vcjJtMDQuY2VyMAwGA1Ud
+EwEB/wQCMAAwggF9BgorBgEEAdZ5AgQCBIIBbQSCAWkBZwB2AExj3JjlnB2riPYe
+ij3ero+rRKM3e1+blMP7oZz8wb4mAAABoBScmpAAAAQDAEcwRQIhAKMrOXlddEWH
+Ir+e3E62UBqeh8hYDacNiWQxrxmIJO/vAiAnoEgLLqRK1He1M8Eut3ufFWfcepRr
+1jF+w+/TNSvp6gB2ANbVjanQF1Pzakqgx1dJAq/rx9ws04zZ92TIDIkZHp8CAAAB
+oBScmrIAAAQDAEcwRQIgHAj+ZksxslUuZrao/kTh+TOfpKBy+EQ0Sr+6C7whVK8C
+IQCFe1Iz5VEOIoWqw/Om/1ehd6hDPb3LJJcGA1aN+eT1TwB1AETCvQzpFA5kpclK
+AZMKWqG7NZcOAO4RFoloKhxE17VmAAABoBScmsQAAAQDAEYwRAIfAd+jxBUG+GdZ
+9mjCBsQjCZqZ7RfN1rQhVQulzrNyDQIhAPXssy48zNOVM0mCTx4SiiGezLmwzD36
+M2UNuCSH8wGVMA0GCSqGSIb3DQEBCwUAA4IBAQBTH0FJ/0bx+HjPYeegTSQGZ8MG
+h+wqYWWN8srCYCKw3j+UMhdvfJp+cUlDt6JOePnHtNRLF0ZHv6hNxzMOOGL6vTd0
+Of7P70Bsq/1QaBIFQkRQaZK8SgXmQxuTWJN+wCVfb/PYMVO+0V8qKbCuC4Nakn3T
+vwu7dVpRq7qtdZgTTR6CAwjpiiKku0o5YH9LiTVLAeLRrxEZRjDphEXjST2gXBnD
+A0yIBKI4zTgoSoX7rudOH3BwbLNhjiCRDOx+O+tlDp4YdWnJsWeCBokOKd5aH6he
+d5tpJePO1uBhEnL3fFZnGodKc+5lBwCeTkJMsBGssI8cPKmOoRmzAPHWSHFr
+-----END CERTIFICATE-----
+,1574:-----BEGIN CERTIFICATE-----
+MIIEXjCCA0agAwIBAgITB3MSTyqVLj7Rili9uF0bwM5fJzANBgkqhkiG9w0BAQsF
+ADA5MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6
+b24gUm9vdCBDQSAxMB4XDTIyMDgyMzIyMjYzNVoXDTMwMDgyMzIyMjYzNVowPDEL
+MAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEcMBoGA1UEAxMTQW1hem9uIFJT
+QSAyMDQ4IE0wNDCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAM3pVR6A
+lQOp4xe776FdePXyejgA38mYx1ou9/jrpV6Sfn+/oqBKgwhY6ePsQHHQayWBJdBn
+v4Wz363qRI4XUh9swBFJ11TnZ3LqOMvHmWq2+loA0QPtOfXdJ2fHBLrBrngtJ/GB
+0p5olAVYrSZgvQGP16Rf8ddtNyxEEhYm3HuhmNi+vSeAq1tLYJPAvRCXonTpWdSD
+xY6hvdmxlqTYi82AtBXSfpGQ58HHM0hw0C6aQakghrwWi5fGslLOqzpimNMIsT7c
+qa0GJx6JfKqJqmQQNplO2h8n9ZsFJgBowof01ppdoLAWg6caMOM0om/VILKaa30F
+9W/r8Qjah7ltGVkCAwEAAaOCAVowggFWMBIGA1UdEwEB/wQIMAYBAf8CAQAwDgYD
+VR0PAQH/BAQDAgGGMB0GA1UdJQQWMBQGCCsGAQUFBwMBBggrBgEFBQcDAjAdBgNV
+HQ4EFgQUH1KSYVaCVH+BZtgdPQqqMlyH3QgwHwYDVR0jBBgwFoAUhBjMhTTsvAyU
+lC4IWZzHshBOCggwewYIKwYBBQUHAQEEbzBtMC8GCCsGAQUFBzABhiNodHRwOi8v
+b2NzcC5yb290Y2ExLmFtYXpvbnRydXN0LmNvbTA6BggrBgEFBQcwAoYuaHR0cDov
+L2NydC5yb290Y2ExLmFtYXpvbnRydXN0LmNvbS9yb290Y2ExLmNlcjA/BgNVHR8E
+ODA2MDSgMqAwhi5odHRwOi8vY3JsLnJvb3RjYTEuYW1hem9udHJ1c3QuY29tL3Jv
+b3RjYTEuY3JsMBMGA1UdIAQMMAowCAYGZ4EMAQIBMA0GCSqGSIb3DQEBCwUAA4IB
+AQA+1O5UsAaNuW3lHzJtpNGwBnZd9QEYFtxpiAnIaV4qApnGS9OCw5ZPwie7YSlD
+ZF5yyFPsFhUC2Q9uJHY/CRV1b5hIiGH0+6+w5PgKiY1MWuWT8VAaJjFxvuhM7a/e
+fN2TIw1Wd6WCl6YRisunjQOrSP+unqC8A540JNyZ1JOE3jVqat3OZBGgMvihdj2w
+Y23EpwesrKiQzkHzmvSH67PVW4ycbPy08HVZnBxZ5NrlGG9bwXR3fNTaz+c+Ej6c
+5AnwI3qkOFgSkg3Y75cdFz6pO/olK+e3AqygAcv0WjzmkDPuBjssuZjCHMC56oH3
+GJkV29Di2j5prHJbwZjG1inU
+-----END CERTIFICATE-----
+,1647:-----BEGIN CERTIFICATE-----
+MIIEkjCCA3qgAwIBAgITBn+USionzfP6wq4rAfkI7rnExjANBgkqhkiG9w0BAQsF
+ADCBmDELMAkGA1UEBhMCVVMxEDAOBgNVBAgTB0FyaXpvbmExEzARBgNVBAcTClNj
+b3R0c2RhbGUxJTAjBgNVBAoTHFN0YXJmaWVsZCBUZWNobm9sb2dpZXMsIEluYy4x
+OzA5BgNVBAMTMlN0YXJmaWVsZCBTZXJ2aWNlcyBSb290IENlcnRpZmljYXRlIEF1
+dGhvcml0eSAtIEcyMB4XDTE1MDUyNTEyMDAwMFoXDTM3MTIzMTAxMDAwMFowOTEL
+MAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEZMBcGA1UEAxMQQW1hem9uIFJv
+b3QgQ0EgMTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALJ4gHHKeNXj
+ca9HgFB0fW7Y14h29Jlo91ghYPl0hAEvrAIthtOgQ3pOsqTQNroBvo3bSMgHFzZM
+9O6II8c+6zf1tRn4SWiw3te5djgdYZ6k/oI2peVKVuRF4fn9tBb6dNqcmzU5L/qw
+IFAGbHrQgLKm+a/sRxmPUDgH3KKHOVj4utWp+UhnMJbulHheb4mjUcAwhmahRWa6
+VOujw5H5SNz/0egwLX0tdHA114gk957EWW67c4cX8jJGKLhD+rcdqsq08p8kDi1L
+93FcXmn/6pUCyziKrlA4b9v7LWIbxcceVOF34GfID5yHI9Y/QCB/IIDEgEw+OyQm
+jgSubJrIqg0CAwEAAaOCATEwggEtMA8GA1UdEwEB/wQFMAMBAf8wDgYDVR0PAQH/
+BAQDAgGGMB0GA1UdDgQWBBSEGMyFNOy8DJSULghZnMeyEE4KCDAfBgNVHSMEGDAW
+gBScXwDfqgHXMCs4iKK4bUqc8hGRgzB4BggrBgEFBQcBAQRsMGowLgYIKwYBBQUH
+MAGGImh0dHA6Ly9vY3NwLnJvb3RnMi5hbWF6b250cnVzdC5jb20wOAYIKwYBBQUH
+MAKGLGh0dHA6Ly9jcnQucm9vdGcyLmFtYXpvbnRydXN0LmNvbS9yb290ZzIuY2Vy
+MD0GA1UdHwQ2MDQwMqAwoC6GLGh0dHA6Ly9jcmwucm9vdGcyLmFtYXpvbnRydXN0
+LmNvbS9yb290ZzIuY3JsMBEGA1UdIAQKMAgwBgYEVR0gADANBgkqhkiG9w0BAQsF
+AAOCAQEAYjdCXLwQtT6LLOkMm2xF4gcAevnFWAu5CIw+7bMlPLVvUOTNNWqnkzSW
+MiGpSESrnO09tKpzbeR/FoCJbM8oAxiDR3mjEH4wW6w7sGDgd9QIpuEdfF7Au/ma
+eyKdpwAJfqxGF4PcnCZXmTA5YpaP7dreqsXMGz7KQ2hsVxa81Q4gLv7/wmpdLqBK
+bRRYh5TmOTFffHPLkIhqhBGWJ6bt2YFGpn6jcgAKUj6DiAdjd4lpFw85hdKrCEVN
+0FE6/V1dN2RMfjCyVSRCnTawXZwXgWHxyvkQAiSr6w10kY17RSlQOYiypok1JR4U
+akcjMS9cmvqtmg5iUaQqqcT5NJ0hGA==
+-----END CERTIFICATE-----
+,]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:695e1a92-936f-40ab-a52b-aced1faf680d;8:sockname;59:39:2001:4958:3eba:b001:44dd:3d4c:7777:f4a6;5:62207#1:0#1:0#]8:peername;55:37:2600:9000:2349:7800:15:85fe:56c0:93a1;3:443#1:0#1:0#]}11:client_conn;486:10:proxy_mode;7:regular;8:mitmcert;0:~19:timestamp_tls_setup;17:1795739982.505364^13:timestamp_end;0:~15:timestamp_start;17:1795739982.378762^3:sni;20:variations.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_256_GCM_SHA384;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;0:]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:41acfaba-d9e3-4243-bf80-ed567f4fc5e5;8:sockname;19:9:127.0.0.1;4:8080#]8:peername;20:9:127.0.0.1;5:62206#]}5:error;0:~2:id;36:737312c4-1649-4b42-bc44-36523e34df9d;4:type;4:http;7:version;2:21#}3334:9:websocket;0:~8:response;1196:6:reason;2:OK,11:status_code;3:200#13:timestamp_end;18:1795739982.6092439^15:timestamp_start;17:1795739982.608114^8:trailers;0:~7:content;808:<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Contact the Grey Point Museum</title>
+<style>body{font-family:Georgia,serif;max-width:720px;margin:40px auto;line-height:1.5}
+label{display:block;margin-top:12px}input,textarea{width:100%;padding:6px}</style>
+</head>
+<body>
+
+<h1>Contact the Grey Point Museum</h1>
+<p>Send a question to the museum staff. This form does not submit anywhere.</p>
+<form onsubmit="return false;">
+  <label>Full name <input name="name" autocomplete="off"></label>
+  <label>Email <input name="email" autocomplete="off"></label>
+  <label>Message <textarea name="message" rows="5"></textarea></label>
+  <button type="submit">Send</button>
+</form>
+<p><em>Fictitious test page.</em></p>
+
+<!-- page: FORM | fictitious content for an authorized test -->
+</body></html>
+,7:headers;203:41:6:Server,28:SimpleHTTP/0.6 Python/3.11.9,]40:4:Date,29:Fri, 27 Nov 2026 00:39:42 GMT,]28:12:Content-type,9:text/html,]24:14:Content-Length,3:808,]50:13:Last-Modified,29:Thu, 26 Nov 2026 03:44:35 GMT,]]12:http_version;8:HTTP/1.0,}7:request;989:4:path;10:/form.html,9:authority;0:,6:scheme;4:http,6:method;3:GET,4:port;4:8001#4:host;9:127.0.0.1;13:timestamp_end;15:1795739982.5966^15:timestamp_start;18:1795739982.5937269^8:trailers;0:~7:content;0:,7:headers;743:25:4:Host,14:127.0.0.1:8001,]34:16:Proxy-Connection,10:keep-alive,]73:9:sec-ch-ua,57:"Chromium";v="158", "Not.A/Brand";v="24", "Brave";v="158",]25:16:sec-ch-ua-mobile,2:?0,]32:18:sec-ch-ua-platform,7:"macOS",]33:25:Upgrade-Insecure-Requests,1:1,]136:10:User-Agent,117:Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36,]120:6:Accept,106:text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,]14:7:Sec-GPC,1:1,]25:14:Sec-Fetch-Site,4:none,]29:14:Sec-Fetch-Mode,8:navigate,]23:14:Sec-Fetch-User,2:?1,]29:14:Sec-Fetch-Dest,8:document,]46:15:Accept-Encoding,23:gzip, deflate, br, zstd,]37:15:Accept-Language,14:en-US,en;q=0.8,]]12:http_version;8:HTTP/1.1,}6:backup;0:~17:timestamp_created;16:1795739982.59405^7:comment;0:;8:metadata;0:}6:marked;0:;9:is_replay;0:~11:intercepted;5:false!11:server_conn;448:3:via;0:~19:timestamp_tcp_setup;17:1795739982.602557^7:address;19:9:127.0.0.1;4:8001#]19:timestamp_tls_setup;0:~13:timestamp_end;0:~15:timestamp_start;18:1795739982.5993578^3:sni;0:~11:tls_version;0:~11:cipher_list;0:]6:cipher;0:~11:alpn_offers;0:]4:alpn;0:~16:certificate_list;0:]3:tls;5:false!5:error;0:~18:transport_protocol;3:tcp;2:id;36:922ec163-5bf1-4246-b964-320b36e129b6;8:sockname;20:9:127.0.0.1;5:62209#]8:peername;19:9:127.0.0.1;4:8001#]}11:client_conn;399:10:proxy_mode;7:regular;8:mitmcert;0:~19:timestamp_tls_setup;0:~13:timestamp_end;0:~15:timestamp_start;17:1795739982.590899^3:sni;0:~11:tls_version;0:~11:cipher_list;0:]6:cipher;0:~11:alpn_offers;0:]4:alpn;0:~16:certificate_list;0:]3:tls;5:false!5:error;0:~18:transport_protocol;3:tcp;2:id;36:0cc313cf-9a31-40a9-84c7-f6cf642d98f1;8:sockname;19:9:127.0.0.1;4:8080#]8:peername;20:9:127.0.0.1;5:62208#]}5:error;0:~2:id;36:7542a251-d659-420b-8137-e114ffc74c84;4:type;4:http;7:version;2:21#}2821:9:websocket;0:~8:response;723:6:reason;14:File not found,11:status_code;3:404#13:timestamp_end;18:1795739982.8750122^15:timestamp_start;17:1795739982.873135^8:trailers;0:~7:content;335:<!DOCTYPE HTML>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Error response</title>
+    </head>
+    <body>
+        <h1>Error response</h1>
+        <p>Error code: 404</p>
+        <p>Message: File not found.</p>
+        <p>Error code explanation: 404 - Nothing matches the given URI.</p>
+    </body>
+</html>
+,7:headers;190:41:6:Server,28:SimpleHTTP/0.6 Python/3.11.9,]40:4:Date,29:Fri, 27 Nov 2026 00:39:42 GMT,]22:10:Connection,5:close,]43:12:Content-Type,23:text/html;charset=utf-8,]24:14:Content-Length,3:335,]]12:http_version;8:HTTP/1.0,}7:request;950:4:path;12:/favicon.ico,9:authority;0:,6:scheme;4:http,6:method;3:GET,4:port;4:8001#4:host;9:127.0.0.1;13:timestamp_end;17:1795739982.862977^15:timestamp_start;17:1795739982.861516^8:trailers;0:~7:content;0:,7:headers;701:25:4:Host,14:127.0.0.1:8001,]34:16:Proxy-Connection,10:keep-alive,]32:18:sec-ch-ua-platform,7:"macOS",]136:10:User-Agent,117:Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36,]73:9:sec-ch-ua,57:"Chromium";v="158", "Not.A/Brand";v="24", "Brave";v="158",]25:16:sec-ch-ua-mobile,2:?0,]87:6:Accept,74:image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8,]14:7:Sec-GPC,1:1,]33:14:Sec-Fetch-Site,11:same-origin,]28:14:Sec-Fetch-Mode,7:no-cors,]26:14:Sec-Fetch-Dest,5:image,]48:7:Referer,34:http://127.0.0.1:8001/article.html,]46:15:Accept-Encoding,23:gzip, deflate, br, zstd,]37:15:Accept-Language,14:en-US,en;q=0.8,]]12:http_version;8:HTTP/1.1,}6:backup;0:~17:timestamp_created;17:1795739982.861831^7:comment;0:;8:metadata;0:}6:marked;0:;9:is_replay;0:~11:intercepted;5:false!11:server_conn;447:3:via;0:~19:timestamp_tcp_setup;17:1795739982.869065^7:address;19:9:127.0.0.1;4:8001#]19:timestamp_tls_setup;0:~13:timestamp_end;0:~15:timestamp_start;17:1795739982.865143^3:sni;0:~11:tls_version;0:~11:cipher_list;0:]6:cipher;0:~11:alpn_offers;0:]4:alpn;0:~16:certificate_list;0:]3:tls;5:false!5:error;0:~18:transport_protocol;3:tcp;2:id;36:a15a921c-da99-41a8-b484-ea99dbdfc9e6;8:sockname;20:9:127.0.0.1;5:62213#]8:peername;19:9:127.0.0.1;4:8001#]}11:client_conn;399:10:proxy_mode;7:regular;8:mitmcert;0:~19:timestamp_tls_setup;0:~13:timestamp_end;0:~15:timestamp_start;17:1795739982.858196^3:sni;0:~11:tls_version;0:~11:cipher_list;0:]6:cipher;0:~11:alpn_offers;0:]4:alpn;0:~16:certificate_list;0:]3:tls;5:false!5:error;0:~18:transport_protocol;3:tcp;2:id;36:e886e839-d61c-48fc-b503-f9b2942203e1;8:sockname;19:9:127.0.0.1;4:8080#]8:peername;20:9:127.0.0.1;5:62212#]}5:error;0:~2:id;36:32676276-0bcc-41b1-94b3-28d454affe64;4:type;4:http;7:version;2:21#}7508:9:websocket;0:~8:response;498:6:reason;0:,11:status_code;3:200#13:timestamp_end;18:1795739982.8823638^15:timestamp_start;17:1795739982.879147^8:trailers;0:~7:content;173:)]}'
+{"response":{"protocol":"4.0","daystart":{"elapsed_days":7270},"apps":[{"appid":"mfddibmblmbccpadfndgakiopmmhebop","status":"ok","updatecheck":{"status":"noupdate"}}]}},7:headers;142:40:4:date,29:Fri, 27 Nov 2026 00:39:43 GMT,]36:12:content-type,16:application/json,]24:14:content-length,3:173,]26:4:vary,15:Accept-Encoding,]]12:http_version;8:HTTP/2.0,}7:request;1697:4:path;11:/extensions,9:authority;20:go-updater.brave.com,6:scheme;5:https,6:method;4:POST,4:port;3:443#4:host;20:go-updater.brave.com;13:timestamp_end;18:1795739982.8071308^15:timestamp_start;17:1795739982.805342^8:trailers;0:~7:content;809:{"request":{"@os":"mac","@updater":"BraveComponentUpdater","acceptformat":"crx3,download,puff,run,xz,zucc","apps":[{"appid":"mfddibmblmbccpadfndgakiopmmhebop","cached_items":[{"sha256":"a21e3888073e813641f9d88c757cf271ef03fe771fbc12edeb1cbfc2021e03ce"}],"enabled":true,"installdate":7270,"installsource":"ondemand","ping":{"ping_freshness":"{670529bb-b4e8-4836-b698-c9b0491c7d3d}","rd":7270},"updatecheck":{},"version":"1.0.161"}],"arch":"x64","dedup":"cr","hw":{},"ismachine":true,"os":{"arch":"x86_64","deviceformfactor":"desktop","platform":"Mac OS X","version":"14.8.3"},"prodchannel":"stable","prodversion":"158.1.100.59","protocol":"4.0","requestid":"{61f7a45a-4bc5-4ea1-ba8f-196278def2c5}","sessionid":"{5b19196d-1cd9-48aa-a617-230cdf5d32b0}","updaterchannel":"stable","updaterversion":"158.1.100.59"}},7:headers;603:24:14:content-length,3:809,]55:15:braveservicekey,32:qztbjzBqJueQZLFkwTTJrieu8Vw3789u,]59:19:x-goog-update-appid,32:mfddibmblmbccpadfndgakiopmmhebop,]36:27:x-goog-update-interactivity,2:fg,]63:21:x-goog-update-updater,34:BraveComponentUpdater-158.1.100.59,]36:12:content-type,16:application/json,]25:14:sec-fetch-site,4:none,]28:14:sec-fetch-mode,7:no-cors,]26:14:sec-fetch-dest,5:empty,]136:10:user-agent,117:Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36,]46:15:accept-encoding,23:gzip, deflate, br, zstd,]20:8:priority,6:u=4, i,]]12:http_version;8:HTTP/2.0,}6:backup;0:~17:timestamp_created;17:1795739982.805644^7:comment;0:;8:metadata;0:}6:marked;0:;9:is_replay;0:~11:intercepted;5:false!11:server_conn;4522:3:via;0:~19:timestamp_tcp_setup;17:1795739982.710476^7:address;30:20:go-updater.brave.com;3:443#]19:timestamp_tls_setup;17:1795739982.790509^13:timestamp_end;0:~15:timestamp_start;18:1795739982.6340249^3:sni;20:go-updater.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_128_GCM_SHA256;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;3964:1533:-----BEGIN CERTIFICATE-----
+MIIEPzCCA+SgAwIBAgIQDrxMA6KQkCWWHHnsrHnwzzAKBggqhkjOPQQDAjA9MQsw
+CQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMR0wGwYDVQQDExRBbWF6b24gRUNE
+U0EgMjU2IE0wMTAeFw0yNjA3MDQwMDAwMDBaFw0yNzAxMTcyMzU5NTlaMB8xHTAb
+BgNVBAMTFGdvLXVwZGF0ZXIuYnJhdmUuY29tMFkwEwYHKoZIzj0CAQYIKoZIzj0D
+AQcDQgAEPbsy5AnnKXUwbjEu+8hTlTfyAT186+Jybaw/XXlz57qQhs9Nt8QxVJdI
+NitK5OpKwEWq//uEkJLNsULxyqQEV6OCAuIwggLeMB8GA1UdIwQYMBaAFE9Z/LwG
+Fii/osjbCPvPEyS6aUJcMB0GA1UdDgQWBBR015D1/aVwVzbKkRO7yAT7eHTb4zAf
+BgNVHREEGDAWghRnby11cGRhdGVyLmJyYXZlLmNvbTATBgNVHSAEDDAKMAgGBmeB
+DAECATAOBgNVHQ8BAf8EBAMCA4gwEwYDVR0lBAwwCgYIKwYBBQUHAwEwOwYDVR0f
+BDQwMjAwoC6gLIYqaHR0cDovL2NybC5lMm0wMS5hbWF6b250cnVzdC5jb20vZTJt
+MDEuY3JsMHUGCCsGAQUFBwEBBGkwZzAtBggrBgEFBQcwAYYhaHR0cDovL29jc3Au
+ZTJtMDEuYW1hem9udHJ1c3QuY29tMDYGCCsGAQUFBzAChipodHRwOi8vY3J0LmUy
+bTAxLmFtYXpvbnRydXN0LmNvbS9lMm0wMS5jZXIwDAYDVR0TAQH/BAIwADCCAX0G
+CisGAQQB1nkCBAIEggFtBIIBaQFnAHYATGPcmOWcHauI9h6KPd6uj6tEozd7X5uU
+w/uhnPzBviYAAAGfKp7naAAABAMARzBFAiEAzSVVqKfjtQjtYicTz9awn42LfEjB
+l+Lwqtyu3EdMEj4CIAZ7osVwTRG1fGBa8vgGnWx5UOwAupJDxn5BxMGIBMakAHUA
+1tWNqdAXU/NqSqDHV0kCr+vH3CzTjNn3ZMgMiRkenwIAAAGfKp7nYAAABAMARjBE
+AiAvdONvzpjdDT+SrBkT17yXRAait3jOh519dg2E0GsrZQIgRrwOLIeUOxEHU+fD
+zKSUqDLSMr8w3psLKx2XpqnWVs0AdgBEwr0M6RQOZKXJSgGTClqhuzWXDgDuERaJ
+aCocRNe1ZgAAAZ8qnuegAAAEAwBHMEUCIGbvdVN0h5D2b5BjuRbytOBChYsiTaeX
+iBVyasvhsIAYAiEAnHKCw5HTviKOJkJx92wZ+M3gcM2ujYtRxGpooJou4U0wCgYI
+KoZIzj0EAwIDSQAwRgIhAIOwQD176S+EWQiEjM96cpfKr1ctXjeuYrUA4C2wQFPN
+AiEA46EMvfECV51uaKt+C1ErkxGKTk6gDMqQJdAwNmAZsaA=
+-----END CERTIFICATE-----
+,1042:-----BEGIN CERTIFICATE-----
+MIIC0zCCAnmgAwIBAgITB3MSZoTVd8D8+NOjQr6ob5T8jzAKBggqhkjOPQQDAjA5
+MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6b24g
+Um9vdCBDQSAzMB4XDTIyMDgyMzIyMzE0NloXDTMwMDgyMzIyMzE0NlowPTELMAkG
+A1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEdMBsGA1UEAxMUQW1hem9uIEVDRFNB
+IDI1NiBNMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAAT80w+2RwNHzyXmVUM/
+OUKBZpJkTzHyCKDl4sBrUfjzVjot/lNba9kYzMKSHYv95CUDoMaF2h2KAqx65uLQ
+Y8ago4IBWjCCAVYwEgYDVR0TAQH/BAgwBgEB/wIBADAOBgNVHQ8BAf8EBAMCAYYw
+HQYDVR0lBBYwFAYIKwYBBQUHAwEGCCsGAQUFBwMCMB0GA1UdDgQWBBRPWfy8BhYo
+v6LI2wj7zxMkumlCXDAfBgNVHSMEGDAWgBSrttvXBp43rDCGB5Fwx5zEGbF4wDB7
+BggrBgEFBQcBAQRvMG0wLwYIKwYBBQUHMAGGI2h0dHA6Ly9vY3NwLnJvb3RjYTMu
+YW1hem9udHJ1c3QuY29tMDoGCCsGAQUFBzAChi5odHRwOi8vY3J0LnJvb3RjYTMu
+YW1hem9udHJ1c3QuY29tL3Jvb3RjYTMuY2VyMD8GA1UdHwQ4MDYwNKAyoDCGLmh0
+dHA6Ly9jcmwucm9vdGNhMy5hbWF6b250cnVzdC5jb20vcm9vdGNhMy5jcmwwEwYD
+VR0gBAwwCjAIBgZngQwBAgEwCgYIKoZIzj0EAwIDSAAwRQIhALRfxq3SQIhj5xA4
+S5UAY/KlKqayZDpnbBdCDH8Kqmf/AiAUVZddALefnqRe+ifxN2FUp461LL6/cgVM
+EH3Ty27f1Q==
+-----END CERTIFICATE-----
+,1371:-----BEGIN CERTIFICATE-----
+MIIDxzCCAq+gAwIBAgITBn+USjDPzE90tfUwblTTt74KwzANBgkqhkiG9w0BAQsF
+ADCBmDELMAkGA1UEBhMCVVMxEDAOBgNVBAgTB0FyaXpvbmExEzARBgNVBAcTClNj
+b3R0c2RhbGUxJTAjBgNVBAoTHFN0YXJmaWVsZCBUZWNobm9sb2dpZXMsIEluYy4x
+OzA5BgNVBAMTMlN0YXJmaWVsZCBTZXJ2aWNlcyBSb290IENlcnRpZmljYXRlIEF1
+dGhvcml0eSAtIEcyMB4XDTE1MDUyNTEyMDAwMFoXDTM3MTIzMTAxMDAwMFowOTEL
+MAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEZMBcGA1UEAxMQQW1hem9uIFJv
+b3QgQ0EgMzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABCmXp8ZBf8ANm+gBG1bG
+8lKlui2yEujSLtf6ycXYqm0fc4E7O5hrOXwzpcVOho6AF2hiRVd9RFgdszflZwjr
+Zt6jggExMIIBLTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBhjAdBgNV
+HQ4EFgQUq7bb1waeN6wwhgeRcMecxBmxeMAwHwYDVR0jBBgwFoAUnF8A36oB1zAr
+OIiiuG1KnPIRkYMweAYIKwYBBQUHAQEEbDBqMC4GCCsGAQUFBzABhiJodHRwOi8v
+b2NzcC5yb290ZzIuYW1hem9udHJ1c3QuY29tMDgGCCsGAQUFBzAChixodHRwOi8v
+Y3J0LnJvb3RnMi5hbWF6b250cnVzdC5jb20vcm9vdGcyLmNlcjA9BgNVHR8ENjA0
+MDKgMKAuhixodHRwOi8vY3JsLnJvb3RnMi5hbWF6b250cnVzdC5jb20vcm9vdGcy
+LmNybDARBgNVHSAECjAIMAYGBFUdIAAwDQYJKoZIhvcNAQELBQADggEBAG5Z+hfC
+ycAuzqKJ4ClKK5VZUqjH4jYSzu3UVOLvHzoYk0rIVqFjjBJwa/L5MreP219CIdIX
+di3s9at8ZZR+tKsD4T02ZqO/43FQqnSkzF/G+OxYo3malxhuT9j7bNiA9WkCuqVV
+bUncQt79aEjDKht7viKQnoybiHB6dtWAXMNObcCviQMqTcoV+sQOpKJMvQanxUk+
+fKQLGKlkpu9zKNr2kWdx874JVpYhDCUzW2RX9TtQ04VT6J0xTEew55OJj02jNxHu
+Gijg0YLZtWLNWEXkNDkVpZozXbhuTM6GJKhwLn2rmgRgtFTWUDbeq3YE/7NHu+3a
+LOL51JEnEI+4hac=
+-----END CERTIFICATE-----
+,]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:6a5dd58a-3c33-4968-a150-d17280b10cfc;8:sockname;24:12:192.168.2.11;5:62211#]8:peername;24:14:184.35.105.135;3:443#]}11:client_conn;487:10:proxy_mode;7:regular;8:mitmcert;0:~19:timestamp_tls_setup;18:1795739982.8009338^13:timestamp_end;0:~15:timestamp_start;17:1795739982.630389^3:sni;20:go-updater.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_256_GCM_SHA384;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;0:]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:889bf48a-cde1-4ca4-861f-3e1c39352afb;8:sockname;19:9:127.0.0.1;4:8080#]8:peername;20:9:127.0.0.1;5:62210#]}5:error;0:~2:id;36:a0a528a0-c99f-46b4-b238-fbaea7c1545a;4:type;4:http;7:version;2:21#}2817:9:websocket;0:~8:response;723:6:reason;14:File not found,11:status_code;3:404#13:timestamp_end;17:1795739982.907456^15:timestamp_start;18:1795739982.9063628^8:trailers;0:~7:content;335:<!DOCTYPE HTML>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Error response</title>
+    </head>
+    <body>
+        <h1>Error response</h1>
+        <p>Error code: 404</p>
+        <p>Message: File not found.</p>
+        <p>Error code explanation: 404 - Nothing matches the given URI.</p>
+    </body>
+</html>
+,7:headers;190:41:6:Server,28:SimpleHTTP/0.6 Python/3.11.9,]40:4:Date,29:Fri, 27 Nov 2026 00:39:42 GMT,]22:10:Connection,5:close,]43:12:Content-Type,23:text/html;charset=utf-8,]24:14:Content-Length,3:335,]]12:http_version;8:HTTP/1.0,}7:request;945:4:path;12:/favicon.ico,9:authority;0:,6:scheme;4:http,6:method;3:GET,4:port;4:8001#4:host;9:127.0.0.1;13:timestamp_end;17:1795739982.893666^15:timestamp_start;15:1795739982.8924^8:trailers;0:~7:content;0:,7:headers;698:25:4:Host,14:127.0.0.1:8001,]34:16:Proxy-Connection,10:keep-alive,]32:18:sec-ch-ua-platform,7:"macOS",]136:10:User-Agent,117:Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36,]73:9:sec-ch-ua,57:"Chromium";v="158", "Not.A/Brand";v="24", "Brave";v="158",]25:16:sec-ch-ua-mobile,2:?0,]87:6:Accept,74:image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8,]14:7:Sec-GPC,1:1,]33:14:Sec-Fetch-Site,11:same-origin,]28:14:Sec-Fetch-Mode,7:no-cors,]26:14:Sec-Fetch-Dest,5:image,]45:7:Referer,31:http://127.0.0.1:8001/form.html,]46:15:Accept-Encoding,23:gzip, deflate, br, zstd,]37:15:Accept-Language,14:en-US,en;q=0.8,]]12:http_version;8:HTTP/1.1,}6:backup;0:~17:timestamp_created;16:1795739982.89286^7:comment;0:;8:metadata;0:}6:marked;0:;9:is_replay;0:~11:intercepted;5:false!11:server_conn;448:3:via;0:~19:timestamp_tcp_setup;18:1795739982.9029171^7:address;19:9:127.0.0.1;4:8001#]19:timestamp_tls_setup;0:~13:timestamp_end;0:~15:timestamp_start;17:1795739982.895642^3:sni;0:~11:tls_version;0:~11:cipher_list;0:]6:cipher;0:~11:alpn_offers;0:]4:alpn;0:~16:certificate_list;0:]3:tls;5:false!5:error;0:~18:transport_protocol;3:tcp;2:id;36:c1547050-ada2-4cfe-aca5-2519a872469a;8:sockname;20:9:127.0.0.1;5:62215#]8:peername;19:9:127.0.0.1;4:8001#]}11:client_conn;400:10:proxy_mode;7:regular;8:mitmcert;0:~19:timestamp_tls_setup;0:~13:timestamp_end;0:~15:timestamp_start;18:1795739982.8881578^3:sni;0:~11:tls_version;0:~11:cipher_list;0:]6:cipher;0:~11:alpn_offers;0:]4:alpn;0:~16:certificate_list;0:]3:tls;5:false!5:error;0:~18:transport_protocol;3:tcp;2:id;36:5cf2cf51-e4a4-4aa1-81d5-35db54343b4c;8:sockname;19:9:127.0.0.1;4:8080#]8:peername;20:9:127.0.0.1;5:62214#]}5:error;0:~2:id;36:ec8de386-01c4-4cc7-807d-53490cfe3f30;4:type;4:http;7:version;2:21#}7506:9:websocket;0:~8:response;498:6:reason;0:,11:status_code;3:200#13:timestamp_end;17:1795739982.971167^15:timestamp_start;18:1795739982.9699578^8:trailers;0:~7:content;173:)]}'
+{"response":{"protocol":"4.0","daystart":{"elapsed_days":7270},"apps":[{"appid":"gkboaolpopklhgplhaaiboijnklogmbc","status":"ok","updatecheck":{"status":"noupdate"}}]}},7:headers;142:40:4:date,29:Fri, 27 Nov 2026 00:39:43 GMT,]36:12:content-type,16:application/json,]24:14:content-length,3:173,]26:4:vary,15:Accept-Encoding,]]12:http_version;8:HTTP/2.0,}7:request;1694:4:path;11:/extensions,9:authority;20:go-updater.brave.com,6:scheme;5:https,6:method;4:POST,4:port;3:443#4:host;20:go-updater.brave.com;13:timestamp_end;17:1795739982.899093^15:timestamp_start;16:1795739982.89764^8:trailers;0:~7:content;808:{"request":{"@os":"mac","@updater":"BraveComponentUpdater","acceptformat":"crx3,download,puff,run,xz,zucc","apps":[{"appid":"gkboaolpopklhgplhaaiboijnklogmbc","cached_items":[{"sha256":"16c97f338421f3d6f2872dd1a8c0f4dae421557ac8b23349f9e91196653d2908"}],"enabled":true,"installdate":7270,"installsource":"ondemand","ping":{"ping_freshness":"{3598b348-369c-4619-a1c9-e1452a92a695}","rd":7270},"updatecheck":{},"version":"1.0.98"}],"arch":"x64","dedup":"cr","hw":{},"ismachine":true,"os":{"arch":"x86_64","deviceformfactor":"desktop","platform":"Mac OS X","version":"14.8.3"},"prodchannel":"stable","prodversion":"158.1.100.59","protocol":"4.0","requestid":"{903da34f-e4ef-4b52-9979-61ac5d7e7062}","sessionid":"{38348fa6-ca3a-4349-a6f5-35f24454a6c3}","updaterchannel":"stable","updaterversion":"158.1.100.59"}},7:headers;603:24:14:content-length,3:808,]55:15:braveservicekey,32:qztbjzBqJueQZLFkwTTJrieu8Vw3789u,]59:19:x-goog-update-appid,32:gkboaolpopklhgplhaaiboijnklogmbc,]36:27:x-goog-update-interactivity,2:fg,]63:21:x-goog-update-updater,34:BraveComponentUpdater-158.1.100.59,]36:12:content-type,16:application/json,]25:14:sec-fetch-site,4:none,]28:14:sec-fetch-mode,7:no-cors,]26:14:sec-fetch-dest,5:empty,]136:10:user-agent,117:Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36,]46:15:accept-encoding,23:gzip, deflate, br, zstd,]20:8:priority,6:u=4, i,]]12:http_version;8:HTTP/2.0,}6:backup;0:~17:timestamp_created;18:1795739982.8979342^7:comment;0:;8:metadata;0:}6:marked;0:;9:is_replay;0:~11:intercepted;5:false!11:server_conn;4522:3:via;0:~19:timestamp_tcp_setup;17:1795739982.710476^7:address;30:20:go-updater.brave.com;3:443#]19:timestamp_tls_setup;17:1795739982.790509^13:timestamp_end;0:~15:timestamp_start;18:1795739982.6340249^3:sni;20:go-updater.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_128_GCM_SHA256;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;3964:1533:-----BEGIN CERTIFICATE-----
+MIIEPzCCA+SgAwIBAgIQDrxMA6KQkCWWHHnsrHnwzzAKBggqhkjOPQQDAjA9MQsw
+CQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMR0wGwYDVQQDExRBbWF6b24gRUNE
+U0EgMjU2IE0wMTAeFw0yNjA3MDQwMDAwMDBaFw0yNzAxMTcyMzU5NTlaMB8xHTAb
+BgNVBAMTFGdvLXVwZGF0ZXIuYnJhdmUuY29tMFkwEwYHKoZIzj0CAQYIKoZIzj0D
+AQcDQgAEPbsy5AnnKXUwbjEu+8hTlTfyAT186+Jybaw/XXlz57qQhs9Nt8QxVJdI
+NitK5OpKwEWq//uEkJLNsULxyqQEV6OCAuIwggLeMB8GA1UdIwQYMBaAFE9Z/LwG
+Fii/osjbCPvPEyS6aUJcMB0GA1UdDgQWBBR015D1/aVwVzbKkRO7yAT7eHTb4zAf
+BgNVHREEGDAWghRnby11cGRhdGVyLmJyYXZlLmNvbTATBgNVHSAEDDAKMAgGBmeB
+DAECATAOBgNVHQ8BAf8EBAMCA4gwEwYDVR0lBAwwCgYIKwYBBQUHAwEwOwYDVR0f
+BDQwMjAwoC6gLIYqaHR0cDovL2NybC5lMm0wMS5hbWF6b250cnVzdC5jb20vZTJt
+MDEuY3JsMHUGCCsGAQUFBwEBBGkwZzAtBggrBgEFBQcwAYYhaHR0cDovL29jc3Au
+ZTJtMDEuYW1hem9udHJ1c3QuY29tMDYGCCsGAQUFBzAChipodHRwOi8vY3J0LmUy
+bTAxLmFtYXpvbnRydXN0LmNvbS9lMm0wMS5jZXIwDAYDVR0TAQH/BAIwADCCAX0G
+CisGAQQB1nkCBAIEggFtBIIBaQFnAHYATGPcmOWcHauI9h6KPd6uj6tEozd7X5uU
+w/uhnPzBviYAAAGfKp7naAAABAMARzBFAiEAzSVVqKfjtQjtYicTz9awn42LfEjB
+l+Lwqtyu3EdMEj4CIAZ7osVwTRG1fGBa8vgGnWx5UOwAupJDxn5BxMGIBMakAHUA
+1tWNqdAXU/NqSqDHV0kCr+vH3CzTjNn3ZMgMiRkenwIAAAGfKp7nYAAABAMARjBE
+AiAvdONvzpjdDT+SrBkT17yXRAait3jOh519dg2E0GsrZQIgRrwOLIeUOxEHU+fD
+zKSUqDLSMr8w3psLKx2XpqnWVs0AdgBEwr0M6RQOZKXJSgGTClqhuzWXDgDuERaJ
+aCocRNe1ZgAAAZ8qnuegAAAEAwBHMEUCIGbvdVN0h5D2b5BjuRbytOBChYsiTaeX
+iBVyasvhsIAYAiEAnHKCw5HTviKOJkJx92wZ+M3gcM2ujYtRxGpooJou4U0wCgYI
+KoZIzj0EAwIDSQAwRgIhAIOwQD176S+EWQiEjM96cpfKr1ctXjeuYrUA4C2wQFPN
+AiEA46EMvfECV51uaKt+C1ErkxGKTk6gDMqQJdAwNmAZsaA=
+-----END CERTIFICATE-----
+,1042:-----BEGIN CERTIFICATE-----
+MIIC0zCCAnmgAwIBAgITB3MSZoTVd8D8+NOjQr6ob5T8jzAKBggqhkjOPQQDAjA5
+MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6b24g
+Um9vdCBDQSAzMB4XDTIyMDgyMzIyMzE0NloXDTMwMDgyMzIyMzE0NlowPTELMAkG
+A1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEdMBsGA1UEAxMUQW1hem9uIEVDRFNB
+IDI1NiBNMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAAT80w+2RwNHzyXmVUM/
+OUKBZpJkTzHyCKDl4sBrUfjzVjot/lNba9kYzMKSHYv95CUDoMaF2h2KAqx65uLQ
+Y8ago4IBWjCCAVYwEgYDVR0TAQH/BAgwBgEB/wIBADAOBgNVHQ8BAf8EBAMCAYYw
+HQYDVR0lBBYwFAYIKwYBBQUHAwEGCCsGAQUFBwMCMB0GA1UdDgQWBBRPWfy8BhYo
+v6LI2wj7zxMkumlCXDAfBgNVHSMEGDAWgBSrttvXBp43rDCGB5Fwx5zEGbF4wDB7
+BggrBgEFBQcBAQRvMG0wLwYIKwYBBQUHMAGGI2h0dHA6Ly9vY3NwLnJvb3RjYTMu
+YW1hem9udHJ1c3QuY29tMDoGCCsGAQUFBzAChi5odHRwOi8vY3J0LnJvb3RjYTMu
+YW1hem9udHJ1c3QuY29tL3Jvb3RjYTMuY2VyMD8GA1UdHwQ4MDYwNKAyoDCGLmh0
+dHA6Ly9jcmwucm9vdGNhMy5hbWF6b250cnVzdC5jb20vcm9vdGNhMy5jcmwwEwYD
+VR0gBAwwCjAIBgZngQwBAgEwCgYIKoZIzj0EAwIDSAAwRQIhALRfxq3SQIhj5xA4
+S5UAY/KlKqayZDpnbBdCDH8Kqmf/AiAUVZddALefnqRe+ifxN2FUp461LL6/cgVM
+EH3Ty27f1Q==
+-----END CERTIFICATE-----
+,1371:-----BEGIN CERTIFICATE-----
+MIIDxzCCAq+gAwIBAgITBn+USjDPzE90tfUwblTTt74KwzANBgkqhkiG9w0BAQsF
+ADCBmDELMAkGA1UEBhMCVVMxEDAOBgNVBAgTB0FyaXpvbmExEzARBgNVBAcTClNj
+b3R0c2RhbGUxJTAjBgNVBAoTHFN0YXJmaWVsZCBUZWNobm9sb2dpZXMsIEluYy4x
+OzA5BgNVBAMTMlN0YXJmaWVsZCBTZXJ2aWNlcyBSb290IENlcnRpZmljYXRlIEF1
+dGhvcml0eSAtIEcyMB4XDTE1MDUyNTEyMDAwMFoXDTM3MTIzMTAxMDAwMFowOTEL
+MAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEZMBcGA1UEAxMQQW1hem9uIFJv
+b3QgQ0EgMzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABCmXp8ZBf8ANm+gBG1bG
+8lKlui2yEujSLtf6ycXYqm0fc4E7O5hrOXwzpcVOho6AF2hiRVd9RFgdszflZwjr
+Zt6jggExMIIBLTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBhjAdBgNV
+HQ4EFgQUq7bb1waeN6wwhgeRcMecxBmxeMAwHwYDVR0jBBgwFoAUnF8A36oB1zAr
+OIiiuG1KnPIRkYMweAYIKwYBBQUHAQEEbDBqMC4GCCsGAQUFBzABhiJodHRwOi8v
+b2NzcC5yb290ZzIuYW1hem9udHJ1c3QuY29tMDgGCCsGAQUFBzAChixodHRwOi8v
+Y3J0LnJvb3RnMi5hbWF6b250cnVzdC5jb20vcm9vdGcyLmNlcjA9BgNVHR8ENjA0
+MDKgMKAuhixodHRwOi8vY3JsLnJvb3RnMi5hbWF6b250cnVzdC5jb20vcm9vdGcy
+LmNybDARBgNVHSAECjAIMAYGBFUdIAAwDQYJKoZIhvcNAQELBQADggEBAG5Z+hfC
+ycAuzqKJ4ClKK5VZUqjH4jYSzu3UVOLvHzoYk0rIVqFjjBJwa/L5MreP219CIdIX
+di3s9at8ZZR+tKsD4T02ZqO/43FQqnSkzF/G+OxYo3malxhuT9j7bNiA9WkCuqVV
+bUncQt79aEjDKht7viKQnoybiHB6dtWAXMNObcCviQMqTcoV+sQOpKJMvQanxUk+
+fKQLGKlkpu9zKNr2kWdx874JVpYhDCUzW2RX9TtQ04VT6J0xTEew55OJj02jNxHu
+Gijg0YLZtWLNWEXkNDkVpZozXbhuTM6GJKhwLn2rmgRgtFTWUDbeq3YE/7NHu+3a
+LOL51JEnEI+4hac=
+-----END CERTIFICATE-----
+,]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:6a5dd58a-3c33-4968-a150-d17280b10cfc;8:sockname;24:12:192.168.2.11;5:62211#]8:peername;24:14:184.35.105.135;3:443#]}11:client_conn;487:10:proxy_mode;7:regular;8:mitmcert;0:~19:timestamp_tls_setup;18:1795739982.8009338^13:timestamp_end;0:~15:timestamp_start;17:1795739982.630389^3:sni;20:go-updater.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_256_GCM_SHA384;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;0:]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:889bf48a-cde1-4ca4-861f-3e1c39352afb;8:sockname;19:9:127.0.0.1;4:8080#]8:peername;20:9:127.0.0.1;5:62210#]}5:error;0:~2:id;36:9b8b583c-9806-4ad1-af91-207cd259c95f;4:type;4:http;7:version;2:21#}7510:9:websocket;0:~8:response;497:6:reason;0:,11:status_code;3:200#13:timestamp_end;17:1795739983.048776^15:timestamp_start;17:1795739983.048207^8:trailers;0:~7:content;173:)]}'
+{"response":{"protocol":"4.0","daystart":{"elapsed_days":7270},"apps":[{"appid":"iodkpdagapdfkphljnddpjlldadblomo","status":"ok","updatecheck":{"status":"noupdate"}}]}},7:headers;142:40:4:date,29:Fri, 27 Nov 2026 00:39:43 GMT,]36:12:content-type,16:application/json,]24:14:content-length,3:173,]26:4:vary,15:Accept-Encoding,]]12:http_version;8:HTTP/2.0,}7:request;1699:4:path;11:/extensions,9:authority;20:go-updater.brave.com,6:scheme;5:https,6:method;4:POST,4:port;3:443#4:host;20:go-updater.brave.com;13:timestamp_end;18:1795739982.9778209^15:timestamp_start;17:1795739982.976649^8:trailers;0:~7:content;811:{"request":{"@os":"mac","@updater":"BraveComponentUpdater","acceptformat":"crx3,download,puff,run,xz,zucc","apps":[{"appid":"iodkpdagapdfkphljnddpjlldadblomo","cached_items":[{"sha256":"2798e5afc638eab1fd2af5ece5c43d33a6adcd77dd474d45cd6ba7e2e5cd36b0"}],"enabled":true,"installdate":7270,"installsource":"ondemand","ping":{"ping_freshness":"{fe51ed48-16ad-4d34-ae82-bcf269b29148}","rd":7270},"updatecheck":{},"version":"1.0.23976"}],"arch":"x64","dedup":"cr","hw":{},"ismachine":true,"os":{"arch":"x86_64","deviceformfactor":"desktop","platform":"Mac OS X","version":"14.8.3"},"prodchannel":"stable","prodversion":"158.1.100.59","protocol":"4.0","requestid":"{448aa7f5-588e-430d-b4bd-677e3a7b83f6}","sessionid":"{f663e966-f413-451f-86d9-498ca5fb86ba}","updaterchannel":"stable","updaterversion":"158.1.100.59"}},7:headers;603:24:14:content-length,3:811,]55:15:braveservicekey,32:qztbjzBqJueQZLFkwTTJrieu8Vw3789u,]59:19:x-goog-update-appid,32:iodkpdagapdfkphljnddpjlldadblomo,]36:27:x-goog-update-interactivity,2:fg,]63:21:x-goog-update-updater,34:BraveComponentUpdater-158.1.100.59,]36:12:content-type,16:application/json,]25:14:sec-fetch-site,4:none,]28:14:sec-fetch-mode,7:no-cors,]26:14:sec-fetch-dest,5:empty,]136:10:user-agent,117:Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36,]46:15:accept-encoding,23:gzip, deflate, br, zstd,]20:8:priority,6:u=4, i,]]12:http_version;8:HTTP/2.0,}6:backup;0:~17:timestamp_created;18:1795739982.9769468^7:comment;0:;8:metadata;0:}6:marked;0:;9:is_replay;0:~11:intercepted;5:false!11:server_conn;4522:3:via;0:~19:timestamp_tcp_setup;17:1795739982.710476^7:address;30:20:go-updater.brave.com;3:443#]19:timestamp_tls_setup;17:1795739982.790509^13:timestamp_end;0:~15:timestamp_start;18:1795739982.6340249^3:sni;20:go-updater.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_128_GCM_SHA256;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;3964:1533:-----BEGIN CERTIFICATE-----
+MIIEPzCCA+SgAwIBAgIQDrxMA6KQkCWWHHnsrHnwzzAKBggqhkjOPQQDAjA9MQsw
+CQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMR0wGwYDVQQDExRBbWF6b24gRUNE
+U0EgMjU2IE0wMTAeFw0yNjA3MDQwMDAwMDBaFw0yNzAxMTcyMzU5NTlaMB8xHTAb
+BgNVBAMTFGdvLXVwZGF0ZXIuYnJhdmUuY29tMFkwEwYHKoZIzj0CAQYIKoZIzj0D
+AQcDQgAEPbsy5AnnKXUwbjEu+8hTlTfyAT186+Jybaw/XXlz57qQhs9Nt8QxVJdI
+NitK5OpKwEWq//uEkJLNsULxyqQEV6OCAuIwggLeMB8GA1UdIwQYMBaAFE9Z/LwG
+Fii/osjbCPvPEyS6aUJcMB0GA1UdDgQWBBR015D1/aVwVzbKkRO7yAT7eHTb4zAf
+BgNVHREEGDAWghRnby11cGRhdGVyLmJyYXZlLmNvbTATBgNVHSAEDDAKMAgGBmeB
+DAECATAOBgNVHQ8BAf8EBAMCA4gwEwYDVR0lBAwwCgYIKwYBBQUHAwEwOwYDVR0f
+BDQwMjAwoC6gLIYqaHR0cDovL2NybC5lMm0wMS5hbWF6b250cnVzdC5jb20vZTJt
+MDEuY3JsMHUGCCsGAQUFBwEBBGkwZzAtBggrBgEFBQcwAYYhaHR0cDovL29jc3Au
+ZTJtMDEuYW1hem9udHJ1c3QuY29tMDYGCCsGAQUFBzAChipodHRwOi8vY3J0LmUy
+bTAxLmFtYXpvbnRydXN0LmNvbS9lMm0wMS5jZXIwDAYDVR0TAQH/BAIwADCCAX0G
+CisGAQQB1nkCBAIEggFtBIIBaQFnAHYATGPcmOWcHauI9h6KPd6uj6tEozd7X5uU
+w/uhnPzBviYAAAGfKp7naAAABAMARzBFAiEAzSVVqKfjtQjtYicTz9awn42LfEjB
+l+Lwqtyu3EdMEj4CIAZ7osVwTRG1fGBa8vgGnWx5UOwAupJDxn5BxMGIBMakAHUA
+1tWNqdAXU/NqSqDHV0kCr+vH3CzTjNn3ZMgMiRkenwIAAAGfKp7nYAAABAMARjBE
+AiAvdONvzpjdDT+SrBkT17yXRAait3jOh519dg2E0GsrZQIgRrwOLIeUOxEHU+fD
+zKSUqDLSMr8w3psLKx2XpqnWVs0AdgBEwr0M6RQOZKXJSgGTClqhuzWXDgDuERaJ
+aCocRNe1ZgAAAZ8qnuegAAAEAwBHMEUCIGbvdVN0h5D2b5BjuRbytOBChYsiTaeX
+iBVyasvhsIAYAiEAnHKCw5HTviKOJkJx92wZ+M3gcM2ujYtRxGpooJou4U0wCgYI
+KoZIzj0EAwIDSQAwRgIhAIOwQD176S+EWQiEjM96cpfKr1ctXjeuYrUA4C2wQFPN
+AiEA46EMvfECV51uaKt+C1ErkxGKTk6gDMqQJdAwNmAZsaA=
+-----END CERTIFICATE-----
+,1042:-----BEGIN CERTIFICATE-----
+MIIC0zCCAnmgAwIBAgITB3MSZoTVd8D8+NOjQr6ob5T8jzAKBggqhkjOPQQDAjA5
+MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6b24g
+Um9vdCBDQSAzMB4XDTIyMDgyMzIyMzE0NloXDTMwMDgyMzIyMzE0NlowPTELMAkG
+A1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEdMBsGA1UEAxMUQW1hem9uIEVDRFNB
+IDI1NiBNMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAAT80w+2RwNHzyXmVUM/
+OUKBZpJkTzHyCKDl4sBrUfjzVjot/lNba9kYzMKSHYv95CUDoMaF2h2KAqx65uLQ
+Y8ago4IBWjCCAVYwEgYDVR0TAQH/BAgwBgEB/wIBADAOBgNVHQ8BAf8EBAMCAYYw
+HQYDVR0lBBYwFAYIKwYBBQUHAwEGCCsGAQUFBwMCMB0GA1UdDgQWBBRPWfy8BhYo
+v6LI2wj7zxMkumlCXDAfBgNVHSMEGDAWgBSrttvXBp43rDCGB5Fwx5zEGbF4wDB7
+BggrBgEFBQcBAQRvMG0wLwYIKwYBBQUHMAGGI2h0dHA6Ly9vY3NwLnJvb3RjYTMu
+YW1hem9udHJ1c3QuY29tMDoGCCsGAQUFBzAChi5odHRwOi8vY3J0LnJvb3RjYTMu
+YW1hem9udHJ1c3QuY29tL3Jvb3RjYTMuY2VyMD8GA1UdHwQ4MDYwNKAyoDCGLmh0
+dHA6Ly9jcmwucm9vdGNhMy5hbWF6b250cnVzdC5jb20vcm9vdGNhMy5jcmwwEwYD
+VR0gBAwwCjAIBgZngQwBAgEwCgYIKoZIzj0EAwIDSAAwRQIhALRfxq3SQIhj5xA4
+S5UAY/KlKqayZDpnbBdCDH8Kqmf/AiAUVZddALefnqRe+ifxN2FUp461LL6/cgVM
+EH3Ty27f1Q==
+-----END CERTIFICATE-----
+,1371:-----BEGIN CERTIFICATE-----
+MIIDxzCCAq+gAwIBAgITBn+USjDPzE90tfUwblTTt74KwzANBgkqhkiG9w0BAQsF
+ADCBmDELMAkGA1UEBhMCVVMxEDAOBgNVBAgTB0FyaXpvbmExEzARBgNVBAcTClNj
+b3R0c2RhbGUxJTAjBgNVBAoTHFN0YXJmaWVsZCBUZWNobm9sb2dpZXMsIEluYy4x
+OzA5BgNVBAMTMlN0YXJmaWVsZCBTZXJ2aWNlcyBSb290IENlcnRpZmljYXRlIEF1
+dGhvcml0eSAtIEcyMB4XDTE1MDUyNTEyMDAwMFoXDTM3MTIzMTAxMDAwMFowOTEL
+MAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEZMBcGA1UEAxMQQW1hem9uIFJv
+b3QgQ0EgMzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABCmXp8ZBf8ANm+gBG1bG
+8lKlui2yEujSLtf6ycXYqm0fc4E7O5hrOXwzpcVOho6AF2hiRVd9RFgdszflZwjr
+Zt6jggExMIIBLTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBhjAdBgNV
+HQ4EFgQUq7bb1waeN6wwhgeRcMecxBmxeMAwHwYDVR0jBBgwFoAUnF8A36oB1zAr
+OIiiuG1KnPIRkYMweAYIKwYBBQUHAQEEbDBqMC4GCCsGAQUFBzABhiJodHRwOi8v
+b2NzcC5yb290ZzIuYW1hem9udHJ1c3QuY29tMDgGCCsGAQUFBzAChixodHRwOi8v
+Y3J0LnJvb3RnMi5hbWF6b250cnVzdC5jb20vcm9vdGcyLmNlcjA9BgNVHR8ENjA0
+MDKgMKAuhixodHRwOi8vY3JsLnJvb3RnMi5hbWF6b250cnVzdC5jb20vcm9vdGcy
+LmNybDARBgNVHSAECjAIMAYGBFUdIAAwDQYJKoZIhvcNAQELBQADggEBAG5Z+hfC
+ycAuzqKJ4ClKK5VZUqjH4jYSzu3UVOLvHzoYk0rIVqFjjBJwa/L5MreP219CIdIX
+di3s9at8ZZR+tKsD4T02ZqO/43FQqnSkzF/G+OxYo3malxhuT9j7bNiA9WkCuqVV
+bUncQt79aEjDKht7viKQnoybiHB6dtWAXMNObcCviQMqTcoV+sQOpKJMvQanxUk+
+fKQLGKlkpu9zKNr2kWdx874JVpYhDCUzW2RX9TtQ04VT6J0xTEew55OJj02jNxHu
+Gijg0YLZtWLNWEXkNDkVpZozXbhuTM6GJKhwLn2rmgRgtFTWUDbeq3YE/7NHu+3a
+LOL51JEnEI+4hac=
+-----END CERTIFICATE-----
+,]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:6a5dd58a-3c33-4968-a150-d17280b10cfc;8:sockname;24:12:192.168.2.11;5:62211#]8:peername;24:14:184.35.105.135;3:443#]}11:client_conn;487:10:proxy_mode;7:regular;8:mitmcert;0:~19:timestamp_tls_setup;18:1795739982.8009338^13:timestamp_end;0:~15:timestamp_start;17:1795739982.630389^3:sni;20:go-updater.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_256_GCM_SHA384;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;0:]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:889bf48a-cde1-4ca4-861f-3e1c39352afb;8:sockname;19:9:127.0.0.1;4:8080#]8:peername;20:9:127.0.0.1;5:62210#]}5:error;0:~2:id;36:bd953f2e-d03a-4f09-be65-bd7165902fdc;4:type;4:http;7:version;2:21#}7505:9:websocket;0:~8:response;497:6:reason;0:,11:status_code;3:200#13:timestamp_end;17:1795739983.232596^15:timestamp_start;17:1795739983.230325^8:trailers;0:~7:content;173:)]}'
+{"response":{"protocol":"4.0","daystart":{"elapsed_days":7270},"apps":[{"appid":"adcocjohghhfpidemphmcmlmhnfgikei","status":"ok","updatecheck":{"status":"noupdate"}}]}},7:headers;142:40:4:date,29:Fri, 27 Nov 2026 00:39:43 GMT,]36:12:content-type,16:application/json,]24:14:content-length,3:173,]26:4:vary,15:Accept-Encoding,]]12:http_version;8:HTTP/2.0,}7:request;1696:4:path;11:/extensions,9:authority;20:go-updater.brave.com,6:scheme;5:https,6:method;4:POST,4:port;3:443#4:host;20:go-updater.brave.com;13:timestamp_end;17:1795739983.055291^15:timestamp_start;17:1795739983.053805^8:trailers;0:~7:content;809:{"request":{"@os":"mac","@updater":"BraveComponentUpdater","acceptformat":"crx3,download,puff,run,xz,zucc","apps":[{"appid":"adcocjohghhfpidemphmcmlmhnfgikei","cached_items":[{"sha256":"24d90f1614eb48020cc3b18553420d2fc7c34b6442f0222cd035ffaaf9a5fe9f"}],"enabled":true,"installdate":7270,"installsource":"ondemand","ping":{"ping_freshness":"{8ba9f713-bab4-4479-b6b8-d3a198f84658}","rd":7270},"updatecheck":{},"version":"1.0.495"}],"arch":"x64","dedup":"cr","hw":{},"ismachine":true,"os":{"arch":"x86_64","deviceformfactor":"desktop","platform":"Mac OS X","version":"14.8.3"},"prodchannel":"stable","prodversion":"158.1.100.59","protocol":"4.0","requestid":"{d3887ba3-0c97-43b8-8bbd-57b0c9f1872c}","sessionid":"{0e307060-47a9-4ff5-a6b3-ae1f0cc7cc7a}","updaterchannel":"stable","updaterversion":"158.1.100.59"}},7:headers;603:24:14:content-length,3:809,]55:15:braveservicekey,32:qztbjzBqJueQZLFkwTTJrieu8Vw3789u,]59:19:x-goog-update-appid,32:adcocjohghhfpidemphmcmlmhnfgikei,]36:27:x-goog-update-interactivity,2:fg,]63:21:x-goog-update-updater,34:BraveComponentUpdater-158.1.100.59,]36:12:content-type,16:application/json,]25:14:sec-fetch-site,4:none,]28:14:sec-fetch-mode,7:no-cors,]26:14:sec-fetch-dest,5:empty,]136:10:user-agent,117:Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36,]46:15:accept-encoding,23:gzip, deflate, br, zstd,]20:8:priority,6:u=4, i,]]12:http_version;8:HTTP/2.0,}6:backup;0:~17:timestamp_created;16:1795739983.05399^7:comment;0:;8:metadata;0:}6:marked;0:;9:is_replay;0:~11:intercepted;5:false!11:server_conn;4522:3:via;0:~19:timestamp_tcp_setup;17:1795739982.710476^7:address;30:20:go-updater.brave.com;3:443#]19:timestamp_tls_setup;17:1795739982.790509^13:timestamp_end;0:~15:timestamp_start;18:1795739982.6340249^3:sni;20:go-updater.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_128_GCM_SHA256;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;3964:1533:-----BEGIN CERTIFICATE-----
+MIIEPzCCA+SgAwIBAgIQDrxMA6KQkCWWHHnsrHnwzzAKBggqhkjOPQQDAjA9MQsw
+CQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMR0wGwYDVQQDExRBbWF6b24gRUNE
+U0EgMjU2IE0wMTAeFw0yNjA3MDQwMDAwMDBaFw0yNzAxMTcyMzU5NTlaMB8xHTAb
+BgNVBAMTFGdvLXVwZGF0ZXIuYnJhdmUuY29tMFkwEwYHKoZIzj0CAQYIKoZIzj0D
+AQcDQgAEPbsy5AnnKXUwbjEu+8hTlTfyAT186+Jybaw/XXlz57qQhs9Nt8QxVJdI
+NitK5OpKwEWq//uEkJLNsULxyqQEV6OCAuIwggLeMB8GA1UdIwQYMBaAFE9Z/LwG
+Fii/osjbCPvPEyS6aUJcMB0GA1UdDgQWBBR015D1/aVwVzbKkRO7yAT7eHTb4zAf
+BgNVHREEGDAWghRnby11cGRhdGVyLmJyYXZlLmNvbTATBgNVHSAEDDAKMAgGBmeB
+DAECATAOBgNVHQ8BAf8EBAMCA4gwEwYDVR0lBAwwCgYIKwYBBQUHAwEwOwYDVR0f
+BDQwMjAwoC6gLIYqaHR0cDovL2NybC5lMm0wMS5hbWF6b250cnVzdC5jb20vZTJt
+MDEuY3JsMHUGCCsGAQUFBwEBBGkwZzAtBggrBgEFBQcwAYYhaHR0cDovL29jc3Au
+ZTJtMDEuYW1hem9udHJ1c3QuY29tMDYGCCsGAQUFBzAChipodHRwOi8vY3J0LmUy
+bTAxLmFtYXpvbnRydXN0LmNvbS9lMm0wMS5jZXIwDAYDVR0TAQH/BAIwADCCAX0G
+CisGAQQB1nkCBAIEggFtBIIBaQFnAHYATGPcmOWcHauI9h6KPd6uj6tEozd7X5uU
+w/uhnPzBviYAAAGfKp7naAAABAMARzBFAiEAzSVVqKfjtQjtYicTz9awn42LfEjB
+l+Lwqtyu3EdMEj4CIAZ7osVwTRG1fGBa8vgGnWx5UOwAupJDxn5BxMGIBMakAHUA
+1tWNqdAXU/NqSqDHV0kCr+vH3CzTjNn3ZMgMiRkenwIAAAGfKp7nYAAABAMARjBE
+AiAvdONvzpjdDT+SrBkT17yXRAait3jOh519dg2E0GsrZQIgRrwOLIeUOxEHU+fD
+zKSUqDLSMr8w3psLKx2XpqnWVs0AdgBEwr0M6RQOZKXJSgGTClqhuzWXDgDuERaJ
+aCocRNe1ZgAAAZ8qnuegAAAEAwBHMEUCIGbvdVN0h5D2b5BjuRbytOBChYsiTaeX
+iBVyasvhsIAYAiEAnHKCw5HTviKOJkJx92wZ+M3gcM2ujYtRxGpooJou4U0wCgYI
+KoZIzj0EAwIDSQAwRgIhAIOwQD176S+EWQiEjM96cpfKr1ctXjeuYrUA4C2wQFPN
+AiEA46EMvfECV51uaKt+C1ErkxGKTk6gDMqQJdAwNmAZsaA=
+-----END CERTIFICATE-----
+,1042:-----BEGIN CERTIFICATE-----
+MIIC0zCCAnmgAwIBAgITB3MSZoTVd8D8+NOjQr6ob5T8jzAKBggqhkjOPQQDAjA5
+MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6b24g
+Um9vdCBDQSAzMB4XDTIyMDgyMzIyMzE0NloXDTMwMDgyMzIyMzE0NlowPTELMAkG
+A1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEdMBsGA1UEAxMUQW1hem9uIEVDRFNB
+IDI1NiBNMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAAT80w+2RwNHzyXmVUM/
+OUKBZpJkTzHyCKDl4sBrUfjzVjot/lNba9kYzMKSHYv95CUDoMaF2h2KAqx65uLQ
+Y8ago4IBWjCCAVYwEgYDVR0TAQH/BAgwBgEB/wIBADAOBgNVHQ8BAf8EBAMCAYYw
+HQYDVR0lBBYwFAYIKwYBBQUHAwEGCCsGAQUFBwMCMB0GA1UdDgQWBBRPWfy8BhYo
+v6LI2wj7zxMkumlCXDAfBgNVHSMEGDAWgBSrttvXBp43rDCGB5Fwx5zEGbF4wDB7
+BggrBgEFBQcBAQRvMG0wLwYIKwYBBQUHMAGGI2h0dHA6Ly9vY3NwLnJvb3RjYTMu
+YW1hem9udHJ1c3QuY29tMDoGCCsGAQUFBzAChi5odHRwOi8vY3J0LnJvb3RjYTMu
+YW1hem9udHJ1c3QuY29tL3Jvb3RjYTMuY2VyMD8GA1UdHwQ4MDYwNKAyoDCGLmh0
+dHA6Ly9jcmwucm9vdGNhMy5hbWF6b250cnVzdC5jb20vcm9vdGNhMy5jcmwwEwYD
+VR0gBAwwCjAIBgZngQwBAgEwCgYIKoZIzj0EAwIDSAAwRQIhALRfxq3SQIhj5xA4
+S5UAY/KlKqayZDpnbBdCDH8Kqmf/AiAUVZddALefnqRe+ifxN2FUp461LL6/cgVM
+EH3Ty27f1Q==
+-----END CERTIFICATE-----
+,1371:-----BEGIN CERTIFICATE-----
+MIIDxzCCAq+gAwIBAgITBn+USjDPzE90tfUwblTTt74KwzANBgkqhkiG9w0BAQsF
+ADCBmDELMAkGA1UEBhMCVVMxEDAOBgNVBAgTB0FyaXpvbmExEzARBgNVBAcTClNj
+b3R0c2RhbGUxJTAjBgNVBAoTHFN0YXJmaWVsZCBUZWNobm9sb2dpZXMsIEluYy4x
+OzA5BgNVBAMTMlN0YXJmaWVsZCBTZXJ2aWNlcyBSb290IENlcnRpZmljYXRlIEF1
+dGhvcml0eSAtIEcyMB4XDTE1MDUyNTEyMDAwMFoXDTM3MTIzMTAxMDAwMFowOTEL
+MAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEZMBcGA1UEAxMQQW1hem9uIFJv
+b3QgQ0EgMzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABCmXp8ZBf8ANm+gBG1bG
+8lKlui2yEujSLtf6ycXYqm0fc4E7O5hrOXwzpcVOho6AF2hiRVd9RFgdszflZwjr
+Zt6jggExMIIBLTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBhjAdBgNV
+HQ4EFgQUq7bb1waeN6wwhgeRcMecxBmxeMAwHwYDVR0jBBgwFoAUnF8A36oB1zAr
+OIiiuG1KnPIRkYMweAYIKwYBBQUHAQEEbDBqMC4GCCsGAQUFBzABhiJodHRwOi8v
+b2NzcC5yb290ZzIuYW1hem9udHJ1c3QuY29tMDgGCCsGAQUFBzAChixodHRwOi8v
+Y3J0LnJvb3RnMi5hbWF6b250cnVzdC5jb20vcm9vdGcyLmNlcjA9BgNVHR8ENjA0
+MDKgMKAuhixodHRwOi8vY3JsLnJvb3RnMi5hbWF6b250cnVzdC5jb20vcm9vdGcy
+LmNybDARBgNVHSAECjAIMAYGBFUdIAAwDQYJKoZIhvcNAQELBQADggEBAG5Z+hfC
+ycAuzqKJ4ClKK5VZUqjH4jYSzu3UVOLvHzoYk0rIVqFjjBJwa/L5MreP219CIdIX
+di3s9at8ZZR+tKsD4T02ZqO/43FQqnSkzF/G+OxYo3malxhuT9j7bNiA9WkCuqVV
+bUncQt79aEjDKht7viKQnoybiHB6dtWAXMNObcCviQMqTcoV+sQOpKJMvQanxUk+
+fKQLGKlkpu9zKNr2kWdx874JVpYhDCUzW2RX9TtQ04VT6J0xTEew55OJj02jNxHu
+Gijg0YLZtWLNWEXkNDkVpZozXbhuTM6GJKhwLn2rmgRgtFTWUDbeq3YE/7NHu+3a
+LOL51JEnEI+4hac=
+-----END CERTIFICATE-----
+,]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:6a5dd58a-3c33-4968-a150-d17280b10cfc;8:sockname;24:12:192.168.2.11;5:62211#]8:peername;24:14:184.35.105.135;3:443#]}11:client_conn;487:10:proxy_mode;7:regular;8:mitmcert;0:~19:timestamp_tls_setup;18:1795739982.8009338^13:timestamp_end;0:~15:timestamp_start;17:1795739982.630389^3:sni;20:go-updater.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_256_GCM_SHA384;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;0:]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:889bf48a-cde1-4ca4-861f-3e1c39352afb;8:sockname;19:9:127.0.0.1;4:8080#]8:peername;20:9:127.0.0.1;5:62210#]}5:error;0:~2:id;36:21151ae8-0b98-4d5d-922b-348d8635eda8;4:type;4:http;7:version;2:21#}7505:9:websocket;0:~8:response;497:6:reason;0:,11:status_code;3:200#13:timestamp_end;17:1795739983.313141^15:timestamp_start;17:1795739983.312512^8:trailers;0:~7:content;173:)]}'
+{"response":{"protocol":"4.0","daystart":{"elapsed_days":7270},"apps":[{"appid":"dkpggglmbjhgjhachikgmohmecomjndo","status":"ok","updatecheck":{"status":"noupdate"}}]}},7:headers;142:40:4:date,29:Fri, 27 Nov 2026 00:39:43 GMT,]36:12:content-type,16:application/json,]24:14:content-length,3:173,]26:4:vary,15:Accept-Encoding,]]12:http_version;8:HTTP/2.0,}7:request;1694:4:path;11:/extensions,9:authority;20:go-updater.brave.com,6:scheme;5:https,6:method;4:POST,4:port;3:443#4:host;20:go-updater.brave.com;13:timestamp_end;17:1795739983.240993^15:timestamp_start;17:1795739983.239271^8:trailers;0:~7:content;807:{"request":{"@os":"mac","@updater":"BraveComponentUpdater","acceptformat":"crx3,download,puff,run,xz,zucc","apps":[{"appid":"dkpggglmbjhgjhachikgmohmecomjndo","cached_items":[{"sha256":"925faa0d68a91520e4762217f7addb7746c23f33ba83abd1739b5ec1c84dd520"}],"enabled":true,"installdate":7270,"installsource":"ondemand","ping":{"ping_freshness":"{a37a8f89-67b9-4f44-b477-dca6f51590e0}","rd":7270},"updatecheck":{},"version":"1.0.0"}],"arch":"x64","dedup":"cr","hw":{},"ismachine":true,"os":{"arch":"x86_64","deviceformfactor":"desktop","platform":"Mac OS X","version":"14.8.3"},"prodchannel":"stable","prodversion":"158.1.100.59","protocol":"4.0","requestid":"{dce691be-3ad2-4910-aa00-b0abadc7eb3d}","sessionid":"{8fe995d8-3295-48ab-8c0c-c3bbec362b2d}","updaterchannel":"stable","updaterversion":"158.1.100.59"}},7:headers;603:24:14:content-length,3:807,]55:15:braveservicekey,32:qztbjzBqJueQZLFkwTTJrieu8Vw3789u,]59:19:x-goog-update-appid,32:dkpggglmbjhgjhachikgmohmecomjndo,]36:27:x-goog-update-interactivity,2:fg,]63:21:x-goog-update-updater,34:BraveComponentUpdater-158.1.100.59,]36:12:content-type,16:application/json,]25:14:sec-fetch-site,4:none,]28:14:sec-fetch-mode,7:no-cors,]26:14:sec-fetch-dest,5:empty,]136:10:user-agent,117:Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36,]46:15:accept-encoding,23:gzip, deflate, br, zstd,]20:8:priority,6:u=4, i,]]12:http_version;8:HTTP/2.0,}6:backup;0:~17:timestamp_created;18:1795739983.2397199^7:comment;0:;8:metadata;0:}6:marked;0:;9:is_replay;0:~11:intercepted;5:false!11:server_conn;4522:3:via;0:~19:timestamp_tcp_setup;17:1795739982.710476^7:address;30:20:go-updater.brave.com;3:443#]19:timestamp_tls_setup;17:1795739982.790509^13:timestamp_end;0:~15:timestamp_start;18:1795739982.6340249^3:sni;20:go-updater.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_128_GCM_SHA256;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;3964:1533:-----BEGIN CERTIFICATE-----
+MIIEPzCCA+SgAwIBAgIQDrxMA6KQkCWWHHnsrHnwzzAKBggqhkjOPQQDAjA9MQsw
+CQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMR0wGwYDVQQDExRBbWF6b24gRUNE
+U0EgMjU2IE0wMTAeFw0yNjA3MDQwMDAwMDBaFw0yNzAxMTcyMzU5NTlaMB8xHTAb
+BgNVBAMTFGdvLXVwZGF0ZXIuYnJhdmUuY29tMFkwEwYHKoZIzj0CAQYIKoZIzj0D
+AQcDQgAEPbsy5AnnKXUwbjEu+8hTlTfyAT186+Jybaw/XXlz57qQhs9Nt8QxVJdI
+NitK5OpKwEWq//uEkJLNsULxyqQEV6OCAuIwggLeMB8GA1UdIwQYMBaAFE9Z/LwG
+Fii/osjbCPvPEyS6aUJcMB0GA1UdDgQWBBR015D1/aVwVzbKkRO7yAT7eHTb4zAf
+BgNVHREEGDAWghRnby11cGRhdGVyLmJyYXZlLmNvbTATBgNVHSAEDDAKMAgGBmeB
+DAECATAOBgNVHQ8BAf8EBAMCA4gwEwYDVR0lBAwwCgYIKwYBBQUHAwEwOwYDVR0f
+BDQwMjAwoC6gLIYqaHR0cDovL2NybC5lMm0wMS5hbWF6b250cnVzdC5jb20vZTJt
+MDEuY3JsMHUGCCsGAQUFBwEBBGkwZzAtBggrBgEFBQcwAYYhaHR0cDovL29jc3Au
+ZTJtMDEuYW1hem9udHJ1c3QuY29tMDYGCCsGAQUFBzAChipodHRwOi8vY3J0LmUy
+bTAxLmFtYXpvbnRydXN0LmNvbS9lMm0wMS5jZXIwDAYDVR0TAQH/BAIwADCCAX0G
+CisGAQQB1nkCBAIEggFtBIIBaQFnAHYATGPcmOWcHauI9h6KPd6uj6tEozd7X5uU
+w/uhnPzBviYAAAGfKp7naAAABAMARzBFAiEAzSVVqKfjtQjtYicTz9awn42LfEjB
+l+Lwqtyu3EdMEj4CIAZ7osVwTRG1fGBa8vgGnWx5UOwAupJDxn5BxMGIBMakAHUA
+1tWNqdAXU/NqSqDHV0kCr+vH3CzTjNn3ZMgMiRkenwIAAAGfKp7nYAAABAMARjBE
+AiAvdONvzpjdDT+SrBkT17yXRAait3jOh519dg2E0GsrZQIgRrwOLIeUOxEHU+fD
+zKSUqDLSMr8w3psLKx2XpqnWVs0AdgBEwr0M6RQOZKXJSgGTClqhuzWXDgDuERaJ
+aCocRNe1ZgAAAZ8qnuegAAAEAwBHMEUCIGbvdVN0h5D2b5BjuRbytOBChYsiTaeX
+iBVyasvhsIAYAiEAnHKCw5HTviKOJkJx92wZ+M3gcM2ujYtRxGpooJou4U0wCgYI
+KoZIzj0EAwIDSQAwRgIhAIOwQD176S+EWQiEjM96cpfKr1ctXjeuYrUA4C2wQFPN
+AiEA46EMvfECV51uaKt+C1ErkxGKTk6gDMqQJdAwNmAZsaA=
+-----END CERTIFICATE-----
+,1042:-----BEGIN CERTIFICATE-----
+MIIC0zCCAnmgAwIBAgITB3MSZoTVd8D8+NOjQr6ob5T8jzAKBggqhkjOPQQDAjA5
+MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6b24g
+Um9vdCBDQSAzMB4XDTIyMDgyMzIyMzE0NloXDTMwMDgyMzIyMzE0NlowPTELMAkG
+A1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEdMBsGA1UEAxMUQW1hem9uIEVDRFNB
+IDI1NiBNMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAAT80w+2RwNHzyXmVUM/
+OUKBZpJkTzHyCKDl4sBrUfjzVjot/lNba9kYzMKSHYv95CUDoMaF2h2KAqx65uLQ
+Y8ago4IBWjCCAVYwEgYDVR0TAQH/BAgwBgEB/wIBADAOBgNVHQ8BAf8EBAMCAYYw
+HQYDVR0lBBYwFAYIKwYBBQUHAwEGCCsGAQUFBwMCMB0GA1UdDgQWBBRPWfy8BhYo
+v6LI2wj7zxMkumlCXDAfBgNVHSMEGDAWgBSrttvXBp43rDCGB5Fwx5zEGbF4wDB7
+BggrBgEFBQcBAQRvMG0wLwYIKwYBBQUHMAGGI2h0dHA6Ly9vY3NwLnJvb3RjYTMu
+YW1hem9udHJ1c3QuY29tMDoGCCsGAQUFBzAChi5odHRwOi8vY3J0LnJvb3RjYTMu
+YW1hem9udHJ1c3QuY29tL3Jvb3RjYTMuY2VyMD8GA1UdHwQ4MDYwNKAyoDCGLmh0
+dHA6Ly9jcmwucm9vdGNhMy5hbWF6b250cnVzdC5jb20vcm9vdGNhMy5jcmwwEwYD
+VR0gBAwwCjAIBgZngQwBAgEwCgYIKoZIzj0EAwIDSAAwRQIhALRfxq3SQIhj5xA4
+S5UAY/KlKqayZDpnbBdCDH8Kqmf/AiAUVZddALefnqRe+ifxN2FUp461LL6/cgVM
+EH3Ty27f1Q==
+-----END CERTIFICATE-----
+,1371:-----BEGIN CERTIFICATE-----
+MIIDxzCCAq+gAwIBAgITBn+USjDPzE90tfUwblTTt74KwzANBgkqhkiG9w0BAQsF
+ADCBmDELMAkGA1UEBhMCVVMxEDAOBgNVBAgTB0FyaXpvbmExEzARBgNVBAcTClNj
+b3R0c2RhbGUxJTAjBgNVBAoTHFN0YXJmaWVsZCBUZWNobm9sb2dpZXMsIEluYy4x
+OzA5BgNVBAMTMlN0YXJmaWVsZCBTZXJ2aWNlcyBSb290IENlcnRpZmljYXRlIEF1
+dGhvcml0eSAtIEcyMB4XDTE1MDUyNTEyMDAwMFoXDTM3MTIzMTAxMDAwMFowOTEL
+MAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEZMBcGA1UEAxMQQW1hem9uIFJv
+b3QgQ0EgMzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABCmXp8ZBf8ANm+gBG1bG
+8lKlui2yEujSLtf6ycXYqm0fc4E7O5hrOXwzpcVOho6AF2hiRVd9RFgdszflZwjr
+Zt6jggExMIIBLTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBhjAdBgNV
+HQ4EFgQUq7bb1waeN6wwhgeRcMecxBmxeMAwHwYDVR0jBBgwFoAUnF8A36oB1zAr
+OIiiuG1KnPIRkYMweAYIKwYBBQUHAQEEbDBqMC4GCCsGAQUFBzABhiJodHRwOi8v
+b2NzcC5yb290ZzIuYW1hem9udHJ1c3QuY29tMDgGCCsGAQUFBzAChixodHRwOi8v
+Y3J0LnJvb3RnMi5hbWF6b250cnVzdC5jb20vcm9vdGcyLmNlcjA9BgNVHR8ENjA0
+MDKgMKAuhixodHRwOi8vY3JsLnJvb3RnMi5hbWF6b250cnVzdC5jb20vcm9vdGcy
+LmNybDARBgNVHSAECjAIMAYGBFUdIAAwDQYJKoZIhvcNAQELBQADggEBAG5Z+hfC
+ycAuzqKJ4ClKK5VZUqjH4jYSzu3UVOLvHzoYk0rIVqFjjBJwa/L5MreP219CIdIX
+di3s9at8ZZR+tKsD4T02ZqO/43FQqnSkzF/G+OxYo3malxhuT9j7bNiA9WkCuqVV
+bUncQt79aEjDKht7viKQnoybiHB6dtWAXMNObcCviQMqTcoV+sQOpKJMvQanxUk+
+fKQLGKlkpu9zKNr2kWdx874JVpYhDCUzW2RX9TtQ04VT6J0xTEew55OJj02jNxHu
+Gijg0YLZtWLNWEXkNDkVpZozXbhuTM6GJKhwLn2rmgRgtFTWUDbeq3YE/7NHu+3a
+LOL51JEnEI+4hac=
+-----END CERTIFICATE-----
+,]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:6a5dd58a-3c33-4968-a150-d17280b10cfc;8:sockname;24:12:192.168.2.11;5:62211#]8:peername;24:14:184.35.105.135;3:443#]}11:client_conn;487:10:proxy_mode;7:regular;8:mitmcert;0:~19:timestamp_tls_setup;18:1795739982.8009338^13:timestamp_end;0:~15:timestamp_start;17:1795739982.630389^3:sni;20:go-updater.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_256_GCM_SHA384;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;0:]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:889bf48a-cde1-4ca4-861f-3e1c39352afb;8:sockname;19:9:127.0.0.1;4:8080#]8:peername;20:9:127.0.0.1;5:62210#]}5:error;0:~2:id;36:653811d2-34c5-47e6-bd01-27572e7e8558;4:type;4:http;7:version;2:21#}7505:9:websocket;0:~8:response;498:6:reason;0:,11:status_code;3:200#13:timestamp_end;18:1795739983.3932538^15:timestamp_start;17:1795739983.391424^8:trailers;0:~7:content;173:)]}'
+{"response":{"protocol":"4.0","daystart":{"elapsed_days":7270},"apps":[{"appid":"jmfhneobcdckobmonkfjkbknnjjnegoh","status":"ok","updatecheck":{"status":"noupdate"}}]}},7:headers;142:40:4:date,29:Fri, 27 Nov 2026 00:39:43 GMT,]36:12:content-type,16:application/json,]24:14:content-length,3:173,]26:4:vary,15:Accept-Encoding,]]12:http_version;8:HTTP/2.0,}7:request;1693:4:path;11:/extensions,9:authority;20:go-updater.brave.com,6:scheme;5:https,6:method;4:POST,4:port;3:443#4:host;20:go-updater.brave.com;13:timestamp_end;17:1795739983.320004^15:timestamp_start;16:1795739983.31792^8:trailers;0:~7:content;807:{"request":{"@os":"mac","@updater":"BraveComponentUpdater","acceptformat":"crx3,download,puff,run,xz,zucc","apps":[{"appid":"jmfhneobcdckobmonkfjkbknnjjnegoh","cached_items":[{"sha256":"2ba4512806ea8eaa1a1363942a23e30b9c942665549c61f90e089ec4ce1aefa4"}],"enabled":true,"installdate":7270,"installsource":"ondemand","ping":{"ping_freshness":"{57cc3662-954a-4e41-ab1e-ec3a4762c6c1}","rd":7270},"updatecheck":{},"version":"1.0.0"}],"arch":"x64","dedup":"cr","hw":{},"ismachine":true,"os":{"arch":"x86_64","deviceformfactor":"desktop","platform":"Mac OS X","version":"14.8.3"},"prodchannel":"stable","prodversion":"158.1.100.59","protocol":"4.0","requestid":"{e01f73be-db01-4729-8c47-92b97866fe82}","sessionid":"{8212b4b8-58e9-482a-9cdf-4f774162746a}","updaterchannel":"stable","updaterversion":"158.1.100.59"}},7:headers;603:24:14:content-length,3:807,]55:15:braveservicekey,32:qztbjzBqJueQZLFkwTTJrieu8Vw3789u,]59:19:x-goog-update-appid,32:jmfhneobcdckobmonkfjkbknnjjnegoh,]36:27:x-goog-update-interactivity,2:fg,]63:21:x-goog-update-updater,34:BraveComponentUpdater-158.1.100.59,]36:12:content-type,16:application/json,]25:14:sec-fetch-site,4:none,]28:14:sec-fetch-mode,7:no-cors,]26:14:sec-fetch-dest,5:empty,]136:10:user-agent,117:Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36,]46:15:accept-encoding,23:gzip, deflate, br, zstd,]20:8:priority,6:u=4, i,]]12:http_version;8:HTTP/2.0,}6:backup;0:~17:timestamp_created;18:1795739983.3184068^7:comment;0:;8:metadata;0:}6:marked;0:;9:is_replay;0:~11:intercepted;5:false!11:server_conn;4522:3:via;0:~19:timestamp_tcp_setup;17:1795739982.710476^7:address;30:20:go-updater.brave.com;3:443#]19:timestamp_tls_setup;17:1795739982.790509^13:timestamp_end;0:~15:timestamp_start;18:1795739982.6340249^3:sni;20:go-updater.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_128_GCM_SHA256;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;3964:1533:-----BEGIN CERTIFICATE-----
+MIIEPzCCA+SgAwIBAgIQDrxMA6KQkCWWHHnsrHnwzzAKBggqhkjOPQQDAjA9MQsw
+CQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMR0wGwYDVQQDExRBbWF6b24gRUNE
+U0EgMjU2IE0wMTAeFw0yNjA3MDQwMDAwMDBaFw0yNzAxMTcyMzU5NTlaMB8xHTAb
+BgNVBAMTFGdvLXVwZGF0ZXIuYnJhdmUuY29tMFkwEwYHKoZIzj0CAQYIKoZIzj0D
+AQcDQgAEPbsy5AnnKXUwbjEu+8hTlTfyAT186+Jybaw/XXlz57qQhs9Nt8QxVJdI
+NitK5OpKwEWq//uEkJLNsULxyqQEV6OCAuIwggLeMB8GA1UdIwQYMBaAFE9Z/LwG
+Fii/osjbCPvPEyS6aUJcMB0GA1UdDgQWBBR015D1/aVwVzbKkRO7yAT7eHTb4zAf
+BgNVHREEGDAWghRnby11cGRhdGVyLmJyYXZlLmNvbTATBgNVHSAEDDAKMAgGBmeB
+DAECATAOBgNVHQ8BAf8EBAMCA4gwEwYDVR0lBAwwCgYIKwYBBQUHAwEwOwYDVR0f
+BDQwMjAwoC6gLIYqaHR0cDovL2NybC5lMm0wMS5hbWF6b250cnVzdC5jb20vZTJt
+MDEuY3JsMHUGCCsGAQUFBwEBBGkwZzAtBggrBgEFBQcwAYYhaHR0cDovL29jc3Au
+ZTJtMDEuYW1hem9udHJ1c3QuY29tMDYGCCsGAQUFBzAChipodHRwOi8vY3J0LmUy
+bTAxLmFtYXpvbnRydXN0LmNvbS9lMm0wMS5jZXIwDAYDVR0TAQH/BAIwADCCAX0G
+CisGAQQB1nkCBAIEggFtBIIBaQFnAHYATGPcmOWcHauI9h6KPd6uj6tEozd7X5uU
+w/uhnPzBviYAAAGfKp7naAAABAMARzBFAiEAzSVVqKfjtQjtYicTz9awn42LfEjB
+l+Lwqtyu3EdMEj4CIAZ7osVwTRG1fGBa8vgGnWx5UOwAupJDxn5BxMGIBMakAHUA
+1tWNqdAXU/NqSqDHV0kCr+vH3CzTjNn3ZMgMiRkenwIAAAGfKp7nYAAABAMARjBE
+AiAvdONvzpjdDT+SrBkT17yXRAait3jOh519dg2E0GsrZQIgRrwOLIeUOxEHU+fD
+zKSUqDLSMr8w3psLKx2XpqnWVs0AdgBEwr0M6RQOZKXJSgGTClqhuzWXDgDuERaJ
+aCocRNe1ZgAAAZ8qnuegAAAEAwBHMEUCIGbvdVN0h5D2b5BjuRbytOBChYsiTaeX
+iBVyasvhsIAYAiEAnHKCw5HTviKOJkJx92wZ+M3gcM2ujYtRxGpooJou4U0wCgYI
+KoZIzj0EAwIDSQAwRgIhAIOwQD176S+EWQiEjM96cpfKr1ctXjeuYrUA4C2wQFPN
+AiEA46EMvfECV51uaKt+C1ErkxGKTk6gDMqQJdAwNmAZsaA=
+-----END CERTIFICATE-----
+,1042:-----BEGIN CERTIFICATE-----
+MIIC0zCCAnmgAwIBAgITB3MSZoTVd8D8+NOjQr6ob5T8jzAKBggqhkjOPQQDAjA5
+MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6b24g
+Um9vdCBDQSAzMB4XDTIyMDgyMzIyMzE0NloXDTMwMDgyMzIyMzE0NlowPTELMAkG
+A1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEdMBsGA1UEAxMUQW1hem9uIEVDRFNB
+IDI1NiBNMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAAT80w+2RwNHzyXmVUM/
+OUKBZpJkTzHyCKDl4sBrUfjzVjot/lNba9kYzMKSHYv95CUDoMaF2h2KAqx65uLQ
+Y8ago4IBWjCCAVYwEgYDVR0TAQH/BAgwBgEB/wIBADAOBgNVHQ8BAf8EBAMCAYYw
+HQYDVR0lBBYwFAYIKwYBBQUHAwEGCCsGAQUFBwMCMB0GA1UdDgQWBBRPWfy8BhYo
+v6LI2wj7zxMkumlCXDAfBgNVHSMEGDAWgBSrttvXBp43rDCGB5Fwx5zEGbF4wDB7
+BggrBgEFBQcBAQRvMG0wLwYIKwYBBQUHMAGGI2h0dHA6Ly9vY3NwLnJvb3RjYTMu
+YW1hem9udHJ1c3QuY29tMDoGCCsGAQUFBzAChi5odHRwOi8vY3J0LnJvb3RjYTMu
+YW1hem9udHJ1c3QuY29tL3Jvb3RjYTMuY2VyMD8GA1UdHwQ4MDYwNKAyoDCGLmh0
+dHA6Ly9jcmwucm9vdGNhMy5hbWF6b250cnVzdC5jb20vcm9vdGNhMy5jcmwwEwYD
+VR0gBAwwCjAIBgZngQwBAgEwCgYIKoZIzj0EAwIDSAAwRQIhALRfxq3SQIhj5xA4
+S5UAY/KlKqayZDpnbBdCDH8Kqmf/AiAUVZddALefnqRe+ifxN2FUp461LL6/cgVM
+EH3Ty27f1Q==
+-----END CERTIFICATE-----
+,1371:-----BEGIN CERTIFICATE-----
+MIIDxzCCAq+gAwIBAgITBn+USjDPzE90tfUwblTTt74KwzANBgkqhkiG9w0BAQsF
+ADCBmDELMAkGA1UEBhMCVVMxEDAOBgNVBAgTB0FyaXpvbmExEzARBgNVBAcTClNj
+b3R0c2RhbGUxJTAjBgNVBAoTHFN0YXJmaWVsZCBUZWNobm9sb2dpZXMsIEluYy4x
+OzA5BgNVBAMTMlN0YXJmaWVsZCBTZXJ2aWNlcyBSb290IENlcnRpZmljYXRlIEF1
+dGhvcml0eSAtIEcyMB4XDTE1MDUyNTEyMDAwMFoXDTM3MTIzMTAxMDAwMFowOTEL
+MAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEZMBcGA1UEAxMQQW1hem9uIFJv
+b3QgQ0EgMzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABCmXp8ZBf8ANm+gBG1bG
+8lKlui2yEujSLtf6ycXYqm0fc4E7O5hrOXwzpcVOho6AF2hiRVd9RFgdszflZwjr
+Zt6jggExMIIBLTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBhjAdBgNV
+HQ4EFgQUq7bb1waeN6wwhgeRcMecxBmxeMAwHwYDVR0jBBgwFoAUnF8A36oB1zAr
+OIiiuG1KnPIRkYMweAYIKwYBBQUHAQEEbDBqMC4GCCsGAQUFBzABhiJodHRwOi8v
+b2NzcC5yb290ZzIuYW1hem9udHJ1c3QuY29tMDgGCCsGAQUFBzAChixodHRwOi8v
+Y3J0LnJvb3RnMi5hbWF6b250cnVzdC5jb20vcm9vdGcyLmNlcjA9BgNVHR8ENjA0
+MDKgMKAuhixodHRwOi8vY3JsLnJvb3RnMi5hbWF6b250cnVzdC5jb20vcm9vdGcy
+LmNybDARBgNVHSAECjAIMAYGBFUdIAAwDQYJKoZIhvcNAQELBQADggEBAG5Z+hfC
+ycAuzqKJ4ClKK5VZUqjH4jYSzu3UVOLvHzoYk0rIVqFjjBJwa/L5MreP219CIdIX
+di3s9at8ZZR+tKsD4T02ZqO/43FQqnSkzF/G+OxYo3malxhuT9j7bNiA9WkCuqVV
+bUncQt79aEjDKht7viKQnoybiHB6dtWAXMNObcCviQMqTcoV+sQOpKJMvQanxUk+
+fKQLGKlkpu9zKNr2kWdx874JVpYhDCUzW2RX9TtQ04VT6J0xTEew55OJj02jNxHu
+Gijg0YLZtWLNWEXkNDkVpZozXbhuTM6GJKhwLn2rmgRgtFTWUDbeq3YE/7NHu+3a
+LOL51JEnEI+4hac=
+-----END CERTIFICATE-----
+,]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:6a5dd58a-3c33-4968-a150-d17280b10cfc;8:sockname;24:12:192.168.2.11;5:62211#]8:peername;24:14:184.35.105.135;3:443#]}11:client_conn;487:10:proxy_mode;7:regular;8:mitmcert;0:~19:timestamp_tls_setup;18:1795739982.8009338^13:timestamp_end;0:~15:timestamp_start;17:1795739982.630389^3:sni;20:go-updater.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_256_GCM_SHA384;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;0:]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:889bf48a-cde1-4ca4-861f-3e1c39352afb;8:sockname;19:9:127.0.0.1;4:8080#]8:peername;20:9:127.0.0.1;5:62210#]}5:error;0:~2:id;36:f138035d-2608-4b65-8cb4-b8190fa42bb4;4:type;4:http;7:version;2:21#}7509:9:websocket;0:~8:response;497:6:reason;0:,11:status_code;3:200#13:timestamp_end;17:1795739983.473309^15:timestamp_start;17:1795739983.472445^8:trailers;0:~7:content;173:)]}'
+{"response":{"protocol":"4.0","daystart":{"elapsed_days":7270},"apps":[{"appid":"cdbbhgbmjhfnhnmgeddbliobbofkgdhe","status":"ok","updatecheck":{"status":"noupdate"}}]}},7:headers;142:40:4:date,29:Fri, 27 Nov 2026 00:39:43 GMT,]36:12:content-type,16:application/json,]24:14:content-length,3:173,]26:4:vary,15:Accept-Encoding,]]12:http_version;8:HTTP/2.0,}7:request;1698:4:path;11:/extensions,9:authority;20:go-updater.brave.com,6:scheme;5:https,6:method;4:POST,4:port;3:443#4:host;20:go-updater.brave.com;13:timestamp_end;17:1795739983.399004^15:timestamp_start;17:1795739983.398056^8:trailers;0:~7:content;811:{"request":{"@os":"mac","@updater":"BraveComponentUpdater","acceptformat":"crx3,download,puff,run,xz,zucc","apps":[{"appid":"cdbbhgbmjhfnhnmgeddbliobbofkgdhe","cached_items":[{"sha256":"ad028bf0f0e223e23bc856687533802770d63776407993eb8c9b719723ff8da5"}],"enabled":true,"installdate":7270,"installsource":"ondemand","ping":{"ping_freshness":"{37d47a64-ab80-48f9-bc85-3db6cea21569}","rd":7270},"updatecheck":{},"version":"1.0.20275"}],"arch":"x64","dedup":"cr","hw":{},"ismachine":true,"os":{"arch":"x86_64","deviceformfactor":"desktop","platform":"Mac OS X","version":"14.8.3"},"prodchannel":"stable","prodversion":"158.1.100.59","protocol":"4.0","requestid":"{f77e8051-bc74-4479-a27b-f236b0badc12}","sessionid":"{dd3f9f10-c2ac-4adf-a8d2-95201011bb81}","updaterchannel":"stable","updaterversion":"158.1.100.59"}},7:headers;603:24:14:content-length,3:811,]55:15:braveservicekey,32:qztbjzBqJueQZLFkwTTJrieu8Vw3789u,]59:19:x-goog-update-appid,32:cdbbhgbmjhfnhnmgeddbliobbofkgdhe,]36:27:x-goog-update-interactivity,2:fg,]63:21:x-goog-update-updater,34:BraveComponentUpdater-158.1.100.59,]36:12:content-type,16:application/json,]25:14:sec-fetch-site,4:none,]28:14:sec-fetch-mode,7:no-cors,]26:14:sec-fetch-dest,5:empty,]136:10:user-agent,117:Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36,]46:15:accept-encoding,23:gzip, deflate, br, zstd,]20:8:priority,6:u=4, i,]]12:http_version;8:HTTP/2.0,}6:backup;0:~17:timestamp_created;18:1795739983.3983061^7:comment;0:;8:metadata;0:}6:marked;0:;9:is_replay;0:~11:intercepted;5:false!11:server_conn;4522:3:via;0:~19:timestamp_tcp_setup;17:1795739982.710476^7:address;30:20:go-updater.brave.com;3:443#]19:timestamp_tls_setup;17:1795739982.790509^13:timestamp_end;0:~15:timestamp_start;18:1795739982.6340249^3:sni;20:go-updater.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_128_GCM_SHA256;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;3964:1533:-----BEGIN CERTIFICATE-----
+MIIEPzCCA+SgAwIBAgIQDrxMA6KQkCWWHHnsrHnwzzAKBggqhkjOPQQDAjA9MQsw
+CQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMR0wGwYDVQQDExRBbWF6b24gRUNE
+U0EgMjU2IE0wMTAeFw0yNjA3MDQwMDAwMDBaFw0yNzAxMTcyMzU5NTlaMB8xHTAb
+BgNVBAMTFGdvLXVwZGF0ZXIuYnJhdmUuY29tMFkwEwYHKoZIzj0CAQYIKoZIzj0D
+AQcDQgAEPbsy5AnnKXUwbjEu+8hTlTfyAT186+Jybaw/XXlz57qQhs9Nt8QxVJdI
+NitK5OpKwEWq//uEkJLNsULxyqQEV6OCAuIwggLeMB8GA1UdIwQYMBaAFE9Z/LwG
+Fii/osjbCPvPEyS6aUJcMB0GA1UdDgQWBBR015D1/aVwVzbKkRO7yAT7eHTb4zAf
+BgNVHREEGDAWghRnby11cGRhdGVyLmJyYXZlLmNvbTATBgNVHSAEDDAKMAgGBmeB
+DAECATAOBgNVHQ8BAf8EBAMCA4gwEwYDVR0lBAwwCgYIKwYBBQUHAwEwOwYDVR0f
+BDQwMjAwoC6gLIYqaHR0cDovL2NybC5lMm0wMS5hbWF6b250cnVzdC5jb20vZTJt
+MDEuY3JsMHUGCCsGAQUFBwEBBGkwZzAtBggrBgEFBQcwAYYhaHR0cDovL29jc3Au
+ZTJtMDEuYW1hem9udHJ1c3QuY29tMDYGCCsGAQUFBzAChipodHRwOi8vY3J0LmUy
+bTAxLmFtYXpvbnRydXN0LmNvbS9lMm0wMS5jZXIwDAYDVR0TAQH/BAIwADCCAX0G
+CisGAQQB1nkCBAIEggFtBIIBaQFnAHYATGPcmOWcHauI9h6KPd6uj6tEozd7X5uU
+w/uhnPzBviYAAAGfKp7naAAABAMARzBFAiEAzSVVqKfjtQjtYicTz9awn42LfEjB
+l+Lwqtyu3EdMEj4CIAZ7osVwTRG1fGBa8vgGnWx5UOwAupJDxn5BxMGIBMakAHUA
+1tWNqdAXU/NqSqDHV0kCr+vH3CzTjNn3ZMgMiRkenwIAAAGfKp7nYAAABAMARjBE
+AiAvdONvzpjdDT+SrBkT17yXRAait3jOh519dg2E0GsrZQIgRrwOLIeUOxEHU+fD
+zKSUqDLSMr8w3psLKx2XpqnWVs0AdgBEwr0M6RQOZKXJSgGTClqhuzWXDgDuERaJ
+aCocRNe1ZgAAAZ8qnuegAAAEAwBHMEUCIGbvdVN0h5D2b5BjuRbytOBChYsiTaeX
+iBVyasvhsIAYAiEAnHKCw5HTviKOJkJx92wZ+M3gcM2ujYtRxGpooJou4U0wCgYI
+KoZIzj0EAwIDSQAwRgIhAIOwQD176S+EWQiEjM96cpfKr1ctXjeuYrUA4C2wQFPN
+AiEA46EMvfECV51uaKt+C1ErkxGKTk6gDMqQJdAwNmAZsaA=
+-----END CERTIFICATE-----
+,1042:-----BEGIN CERTIFICATE-----
+MIIC0zCCAnmgAwIBAgITB3MSZoTVd8D8+NOjQr6ob5T8jzAKBggqhkjOPQQDAjA5
+MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6b24g
+Um9vdCBDQSAzMB4XDTIyMDgyMzIyMzE0NloXDTMwMDgyMzIyMzE0NlowPTELMAkG
+A1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEdMBsGA1UEAxMUQW1hem9uIEVDRFNB
+IDI1NiBNMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAAT80w+2RwNHzyXmVUM/
+OUKBZpJkTzHyCKDl4sBrUfjzVjot/lNba9kYzMKSHYv95CUDoMaF2h2KAqx65uLQ
+Y8ago4IBWjCCAVYwEgYDVR0TAQH/BAgwBgEB/wIBADAOBgNVHQ8BAf8EBAMCAYYw
+HQYDVR0lBBYwFAYIKwYBBQUHAwEGCCsGAQUFBwMCMB0GA1UdDgQWBBRPWfy8BhYo
+v6LI2wj7zxMkumlCXDAfBgNVHSMEGDAWgBSrttvXBp43rDCGB5Fwx5zEGbF4wDB7
+BggrBgEFBQcBAQRvMG0wLwYIKwYBBQUHMAGGI2h0dHA6Ly9vY3NwLnJvb3RjYTMu
+YW1hem9udHJ1c3QuY29tMDoGCCsGAQUFBzAChi5odHRwOi8vY3J0LnJvb3RjYTMu
+YW1hem9udHJ1c3QuY29tL3Jvb3RjYTMuY2VyMD8GA1UdHwQ4MDYwNKAyoDCGLmh0
+dHA6Ly9jcmwucm9vdGNhMy5hbWF6b250cnVzdC5jb20vcm9vdGNhMy5jcmwwEwYD
+VR0gBAwwCjAIBgZngQwBAgEwCgYIKoZIzj0EAwIDSAAwRQIhALRfxq3SQIhj5xA4
+S5UAY/KlKqayZDpnbBdCDH8Kqmf/AiAUVZddALefnqRe+ifxN2FUp461LL6/cgVM
+EH3Ty27f1Q==
+-----END CERTIFICATE-----
+,1371:-----BEGIN CERTIFICATE-----
+MIIDxzCCAq+gAwIBAgITBn+USjDPzE90tfUwblTTt74KwzANBgkqhkiG9w0BAQsF
+ADCBmDELMAkGA1UEBhMCVVMxEDAOBgNVBAgTB0FyaXpvbmExEzARBgNVBAcTClNj
+b3R0c2RhbGUxJTAjBgNVBAoTHFN0YXJmaWVsZCBUZWNobm9sb2dpZXMsIEluYy4x
+OzA5BgNVBAMTMlN0YXJmaWVsZCBTZXJ2aWNlcyBSb290IENlcnRpZmljYXRlIEF1
+dGhvcml0eSAtIEcyMB4XDTE1MDUyNTEyMDAwMFoXDTM3MTIzMTAxMDAwMFowOTEL
+MAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEZMBcGA1UEAxMQQW1hem9uIFJv
+b3QgQ0EgMzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABCmXp8ZBf8ANm+gBG1bG
+8lKlui2yEujSLtf6ycXYqm0fc4E7O5hrOXwzpcVOho6AF2hiRVd9RFgdszflZwjr
+Zt6jggExMIIBLTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBhjAdBgNV
+HQ4EFgQUq7bb1waeN6wwhgeRcMecxBmxeMAwHwYDVR0jBBgwFoAUnF8A36oB1zAr
+OIiiuG1KnPIRkYMweAYIKwYBBQUHAQEEbDBqMC4GCCsGAQUFBzABhiJodHRwOi8v
+b2NzcC5yb290ZzIuYW1hem9udHJ1c3QuY29tMDgGCCsGAQUFBzAChixodHRwOi8v
+Y3J0LnJvb3RnMi5hbWF6b250cnVzdC5jb20vcm9vdGcyLmNlcjA9BgNVHR8ENjA0
+MDKgMKAuhixodHRwOi8vY3JsLnJvb3RnMi5hbWF6b250cnVzdC5jb20vcm9vdGcy
+LmNybDARBgNVHSAECjAIMAYGBFUdIAAwDQYJKoZIhvcNAQELBQADggEBAG5Z+hfC
+ycAuzqKJ4ClKK5VZUqjH4jYSzu3UVOLvHzoYk0rIVqFjjBJwa/L5MreP219CIdIX
+di3s9at8ZZR+tKsD4T02ZqO/43FQqnSkzF/G+OxYo3malxhuT9j7bNiA9WkCuqVV
+bUncQt79aEjDKht7viKQnoybiHB6dtWAXMNObcCviQMqTcoV+sQOpKJMvQanxUk+
+fKQLGKlkpu9zKNr2kWdx874JVpYhDCUzW2RX9TtQ04VT6J0xTEew55OJj02jNxHu
+Gijg0YLZtWLNWEXkNDkVpZozXbhuTM6GJKhwLn2rmgRgtFTWUDbeq3YE/7NHu+3a
+LOL51JEnEI+4hac=
+-----END CERTIFICATE-----
+,]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:6a5dd58a-3c33-4968-a150-d17280b10cfc;8:sockname;24:12:192.168.2.11;5:62211#]8:peername;24:14:184.35.105.135;3:443#]}11:client_conn;487:10:proxy_mode;7:regular;8:mitmcert;0:~19:timestamp_tls_setup;18:1795739982.8009338^13:timestamp_end;0:~15:timestamp_start;17:1795739982.630389^3:sni;20:go-updater.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_256_GCM_SHA384;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;0:]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:889bf48a-cde1-4ca4-861f-3e1c39352afb;8:sockname;19:9:127.0.0.1;4:8080#]8:peername;20:9:127.0.0.1;5:62210#]}5:error;0:~2:id;36:b1ae7fc0-33fc-4bcf-8b00-5765dcb794f6;4:type;4:http;7:version;2:21#}7509:9:websocket;0:~8:response;498:6:reason;0:,11:status_code;3:200#13:timestamp_end;18:1795739983.5504708^15:timestamp_start;17:1795739983.549603^8:trailers;0:~7:content;173:)]}'
+{"response":{"protocol":"4.0","daystart":{"elapsed_days":7270},"apps":[{"appid":"kihnoaefogbkmblfimmibknnmkllbhlf","status":"ok","updatecheck":{"status":"noupdate"}}]}},7:headers;142:40:4:date,29:Fri, 27 Nov 2026 00:39:43 GMT,]36:12:content-type,16:application/json,]24:14:content-length,3:173,]26:4:vary,15:Accept-Encoding,]]12:http_version;8:HTTP/2.0,}7:request;1698:4:path;11:/extensions,9:authority;20:go-updater.brave.com,6:scheme;5:https,6:method;4:POST,4:port;3:443#4:host;20:go-updater.brave.com;13:timestamp_end;18:1795739983.4794729^15:timestamp_start;17:1795739983.478474^8:trailers;0:~7:content;810:{"request":{"@os":"mac","@updater":"BraveComponentUpdater","acceptformat":"crx3,download,puff,run,xz,zucc","apps":[{"appid":"kihnoaefogbkmblfimmibknnmkllbhlf","cached_items":[{"sha256":"77844bc3e70697c22d02addaf9396ce1189ff96f44106caa01fd26bc51440c2d"}],"enabled":true,"installdate":7270,"installsource":"ondemand","ping":{"ping_freshness":"{f6a09c41-2bd7-486f-9a23-781674355df7}","rd":7270},"updatecheck":{},"version":"1.0.9553"}],"arch":"x64","dedup":"cr","hw":{},"ismachine":true,"os":{"arch":"x86_64","deviceformfactor":"desktop","platform":"Mac OS X","version":"14.8.3"},"prodchannel":"stable","prodversion":"158.1.100.59","protocol":"4.0","requestid":"{29e5c711-313b-4884-b585-d6716fad562e}","sessionid":"{f37bd356-7baf-4f46-83b7-74d54e59bb78}","updaterchannel":"stable","updaterversion":"158.1.100.59"}},7:headers;603:24:14:content-length,3:810,]55:15:braveservicekey,32:qztbjzBqJueQZLFkwTTJrieu8Vw3789u,]59:19:x-goog-update-appid,32:kihnoaefogbkmblfimmibknnmkllbhlf,]36:27:x-goog-update-interactivity,2:fg,]63:21:x-goog-update-updater,34:BraveComponentUpdater-158.1.100.59,]36:12:content-type,16:application/json,]25:14:sec-fetch-site,4:none,]28:14:sec-fetch-mode,7:no-cors,]26:14:sec-fetch-dest,5:empty,]136:10:user-agent,117:Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36,]46:15:accept-encoding,23:gzip, deflate, br, zstd,]20:8:priority,6:u=4, i,]]12:http_version;8:HTTP/2.0,}6:backup;0:~17:timestamp_created;17:1795739983.478733^7:comment;0:;8:metadata;0:}6:marked;0:;9:is_replay;0:~11:intercepted;5:false!11:server_conn;4522:3:via;0:~19:timestamp_tcp_setup;17:1795739982.710476^7:address;30:20:go-updater.brave.com;3:443#]19:timestamp_tls_setup;17:1795739982.790509^13:timestamp_end;0:~15:timestamp_start;18:1795739982.6340249^3:sni;20:go-updater.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_128_GCM_SHA256;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;3964:1533:-----BEGIN CERTIFICATE-----
+MIIEPzCCA+SgAwIBAgIQDrxMA6KQkCWWHHnsrHnwzzAKBggqhkjOPQQDAjA9MQsw
+CQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMR0wGwYDVQQDExRBbWF6b24gRUNE
+U0EgMjU2IE0wMTAeFw0yNjA3MDQwMDAwMDBaFw0yNzAxMTcyMzU5NTlaMB8xHTAb
+BgNVBAMTFGdvLXVwZGF0ZXIuYnJhdmUuY29tMFkwEwYHKoZIzj0CAQYIKoZIzj0D
+AQcDQgAEPbsy5AnnKXUwbjEu+8hTlTfyAT186+Jybaw/XXlz57qQhs9Nt8QxVJdI
+NitK5OpKwEWq//uEkJLNsULxyqQEV6OCAuIwggLeMB8GA1UdIwQYMBaAFE9Z/LwG
+Fii/osjbCPvPEyS6aUJcMB0GA1UdDgQWBBR015D1/aVwVzbKkRO7yAT7eHTb4zAf
+BgNVHREEGDAWghRnby11cGRhdGVyLmJyYXZlLmNvbTATBgNVHSAEDDAKMAgGBmeB
+DAECATAOBgNVHQ8BAf8EBAMCA4gwEwYDVR0lBAwwCgYIKwYBBQUHAwEwOwYDVR0f
+BDQwMjAwoC6gLIYqaHR0cDovL2NybC5lMm0wMS5hbWF6b250cnVzdC5jb20vZTJt
+MDEuY3JsMHUGCCsGAQUFBwEBBGkwZzAtBggrBgEFBQcwAYYhaHR0cDovL29jc3Au
+ZTJtMDEuYW1hem9udHJ1c3QuY29tMDYGCCsGAQUFBzAChipodHRwOi8vY3J0LmUy
+bTAxLmFtYXpvbnRydXN0LmNvbS9lMm0wMS5jZXIwDAYDVR0TAQH/BAIwADCCAX0G
+CisGAQQB1nkCBAIEggFtBIIBaQFnAHYATGPcmOWcHauI9h6KPd6uj6tEozd7X5uU
+w/uhnPzBviYAAAGfKp7naAAABAMARzBFAiEAzSVVqKfjtQjtYicTz9awn42LfEjB
+l+Lwqtyu3EdMEj4CIAZ7osVwTRG1fGBa8vgGnWx5UOwAupJDxn5BxMGIBMakAHUA
+1tWNqdAXU/NqSqDHV0kCr+vH3CzTjNn3ZMgMiRkenwIAAAGfKp7nYAAABAMARjBE
+AiAvdONvzpjdDT+SrBkT17yXRAait3jOh519dg2E0GsrZQIgRrwOLIeUOxEHU+fD
+zKSUqDLSMr8w3psLKx2XpqnWVs0AdgBEwr0M6RQOZKXJSgGTClqhuzWXDgDuERaJ
+aCocRNe1ZgAAAZ8qnuegAAAEAwBHMEUCIGbvdVN0h5D2b5BjuRbytOBChYsiTaeX
+iBVyasvhsIAYAiEAnHKCw5HTviKOJkJx92wZ+M3gcM2ujYtRxGpooJou4U0wCgYI
+KoZIzj0EAwIDSQAwRgIhAIOwQD176S+EWQiEjM96cpfKr1ctXjeuYrUA4C2wQFPN
+AiEA46EMvfECV51uaKt+C1ErkxGKTk6gDMqQJdAwNmAZsaA=
+-----END CERTIFICATE-----
+,1042:-----BEGIN CERTIFICATE-----
+MIIC0zCCAnmgAwIBAgITB3MSZoTVd8D8+NOjQr6ob5T8jzAKBggqhkjOPQQDAjA5
+MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6b24g
+Um9vdCBDQSAzMB4XDTIyMDgyMzIyMzE0NloXDTMwMDgyMzIyMzE0NlowPTELMAkG
+A1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEdMBsGA1UEAxMUQW1hem9uIEVDRFNB
+IDI1NiBNMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAAT80w+2RwNHzyXmVUM/
+OUKBZpJkTzHyCKDl4sBrUfjzVjot/lNba9kYzMKSHYv95CUDoMaF2h2KAqx65uLQ
+Y8ago4IBWjCCAVYwEgYDVR0TAQH/BAgwBgEB/wIBADAOBgNVHQ8BAf8EBAMCAYYw
+HQYDVR0lBBYwFAYIKwYBBQUHAwEGCCsGAQUFBwMCMB0GA1UdDgQWBBRPWfy8BhYo
+v6LI2wj7zxMkumlCXDAfBgNVHSMEGDAWgBSrttvXBp43rDCGB5Fwx5zEGbF4wDB7
+BggrBgEFBQcBAQRvMG0wLwYIKwYBBQUHMAGGI2h0dHA6Ly9vY3NwLnJvb3RjYTMu
+YW1hem9udHJ1c3QuY29tMDoGCCsGAQUFBzAChi5odHRwOi8vY3J0LnJvb3RjYTMu
+YW1hem9udHJ1c3QuY29tL3Jvb3RjYTMuY2VyMD8GA1UdHwQ4MDYwNKAyoDCGLmh0
+dHA6Ly9jcmwucm9vdGNhMy5hbWF6b250cnVzdC5jb20vcm9vdGNhMy5jcmwwEwYD
+VR0gBAwwCjAIBgZngQwBAgEwCgYIKoZIzj0EAwIDSAAwRQIhALRfxq3SQIhj5xA4
+S5UAY/KlKqayZDpnbBdCDH8Kqmf/AiAUVZddALefnqRe+ifxN2FUp461LL6/cgVM
+EH3Ty27f1Q==
+-----END CERTIFICATE-----
+,1371:-----BEGIN CERTIFICATE-----
+MIIDxzCCAq+gAwIBAgITBn+USjDPzE90tfUwblTTt74KwzANBgkqhkiG9w0BAQsF
+ADCBmDELMAkGA1UEBhMCVVMxEDAOBgNVBAgTB0FyaXpvbmExEzARBgNVBAcTClNj
+b3R0c2RhbGUxJTAjBgNVBAoTHFN0YXJmaWVsZCBUZWNobm9sb2dpZXMsIEluYy4x
+OzA5BgNVBAMTMlN0YXJmaWVsZCBTZXJ2aWNlcyBSb290IENlcnRpZmljYXRlIEF1
+dGhvcml0eSAtIEcyMB4XDTE1MDUyNTEyMDAwMFoXDTM3MTIzMTAxMDAwMFowOTEL
+MAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEZMBcGA1UEAxMQQW1hem9uIFJv
+b3QgQ0EgMzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABCmXp8ZBf8ANm+gBG1bG
+8lKlui2yEujSLtf6ycXYqm0fc4E7O5hrOXwzpcVOho6AF2hiRVd9RFgdszflZwjr
+Zt6jggExMIIBLTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBhjAdBgNV
+HQ4EFgQUq7bb1waeN6wwhgeRcMecxBmxeMAwHwYDVR0jBBgwFoAUnF8A36oB1zAr
+OIiiuG1KnPIRkYMweAYIKwYBBQUHAQEEbDBqMC4GCCsGAQUFBzABhiJodHRwOi8v
+b2NzcC5yb290ZzIuYW1hem9udHJ1c3QuY29tMDgGCCsGAQUFBzAChixodHRwOi8v
+Y3J0LnJvb3RnMi5hbWF6b250cnVzdC5jb20vcm9vdGcyLmNlcjA9BgNVHR8ENjA0
+MDKgMKAuhixodHRwOi8vY3JsLnJvb3RnMi5hbWF6b250cnVzdC5jb20vcm9vdGcy
+LmNybDARBgNVHSAECjAIMAYGBFUdIAAwDQYJKoZIhvcNAQELBQADggEBAG5Z+hfC
+ycAuzqKJ4ClKK5VZUqjH4jYSzu3UVOLvHzoYk0rIVqFjjBJwa/L5MreP219CIdIX
+di3s9at8ZZR+tKsD4T02ZqO/43FQqnSkzF/G+OxYo3malxhuT9j7bNiA9WkCuqVV
+bUncQt79aEjDKht7viKQnoybiHB6dtWAXMNObcCviQMqTcoV+sQOpKJMvQanxUk+
+fKQLGKlkpu9zKNr2kWdx874JVpYhDCUzW2RX9TtQ04VT6J0xTEew55OJj02jNxHu
+Gijg0YLZtWLNWEXkNDkVpZozXbhuTM6GJKhwLn2rmgRgtFTWUDbeq3YE/7NHu+3a
+LOL51JEnEI+4hac=
+-----END CERTIFICATE-----
+,]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:6a5dd58a-3c33-4968-a150-d17280b10cfc;8:sockname;24:12:192.168.2.11;5:62211#]8:peername;24:14:184.35.105.135;3:443#]}11:client_conn;487:10:proxy_mode;7:regular;8:mitmcert;0:~19:timestamp_tls_setup;18:1795739982.8009338^13:timestamp_end;0:~15:timestamp_start;17:1795739982.630389^3:sni;20:go-updater.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_256_GCM_SHA384;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;0:]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:889bf48a-cde1-4ca4-861f-3e1c39352afb;8:sockname;19:9:127.0.0.1;4:8080#]8:peername;20:9:127.0.0.1;5:62210#]}5:error;0:~2:id;36:2ef800cb-7b79-4166-b0d9-8c5199334c22;4:type;4:http;7:version;2:21#}7508:9:websocket;0:~8:response;497:6:reason;0:,11:status_code;3:200#13:timestamp_end;16:1795739983.62757^15:timestamp_start;18:1795739983.6264699^8:trailers;0:~7:content;173:)]}'
+{"response":{"protocol":"4.0","daystart":{"elapsed_days":7270},"apps":[{"appid":"bfpgedeaaibpoidldhjcknekahbikncb","status":"ok","updatecheck":{"status":"noupdate"}}]}},7:headers;142:40:4:date,29:Fri, 27 Nov 2026 00:39:43 GMT,]36:12:content-type,16:application/json,]24:14:content-length,3:173,]26:4:vary,15:Accept-Encoding,]]12:http_version;8:HTTP/2.0,}7:request;1698:4:path;11:/extensions,9:authority;20:go-updater.brave.com,6:scheme;5:https,6:method;4:POST,4:port;3:443#4:host;20:go-updater.brave.com;13:timestamp_end;16:1795739983.55665^15:timestamp_start;18:1795739983.5560021^8:trailers;0:~7:content;811:{"request":{"@os":"mac","@updater":"BraveComponentUpdater","acceptformat":"crx3,download,puff,run,xz,zucc","apps":[{"appid":"bfpgedeaaibpoidldhjcknekahbikncb","cached_items":[{"sha256":"bceacfcb558bc3d1a7f2fa7367115c69e118efa08f8eb814a3f7854878e80289"}],"enabled":true,"installdate":7270,"installsource":"ondemand","ping":{"ping_freshness":"{7ddc863e-a449-40d2-ace9-e150fc1b8d4d}","rd":7270},"updatecheck":{},"version":"1.0.16897"}],"arch":"x64","dedup":"cr","hw":{},"ismachine":true,"os":{"arch":"x86_64","deviceformfactor":"desktop","platform":"Mac OS X","version":"14.8.3"},"prodchannel":"stable","prodversion":"158.1.100.59","protocol":"4.0","requestid":"{0ea09b3c-e9e5-4a1e-962b-1fe0bea637db}","sessionid":"{c3134bac-561b-4254-9acb-bcdf0622915d}","updaterchannel":"stable","updaterversion":"158.1.100.59"}},7:headers;603:24:14:content-length,3:811,]55:15:braveservicekey,32:qztbjzBqJueQZLFkwTTJrieu8Vw3789u,]59:19:x-goog-update-appid,32:bfpgedeaaibpoidldhjcknekahbikncb,]36:27:x-goog-update-interactivity,2:fg,]63:21:x-goog-update-updater,34:BraveComponentUpdater-158.1.100.59,]36:12:content-type,16:application/json,]25:14:sec-fetch-site,4:none,]28:14:sec-fetch-mode,7:no-cors,]26:14:sec-fetch-dest,5:empty,]136:10:user-agent,117:Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36,]46:15:accept-encoding,23:gzip, deflate, br, zstd,]20:8:priority,6:u=4, i,]]12:http_version;8:HTTP/2.0,}6:backup;0:~17:timestamp_created;17:1795739983.556182^7:comment;0:;8:metadata;0:}6:marked;0:;9:is_replay;0:~11:intercepted;5:false!11:server_conn;4522:3:via;0:~19:timestamp_tcp_setup;17:1795739982.710476^7:address;30:20:go-updater.brave.com;3:443#]19:timestamp_tls_setup;17:1795739982.790509^13:timestamp_end;0:~15:timestamp_start;18:1795739982.6340249^3:sni;20:go-updater.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_128_GCM_SHA256;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;3964:1533:-----BEGIN CERTIFICATE-----
+MIIEPzCCA+SgAwIBAgIQDrxMA6KQkCWWHHnsrHnwzzAKBggqhkjOPQQDAjA9MQsw
+CQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMR0wGwYDVQQDExRBbWF6b24gRUNE
+U0EgMjU2IE0wMTAeFw0yNjA3MDQwMDAwMDBaFw0yNzAxMTcyMzU5NTlaMB8xHTAb
+BgNVBAMTFGdvLXVwZGF0ZXIuYnJhdmUuY29tMFkwEwYHKoZIzj0CAQYIKoZIzj0D
+AQcDQgAEPbsy5AnnKXUwbjEu+8hTlTfyAT186+Jybaw/XXlz57qQhs9Nt8QxVJdI
+NitK5OpKwEWq//uEkJLNsULxyqQEV6OCAuIwggLeMB8GA1UdIwQYMBaAFE9Z/LwG
+Fii/osjbCPvPEyS6aUJcMB0GA1UdDgQWBBR015D1/aVwVzbKkRO7yAT7eHTb4zAf
+BgNVHREEGDAWghRnby11cGRhdGVyLmJyYXZlLmNvbTATBgNVHSAEDDAKMAgGBmeB
+DAECATAOBgNVHQ8BAf8EBAMCA4gwEwYDVR0lBAwwCgYIKwYBBQUHAwEwOwYDVR0f
+BDQwMjAwoC6gLIYqaHR0cDovL2NybC5lMm0wMS5hbWF6b250cnVzdC5jb20vZTJt
+MDEuY3JsMHUGCCsGAQUFBwEBBGkwZzAtBggrBgEFBQcwAYYhaHR0cDovL29jc3Au
+ZTJtMDEuYW1hem9udHJ1c3QuY29tMDYGCCsGAQUFBzAChipodHRwOi8vY3J0LmUy
+bTAxLmFtYXpvbnRydXN0LmNvbS9lMm0wMS5jZXIwDAYDVR0TAQH/BAIwADCCAX0G
+CisGAQQB1nkCBAIEggFtBIIBaQFnAHYATGPcmOWcHauI9h6KPd6uj6tEozd7X5uU
+w/uhnPzBviYAAAGfKp7naAAABAMARzBFAiEAzSVVqKfjtQjtYicTz9awn42LfEjB
+l+Lwqtyu3EdMEj4CIAZ7osVwTRG1fGBa8vgGnWx5UOwAupJDxn5BxMGIBMakAHUA
+1tWNqdAXU/NqSqDHV0kCr+vH3CzTjNn3ZMgMiRkenwIAAAGfKp7nYAAABAMARjBE
+AiAvdONvzpjdDT+SrBkT17yXRAait3jOh519dg2E0GsrZQIgRrwOLIeUOxEHU+fD
+zKSUqDLSMr8w3psLKx2XpqnWVs0AdgBEwr0M6RQOZKXJSgGTClqhuzWXDgDuERaJ
+aCocRNe1ZgAAAZ8qnuegAAAEAwBHMEUCIGbvdVN0h5D2b5BjuRbytOBChYsiTaeX
+iBVyasvhsIAYAiEAnHKCw5HTviKOJkJx92wZ+M3gcM2ujYtRxGpooJou4U0wCgYI
+KoZIzj0EAwIDSQAwRgIhAIOwQD176S+EWQiEjM96cpfKr1ctXjeuYrUA4C2wQFPN
+AiEA46EMvfECV51uaKt+C1ErkxGKTk6gDMqQJdAwNmAZsaA=
+-----END CERTIFICATE-----
+,1042:-----BEGIN CERTIFICATE-----
+MIIC0zCCAnmgAwIBAgITB3MSZoTVd8D8+NOjQr6ob5T8jzAKBggqhkjOPQQDAjA5
+MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6b24g
+Um9vdCBDQSAzMB4XDTIyMDgyMzIyMzE0NloXDTMwMDgyMzIyMzE0NlowPTELMAkG
+A1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEdMBsGA1UEAxMUQW1hem9uIEVDRFNB
+IDI1NiBNMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAAT80w+2RwNHzyXmVUM/
+OUKBZpJkTzHyCKDl4sBrUfjzVjot/lNba9kYzMKSHYv95CUDoMaF2h2KAqx65uLQ
+Y8ago4IBWjCCAVYwEgYDVR0TAQH/BAgwBgEB/wIBADAOBgNVHQ8BAf8EBAMCAYYw
+HQYDVR0lBBYwFAYIKwYBBQUHAwEGCCsGAQUFBwMCMB0GA1UdDgQWBBRPWfy8BhYo
+v6LI2wj7zxMkumlCXDAfBgNVHSMEGDAWgBSrttvXBp43rDCGB5Fwx5zEGbF4wDB7
+BggrBgEFBQcBAQRvMG0wLwYIKwYBBQUHMAGGI2h0dHA6Ly9vY3NwLnJvb3RjYTMu
+YW1hem9udHJ1c3QuY29tMDoGCCsGAQUFBzAChi5odHRwOi8vY3J0LnJvb3RjYTMu
+YW1hem9udHJ1c3QuY29tL3Jvb3RjYTMuY2VyMD8GA1UdHwQ4MDYwNKAyoDCGLmh0
+dHA6Ly9jcmwucm9vdGNhMy5hbWF6b250cnVzdC5jb20vcm9vdGNhMy5jcmwwEwYD
+VR0gBAwwCjAIBgZngQwBAgEwCgYIKoZIzj0EAwIDSAAwRQIhALRfxq3SQIhj5xA4
+S5UAY/KlKqayZDpnbBdCDH8Kqmf/AiAUVZddALefnqRe+ifxN2FUp461LL6/cgVM
+EH3Ty27f1Q==
+-----END CERTIFICATE-----
+,1371:-----BEGIN CERTIFICATE-----
+MIIDxzCCAq+gAwIBAgITBn+USjDPzE90tfUwblTTt74KwzANBgkqhkiG9w0BAQsF
+ADCBmDELMAkGA1UEBhMCVVMxEDAOBgNVBAgTB0FyaXpvbmExEzARBgNVBAcTClNj
+b3R0c2RhbGUxJTAjBgNVBAoTHFN0YXJmaWVsZCBUZWNobm9sb2dpZXMsIEluYy4x
+OzA5BgNVBAMTMlN0YXJmaWVsZCBTZXJ2aWNlcyBSb290IENlcnRpZmljYXRlIEF1
+dGhvcml0eSAtIEcyMB4XDTE1MDUyNTEyMDAwMFoXDTM3MTIzMTAxMDAwMFowOTEL
+MAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEZMBcGA1UEAxMQQW1hem9uIFJv
+b3QgQ0EgMzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABCmXp8ZBf8ANm+gBG1bG
+8lKlui2yEujSLtf6ycXYqm0fc4E7O5hrOXwzpcVOho6AF2hiRVd9RFgdszflZwjr
+Zt6jggExMIIBLTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBhjAdBgNV
+HQ4EFgQUq7bb1waeN6wwhgeRcMecxBmxeMAwHwYDVR0jBBgwFoAUnF8A36oB1zAr
+OIiiuG1KnPIRkYMweAYIKwYBBQUHAQEEbDBqMC4GCCsGAQUFBzABhiJodHRwOi8v
+b2NzcC5yb290ZzIuYW1hem9udHJ1c3QuY29tMDgGCCsGAQUFBzAChixodHRwOi8v
+Y3J0LnJvb3RnMi5hbWF6b250cnVzdC5jb20vcm9vdGcyLmNlcjA9BgNVHR8ENjA0
+MDKgMKAuhixodHRwOi8vY3JsLnJvb3RnMi5hbWF6b250cnVzdC5jb20vcm9vdGcy
+LmNybDARBgNVHSAECjAIMAYGBFUdIAAwDQYJKoZIhvcNAQELBQADggEBAG5Z+hfC
+ycAuzqKJ4ClKK5VZUqjH4jYSzu3UVOLvHzoYk0rIVqFjjBJwa/L5MreP219CIdIX
+di3s9at8ZZR+tKsD4T02ZqO/43FQqnSkzF/G+OxYo3malxhuT9j7bNiA9WkCuqVV
+bUncQt79aEjDKht7viKQnoybiHB6dtWAXMNObcCviQMqTcoV+sQOpKJMvQanxUk+
+fKQLGKlkpu9zKNr2kWdx874JVpYhDCUzW2RX9TtQ04VT6J0xTEew55OJj02jNxHu
+Gijg0YLZtWLNWEXkNDkVpZozXbhuTM6GJKhwLn2rmgRgtFTWUDbeq3YE/7NHu+3a
+LOL51JEnEI+4hac=
+-----END CERTIFICATE-----
+,]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:6a5dd58a-3c33-4968-a150-d17280b10cfc;8:sockname;24:12:192.168.2.11;5:62211#]8:peername;24:14:184.35.105.135;3:443#]}11:client_conn;487:10:proxy_mode;7:regular;8:mitmcert;0:~19:timestamp_tls_setup;18:1795739982.8009338^13:timestamp_end;0:~15:timestamp_start;17:1795739982.630389^3:sni;20:go-updater.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_256_GCM_SHA384;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;0:]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:889bf48a-cde1-4ca4-861f-3e1c39352afb;8:sockname;19:9:127.0.0.1;4:8080#]8:peername;20:9:127.0.0.1;5:62210#]}5:error;0:~2:id;36:4c8f163b-b3f1-4c66-a3ed-ed5891d336af;4:type;4:http;7:version;2:21#}7506:9:websocket;0:~8:response;496:6:reason;0:,11:status_code;3:200#13:timestamp_end;17:1795739983.706521^15:timestamp_start;16:1795739983.70534^8:trailers;0:~7:content;173:)]}'
+{"response":{"protocol":"4.0","daystart":{"elapsed_days":7270},"apps":[{"appid":"jiacfhmaoegmmahbioiihgpfnjnklmoe","status":"ok","updatecheck":{"status":"noupdate"}}]}},7:headers;142:40:4:date,29:Fri, 27 Nov 2026 00:39:43 GMT,]36:12:content-type,16:application/json,]24:14:content-length,3:173,]26:4:vary,15:Accept-Encoding,]]12:http_version;8:HTTP/2.0,}7:request;1697:4:path;11:/extensions,9:authority;20:go-updater.brave.com,6:scheme;5:https,6:method;4:POST,4:port;3:443#4:host;20:go-updater.brave.com;13:timestamp_end;17:1795739983.635067^15:timestamp_start;17:1795739983.633801^8:trailers;0:~7:content;810:{"request":{"@os":"mac","@updater":"BraveComponentUpdater","acceptformat":"crx3,download,puff,run,xz,zucc","apps":[{"appid":"jiacfhmaoegmmahbioiihgpfnjnklmoe","cached_items":[{"sha256":"f92dbec395410e2e0b01cebfa36879c2c6154259e41128e2e66e4969d0deb3af"}],"enabled":true,"installdate":7270,"installsource":"ondemand","ping":{"ping_freshness":"{afc00b17-37de-410a-aa42-9409193138fc}","rd":7270},"updatecheck":{},"version":"1.0.2642"}],"arch":"x64","dedup":"cr","hw":{},"ismachine":true,"os":{"arch":"x86_64","deviceformfactor":"desktop","platform":"Mac OS X","version":"14.8.3"},"prodchannel":"stable","prodversion":"158.1.100.59","protocol":"4.0","requestid":"{59f0838f-21b0-4340-947e-35eb1bcaaaaf}","sessionid":"{c91f9a37-4e57-4ac9-83fd-894fcd8ea2d6}","updaterchannel":"stable","updaterversion":"158.1.100.59"}},7:headers;603:24:14:content-length,3:810,]55:15:braveservicekey,32:qztbjzBqJueQZLFkwTTJrieu8Vw3789u,]59:19:x-goog-update-appid,32:jiacfhmaoegmmahbioiihgpfnjnklmoe,]36:27:x-goog-update-interactivity,2:fg,]63:21:x-goog-update-updater,34:BraveComponentUpdater-158.1.100.59,]36:12:content-type,16:application/json,]25:14:sec-fetch-site,4:none,]28:14:sec-fetch-mode,7:no-cors,]26:14:sec-fetch-dest,5:empty,]136:10:user-agent,117:Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36,]46:15:accept-encoding,23:gzip, deflate, br, zstd,]20:8:priority,6:u=4, i,]]12:http_version;8:HTTP/2.0,}6:backup;0:~17:timestamp_created;17:1795739983.634045^7:comment;0:;8:metadata;0:}6:marked;0:;9:is_replay;0:~11:intercepted;5:false!11:server_conn;4522:3:via;0:~19:timestamp_tcp_setup;17:1795739982.710476^7:address;30:20:go-updater.brave.com;3:443#]19:timestamp_tls_setup;17:1795739982.790509^13:timestamp_end;0:~15:timestamp_start;18:1795739982.6340249^3:sni;20:go-updater.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_128_GCM_SHA256;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;3964:1533:-----BEGIN CERTIFICATE-----
+MIIEPzCCA+SgAwIBAgIQDrxMA6KQkCWWHHnsrHnwzzAKBggqhkjOPQQDAjA9MQsw
+CQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMR0wGwYDVQQDExRBbWF6b24gRUNE
+U0EgMjU2IE0wMTAeFw0yNjA3MDQwMDAwMDBaFw0yNzAxMTcyMzU5NTlaMB8xHTAb
+BgNVBAMTFGdvLXVwZGF0ZXIuYnJhdmUuY29tMFkwEwYHKoZIzj0CAQYIKoZIzj0D
+AQcDQgAEPbsy5AnnKXUwbjEu+8hTlTfyAT186+Jybaw/XXlz57qQhs9Nt8QxVJdI
+NitK5OpKwEWq//uEkJLNsULxyqQEV6OCAuIwggLeMB8GA1UdIwQYMBaAFE9Z/LwG
+Fii/osjbCPvPEyS6aUJcMB0GA1UdDgQWBBR015D1/aVwVzbKkRO7yAT7eHTb4zAf
+BgNVHREEGDAWghRnby11cGRhdGVyLmJyYXZlLmNvbTATBgNVHSAEDDAKMAgGBmeB
+DAECATAOBgNVHQ8BAf8EBAMCA4gwEwYDVR0lBAwwCgYIKwYBBQUHAwEwOwYDVR0f
+BDQwMjAwoC6gLIYqaHR0cDovL2NybC5lMm0wMS5hbWF6b250cnVzdC5jb20vZTJt
+MDEuY3JsMHUGCCsGAQUFBwEBBGkwZzAtBggrBgEFBQcwAYYhaHR0cDovL29jc3Au
+ZTJtMDEuYW1hem9udHJ1c3QuY29tMDYGCCsGAQUFBzAChipodHRwOi8vY3J0LmUy
+bTAxLmFtYXpvbnRydXN0LmNvbS9lMm0wMS5jZXIwDAYDVR0TAQH/BAIwADCCAX0G
+CisGAQQB1nkCBAIEggFtBIIBaQFnAHYATGPcmOWcHauI9h6KPd6uj6tEozd7X5uU
+w/uhnPzBviYAAAGfKp7naAAABAMARzBFAiEAzSVVqKfjtQjtYicTz9awn42LfEjB
+l+Lwqtyu3EdMEj4CIAZ7osVwTRG1fGBa8vgGnWx5UOwAupJDxn5BxMGIBMakAHUA
+1tWNqdAXU/NqSqDHV0kCr+vH3CzTjNn3ZMgMiRkenwIAAAGfKp7nYAAABAMARjBE
+AiAvdONvzpjdDT+SrBkT17yXRAait3jOh519dg2E0GsrZQIgRrwOLIeUOxEHU+fD
+zKSUqDLSMr8w3psLKx2XpqnWVs0AdgBEwr0M6RQOZKXJSgGTClqhuzWXDgDuERaJ
+aCocRNe1ZgAAAZ8qnuegAAAEAwBHMEUCIGbvdVN0h5D2b5BjuRbytOBChYsiTaeX
+iBVyasvhsIAYAiEAnHKCw5HTviKOJkJx92wZ+M3gcM2ujYtRxGpooJou4U0wCgYI
+KoZIzj0EAwIDSQAwRgIhAIOwQD176S+EWQiEjM96cpfKr1ctXjeuYrUA4C2wQFPN
+AiEA46EMvfECV51uaKt+C1ErkxGKTk6gDMqQJdAwNmAZsaA=
+-----END CERTIFICATE-----
+,1042:-----BEGIN CERTIFICATE-----
+MIIC0zCCAnmgAwIBAgITB3MSZoTVd8D8+NOjQr6ob5T8jzAKBggqhkjOPQQDAjA5
+MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6b24g
+Um9vdCBDQSAzMB4XDTIyMDgyMzIyMzE0NloXDTMwMDgyMzIyMzE0NlowPTELMAkG
+A1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEdMBsGA1UEAxMUQW1hem9uIEVDRFNB
+IDI1NiBNMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAAT80w+2RwNHzyXmVUM/
+OUKBZpJkTzHyCKDl4sBrUfjzVjot/lNba9kYzMKSHYv95CUDoMaF2h2KAqx65uLQ
+Y8ago4IBWjCCAVYwEgYDVR0TAQH/BAgwBgEB/wIBADAOBgNVHQ8BAf8EBAMCAYYw
+HQYDVR0lBBYwFAYIKwYBBQUHAwEGCCsGAQUFBwMCMB0GA1UdDgQWBBRPWfy8BhYo
+v6LI2wj7zxMkumlCXDAfBgNVHSMEGDAWgBSrttvXBp43rDCGB5Fwx5zEGbF4wDB7
+BggrBgEFBQcBAQRvMG0wLwYIKwYBBQUHMAGGI2h0dHA6Ly9vY3NwLnJvb3RjYTMu
+YW1hem9udHJ1c3QuY29tMDoGCCsGAQUFBzAChi5odHRwOi8vY3J0LnJvb3RjYTMu
+YW1hem9udHJ1c3QuY29tL3Jvb3RjYTMuY2VyMD8GA1UdHwQ4MDYwNKAyoDCGLmh0
+dHA6Ly9jcmwucm9vdGNhMy5hbWF6b250cnVzdC5jb20vcm9vdGNhMy5jcmwwEwYD
+VR0gBAwwCjAIBgZngQwBAgEwCgYIKoZIzj0EAwIDSAAwRQIhALRfxq3SQIhj5xA4
+S5UAY/KlKqayZDpnbBdCDH8Kqmf/AiAUVZddALefnqRe+ifxN2FUp461LL6/cgVM
+EH3Ty27f1Q==
+-----END CERTIFICATE-----
+,1371:-----BEGIN CERTIFICATE-----
+MIIDxzCCAq+gAwIBAgITBn+USjDPzE90tfUwblTTt74KwzANBgkqhkiG9w0BAQsF
+ADCBmDELMAkGA1UEBhMCVVMxEDAOBgNVBAgTB0FyaXpvbmExEzARBgNVBAcTClNj
+b3R0c2RhbGUxJTAjBgNVBAoTHFN0YXJmaWVsZCBUZWNobm9sb2dpZXMsIEluYy4x
+OzA5BgNVBAMTMlN0YXJmaWVsZCBTZXJ2aWNlcyBSb290IENlcnRpZmljYXRlIEF1
+dGhvcml0eSAtIEcyMB4XDTE1MDUyNTEyMDAwMFoXDTM3MTIzMTAxMDAwMFowOTEL
+MAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEZMBcGA1UEAxMQQW1hem9uIFJv
+b3QgQ0EgMzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABCmXp8ZBf8ANm+gBG1bG
+8lKlui2yEujSLtf6ycXYqm0fc4E7O5hrOXwzpcVOho6AF2hiRVd9RFgdszflZwjr
+Zt6jggExMIIBLTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBhjAdBgNV
+HQ4EFgQUq7bb1waeN6wwhgeRcMecxBmxeMAwHwYDVR0jBBgwFoAUnF8A36oB1zAr
+OIiiuG1KnPIRkYMweAYIKwYBBQUHAQEEbDBqMC4GCCsGAQUFBzABhiJodHRwOi8v
+b2NzcC5yb290ZzIuYW1hem9udHJ1c3QuY29tMDgGCCsGAQUFBzAChixodHRwOi8v
+Y3J0LnJvb3RnMi5hbWF6b250cnVzdC5jb20vcm9vdGcyLmNlcjA9BgNVHR8ENjA0
+MDKgMKAuhixodHRwOi8vY3JsLnJvb3RnMi5hbWF6b250cnVzdC5jb20vcm9vdGcy
+LmNybDARBgNVHSAECjAIMAYGBFUdIAAwDQYJKoZIhvcNAQELBQADggEBAG5Z+hfC
+ycAuzqKJ4ClKK5VZUqjH4jYSzu3UVOLvHzoYk0rIVqFjjBJwa/L5MreP219CIdIX
+di3s9at8ZZR+tKsD4T02ZqO/43FQqnSkzF/G+OxYo3malxhuT9j7bNiA9WkCuqVV
+bUncQt79aEjDKht7viKQnoybiHB6dtWAXMNObcCviQMqTcoV+sQOpKJMvQanxUk+
+fKQLGKlkpu9zKNr2kWdx874JVpYhDCUzW2RX9TtQ04VT6J0xTEew55OJj02jNxHu
+Gijg0YLZtWLNWEXkNDkVpZozXbhuTM6GJKhwLn2rmgRgtFTWUDbeq3YE/7NHu+3a
+LOL51JEnEI+4hac=
+-----END CERTIFICATE-----
+,]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:6a5dd58a-3c33-4968-a150-d17280b10cfc;8:sockname;24:12:192.168.2.11;5:62211#]8:peername;24:14:184.35.105.135;3:443#]}11:client_conn;487:10:proxy_mode;7:regular;8:mitmcert;0:~19:timestamp_tls_setup;18:1795739982.8009338^13:timestamp_end;0:~15:timestamp_start;17:1795739982.630389^3:sni;20:go-updater.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_256_GCM_SHA384;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;0:]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:889bf48a-cde1-4ca4-861f-3e1c39352afb;8:sockname;19:9:127.0.0.1;4:8080#]8:peername;20:9:127.0.0.1;5:62210#]}5:error;0:~2:id;36:494e21dc-4e00-4006-8f59-5f88e8f6c0cb;4:type;4:http;7:version;2:21#}7353:9:websocket;0:~8:response;355:6:reason;0:,11:status_code;3:307#13:timestamp_end;18:1795739984.7937012^15:timestamp_start;17:1795739984.792762^8:trailers;0:~7:content;0:,7:headers;174:40:4:date,29:Fri, 27 Nov 2026 00:39:44 GMT,]22:14:content-length,1:0,]70:8:location,55:https://extensionupdater.brave.com/service/update2/json,]26:4:vary,15:Accept-Encoding,]]12:http_version;8:HTTP/2.0,}7:request;1685:4:path;11:/extensions,9:authority;20:go-updater.brave.com,6:scheme;5:https,6:method;4:POST,4:port;3:443#4:host;20:go-updater.brave.com;13:timestamp_end;17:1795739984.722362^15:timestamp_start;17:1795739984.721215^8:trailers;0:~7:content;767:{"request":{"@os":"mac","@updater":"chromiumcrx","acceptformat":"crx3,download,puff,run,xz,zucc","apps":[{"appid":"cfnpidifppmenkapgihekkeednfoenal","cohort":"1::","disabled":[{"reason":8192}],"enabled":false,"installdate":7269,"installedby":"external","ping":{"ping_freshness":"{ad2ff66e-c79b-47ca-81fa-67c096d7349b}","rd":7269},"updatecheck":{},"version":"4.0.8"}],"arch":"x64","dedup":"cr","domainjoined":false,"hw":{},"ismachine":false,"os":{"arch":"x86_64","deviceformfactor":"desktop","platform":"Mac OS X","version":"14.8.3"},"prodchannel":"stable","prodversion":"158.1.100.59","protocol":"4.0","requestid":"{fa17900e-f8c0-498d-b7d8-1f0c38718ccf}","sessionid":"{fcceb474-2487-4d59-bf6f-bed9d0eacd26}","updaterchannel":"stable","updaterversion":"158.1.100.59"}},7:headers;634:24:14:content-length,3:767,]55:15:braveservicekey,32:qztbjzBqJueQZLFkwTTJrieu8Vw3789u,]59:19:x-goog-update-appid,32:cfnpidifppmenkapgihekkeednfoenal,]36:27:x-goog-update-interactivity,2:bg,]53:21:x-goog-update-updater,24:chromiumcrx-158.1.100.59,]36:12:content-type,16:application/json,]25:14:sec-fetch-site,4:none,]28:14:sec-fetch-mode,7:no-cors,]26:14:sec-fetch-dest,5:empty,]136:10:user-agent,117:Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36,]46:15:accept-encoding,23:gzip, deflate, br, zstd,]37:15:accept-language,14:en-US,en;q=0.9,]20:8:priority,6:u=4, i,]]12:http_version;8:HTTP/2.0,}6:backup;0:~17:timestamp_created;18:1795739984.7214642^7:comment;0:;8:metadata;0:}6:marked;0:;9:is_replay;0:~11:intercepted;5:false!11:server_conn;4522:3:via;0:~19:timestamp_tcp_setup;18:1795739984.6355991^7:address;30:20:go-updater.brave.com;3:443#]19:timestamp_tls_setup;17:1795739984.710714^13:timestamp_end;0:~15:timestamp_start;17:1795739984.562489^3:sni;20:go-updater.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_128_GCM_SHA256;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;3964:1533:-----BEGIN CERTIFICATE-----
+MIIEPzCCA+SgAwIBAgIQDrxMA6KQkCWWHHnsrHnwzzAKBggqhkjOPQQDAjA9MQsw
+CQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMR0wGwYDVQQDExRBbWF6b24gRUNE
+U0EgMjU2IE0wMTAeFw0yNjA3MDQwMDAwMDBaFw0yNzAxMTcyMzU5NTlaMB8xHTAb
+BgNVBAMTFGdvLXVwZGF0ZXIuYnJhdmUuY29tMFkwEwYHKoZIzj0CAQYIKoZIzj0D
+AQcDQgAEPbsy5AnnKXUwbjEu+8hTlTfyAT186+Jybaw/XXlz57qQhs9Nt8QxVJdI
+NitK5OpKwEWq//uEkJLNsULxyqQEV6OCAuIwggLeMB8GA1UdIwQYMBaAFE9Z/LwG
+Fii/osjbCPvPEyS6aUJcMB0GA1UdDgQWBBR015D1/aVwVzbKkRO7yAT7eHTb4zAf
+BgNVHREEGDAWghRnby11cGRhdGVyLmJyYXZlLmNvbTATBgNVHSAEDDAKMAgGBmeB
+DAECATAOBgNVHQ8BAf8EBAMCA4gwEwYDVR0lBAwwCgYIKwYBBQUHAwEwOwYDVR0f
+BDQwMjAwoC6gLIYqaHR0cDovL2NybC5lMm0wMS5hbWF6b250cnVzdC5jb20vZTJt
+MDEuY3JsMHUGCCsGAQUFBwEBBGkwZzAtBggrBgEFBQcwAYYhaHR0cDovL29jc3Au
+ZTJtMDEuYW1hem9udHJ1c3QuY29tMDYGCCsGAQUFBzAChipodHRwOi8vY3J0LmUy
+bTAxLmFtYXpvbnRydXN0LmNvbS9lMm0wMS5jZXIwDAYDVR0TAQH/BAIwADCCAX0G
+CisGAQQB1nkCBAIEggFtBIIBaQFnAHYATGPcmOWcHauI9h6KPd6uj6tEozd7X5uU
+w/uhnPzBviYAAAGfKp7naAAABAMARzBFAiEAzSVVqKfjtQjtYicTz9awn42LfEjB
+l+Lwqtyu3EdMEj4CIAZ7osVwTRG1fGBa8vgGnWx5UOwAupJDxn5BxMGIBMakAHUA
+1tWNqdAXU/NqSqDHV0kCr+vH3CzTjNn3ZMgMiRkenwIAAAGfKp7nYAAABAMARjBE
+AiAvdONvzpjdDT+SrBkT17yXRAait3jOh519dg2E0GsrZQIgRrwOLIeUOxEHU+fD
+zKSUqDLSMr8w3psLKx2XpqnWVs0AdgBEwr0M6RQOZKXJSgGTClqhuzWXDgDuERaJ
+aCocRNe1ZgAAAZ8qnuegAAAEAwBHMEUCIGbvdVN0h5D2b5BjuRbytOBChYsiTaeX
+iBVyasvhsIAYAiEAnHKCw5HTviKOJkJx92wZ+M3gcM2ujYtRxGpooJou4U0wCgYI
+KoZIzj0EAwIDSQAwRgIhAIOwQD176S+EWQiEjM96cpfKr1ctXjeuYrUA4C2wQFPN
+AiEA46EMvfECV51uaKt+C1ErkxGKTk6gDMqQJdAwNmAZsaA=
+-----END CERTIFICATE-----
+,1042:-----BEGIN CERTIFICATE-----
+MIIC0zCCAnmgAwIBAgITB3MSZoTVd8D8+NOjQr6ob5T8jzAKBggqhkjOPQQDAjA5
+MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6b24g
+Um9vdCBDQSAzMB4XDTIyMDgyMzIyMzE0NloXDTMwMDgyMzIyMzE0NlowPTELMAkG
+A1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEdMBsGA1UEAxMUQW1hem9uIEVDRFNB
+IDI1NiBNMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAAT80w+2RwNHzyXmVUM/
+OUKBZpJkTzHyCKDl4sBrUfjzVjot/lNba9kYzMKSHYv95CUDoMaF2h2KAqx65uLQ
+Y8ago4IBWjCCAVYwEgYDVR0TAQH/BAgwBgEB/wIBADAOBgNVHQ8BAf8EBAMCAYYw
+HQYDVR0lBBYwFAYIKwYBBQUHAwEGCCsGAQUFBwMCMB0GA1UdDgQWBBRPWfy8BhYo
+v6LI2wj7zxMkumlCXDAfBgNVHSMEGDAWgBSrttvXBp43rDCGB5Fwx5zEGbF4wDB7
+BggrBgEFBQcBAQRvMG0wLwYIKwYBBQUHMAGGI2h0dHA6Ly9vY3NwLnJvb3RjYTMu
+YW1hem9udHJ1c3QuY29tMDoGCCsGAQUFBzAChi5odHRwOi8vY3J0LnJvb3RjYTMu
+YW1hem9udHJ1c3QuY29tL3Jvb3RjYTMuY2VyMD8GA1UdHwQ4MDYwNKAyoDCGLmh0
+dHA6Ly9jcmwucm9vdGNhMy5hbWF6b250cnVzdC5jb20vcm9vdGNhMy5jcmwwEwYD
+VR0gBAwwCjAIBgZngQwBAgEwCgYIKoZIzj0EAwIDSAAwRQIhALRfxq3SQIhj5xA4
+S5UAY/KlKqayZDpnbBdCDH8Kqmf/AiAUVZddALefnqRe+ifxN2FUp461LL6/cgVM
+EH3Ty27f1Q==
+-----END CERTIFICATE-----
+,1371:-----BEGIN CERTIFICATE-----
+MIIDxzCCAq+gAwIBAgITBn+USjDPzE90tfUwblTTt74KwzANBgkqhkiG9w0BAQsF
+ADCBmDELMAkGA1UEBhMCVVMxEDAOBgNVBAgTB0FyaXpvbmExEzARBgNVBAcTClNj
+b3R0c2RhbGUxJTAjBgNVBAoTHFN0YXJmaWVsZCBUZWNobm9sb2dpZXMsIEluYy4x
+OzA5BgNVBAMTMlN0YXJmaWVsZCBTZXJ2aWNlcyBSb290IENlcnRpZmljYXRlIEF1
+dGhvcml0eSAtIEcyMB4XDTE1MDUyNTEyMDAwMFoXDTM3MTIzMTAxMDAwMFowOTEL
+MAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEZMBcGA1UEAxMQQW1hem9uIFJv
+b3QgQ0EgMzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABCmXp8ZBf8ANm+gBG1bG
+8lKlui2yEujSLtf6ycXYqm0fc4E7O5hrOXwzpcVOho6AF2hiRVd9RFgdszflZwjr
+Zt6jggExMIIBLTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBhjAdBgNV
+HQ4EFgQUq7bb1waeN6wwhgeRcMecxBmxeMAwHwYDVR0jBBgwFoAUnF8A36oB1zAr
+OIiiuG1KnPIRkYMweAYIKwYBBQUHAQEEbDBqMC4GCCsGAQUFBzABhiJodHRwOi8v
+b2NzcC5yb290ZzIuYW1hem9udHJ1c3QuY29tMDgGCCsGAQUFBzAChixodHRwOi8v
+Y3J0LnJvb3RnMi5hbWF6b250cnVzdC5jb20vcm9vdGcyLmNlcjA9BgNVHR8ENjA0
+MDKgMKAuhixodHRwOi8vY3JsLnJvb3RnMi5hbWF6b250cnVzdC5jb20vcm9vdGcy
+LmNybDARBgNVHSAECjAIMAYGBFUdIAAwDQYJKoZIhvcNAQELBQADggEBAG5Z+hfC
+ycAuzqKJ4ClKK5VZUqjH4jYSzu3UVOLvHzoYk0rIVqFjjBJwa/L5MreP219CIdIX
+di3s9at8ZZR+tKsD4T02ZqO/43FQqnSkzF/G+OxYo3malxhuT9j7bNiA9WkCuqVV
+bUncQt79aEjDKht7viKQnoybiHB6dtWAXMNObcCviQMqTcoV+sQOpKJMvQanxUk+
+fKQLGKlkpu9zKNr2kWdx874JVpYhDCUzW2RX9TtQ04VT6J0xTEew55OJj02jNxHu
+Gijg0YLZtWLNWEXkNDkVpZozXbhuTM6GJKhwLn2rmgRgtFTWUDbeq3YE/7NHu+3a
+LOL51JEnEI+4hac=
+-----END CERTIFICATE-----
+,]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:4365bd61-3457-4943-81b0-4997308c9588;8:sockname;24:12:192.168.2.11;5:62221#]8:peername;24:14:184.35.105.135;3:443#]}11:client_conn;486:10:proxy_mode;7:regular;8:mitmcert;0:~19:timestamp_tls_setup;17:1795739984.717556^13:timestamp_end;0:~15:timestamp_start;17:1795739984.559197^3:sni;20:go-updater.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_256_GCM_SHA384;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;0:]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:81fe30a8-43a1-49c7-bf5e-f13cd38b004a;8:sockname;19:9:127.0.0.1;4:8080#]8:peername;20:9:127.0.0.1;5:62220#]}5:error;0:~2:id;36:0ba2ce5d-68cf-4861-b572-93408d6480b5;4:type;4:http;7:version;2:21#}8703:9:websocket;0:~8:response;996:6:reason;0:,11:status_code;3:200#13:timestamp_end;17:1795739985.179841^15:timestamp_start;17:1795739985.179012^8:trailers;0:~7:content;225:ã      ˇMè¡J1ÜÔ>F."¢‚™”õœ!√ím3;•›¶4EÜæªÈ
+Àúí¸˘ì/yò⁄˝›Ö$s≥ÅP˘¶raCï-GU^üTp¯+KÌfäòÖ‹Q»rrÊ0éá·¶w/ò˜ó∑±Ä9kÒµıƒ;›gÁ§âüsæP
+òœ~°à\öôFÖY^∏£‡Ÿ-\W]nÕÑ=˙e^…]!{kõÙüŒ◊ˇˆ˙ kvX….dCÔINü1ÚOÙ“±µ¨¥Á&˛Ä÷¶÷˛ de
+È?  ,7:headers;589:40:4:date,29:Fri, 27 Nov 2026 00:39:45 GMT,]51:12:content-type,31:application/json; charset=utf-8,]17:6:server,5:nginx,]125:23:content-security-policy,94:script-src 'report-sample' 'none';report-uri https://csp.withgoogle.com/csp/clientupdate-aus/1,]67:13:cache-control,46:no-cache, no-store, max-age=0, must-revalidate,]20:6:pragma,8:no-cache,]43:7:expires,29:Mon, 01 Jan 1990 00:00:00 GMT,]18:8:x-daynum,4:7269,]22:10:x-daystart,5:59985,]27:16:content-encoding,4:gzip,]36:22:x-content-type-options,7:nosniff,]33:15:x-frame-options,10:SAMEORIGIN,]37:16:x-xss-protection,13:1; mode=block,]]12:http_version;8:HTTP/2.0,}7:request;1707:4:path;21:/service/update2/json,9:authority;26:extensionupdater.brave.com,6:scheme;5:https,6:method;4:POST,4:port;3:443#4:host;26:extensionupdater.brave.com;13:timestamp_end;17:1795739985.093587^15:timestamp_start;17:1795739985.092764^8:trailers;0:~7:content;767:{"request":{"@os":"mac","@updater":"chromiumcrx","acceptformat":"crx3,download,puff,run,xz,zucc","apps":[{"appid":"cfnpidifppmenkapgihekkeednfoenal","cohort":"1::","disabled":[{"reason":8192}],"enabled":false,"installdate":7269,"installedby":"external","ping":{"ping_freshness":"{ad2ff66e-c79b-47ca-81fa-67c096d7349b}","rd":7269},"updatecheck":{},"version":"4.0.8"}],"arch":"x64","dedup":"cr","domainjoined":false,"hw":{},"ismachine":false,"os":{"arch":"x86_64","deviceformfactor":"desktop","platform":"Mac OS X","version":"14.8.3"},"prodchannel":"stable","prodversion":"158.1.100.59","protocol":"4.0","requestid":"{fa17900e-f8c0-498d-b7d8-1f0c38718ccf}","sessionid":"{fcceb474-2487-4d59-bf6f-bed9d0eacd26}","updaterchannel":"stable","updaterversion":"158.1.100.59"}},7:headers;634:24:14:content-length,3:767,]55:15:braveservicekey,32:qztbjzBqJueQZLFkwTTJrieu8Vw3789u,]59:19:x-goog-update-appid,32:cfnpidifppmenkapgihekkeednfoenal,]36:27:x-goog-update-interactivity,2:bg,]53:21:x-goog-update-updater,24:chromiumcrx-158.1.100.59,]36:12:content-type,16:application/json,]25:14:sec-fetch-site,4:none,]28:14:sec-fetch-mode,7:no-cors,]26:14:sec-fetch-dest,5:empty,]136:10:user-agent,117:Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36,]46:15:accept-encoding,23:gzip, deflate, br, zstd,]37:15:accept-language,14:en-US,en;q=0.9,]20:8:priority,6:u=4, i,]]12:http_version;8:HTTP/2.0,}6:backup;0:~17:timestamp_created;17:1795739985.092936^7:comment;0:;8:metadata;0:}6:marked;0:;9:is_replay;0:~11:intercepted;5:false!11:server_conn;5202:3:via;0:~19:timestamp_tcp_setup;17:1795739985.008954^7:address;36:26:extensionupdater.brave.com;3:443#]19:timestamp_tls_setup;17:1795739985.085228^13:timestamp_end;0:~15:timestamp_start;17:1795739984.940313^3:sni;26:extensionupdater.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_128_GCM_SHA256;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;4566:2139:-----BEGIN CERTIFICATE-----
+MIIF/zCCBaWgAwIBAgIQCxwMQ5Ql/e5ICotsdSH8qjAKBggqhkjOPQQDAjA9MQsw
+CQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMR0wGwYDVQQDExRBbWF6b24gRUNE
+U0EgMjU2IE0wNDAeFw0yNjA4MzAwMDAwMDBaFw0yNzAzMTUyMzU5NTlaMBoxGDAW
+BgNVBAMTD3Byb3h5LmJyYXZlLmNvbTBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IA
+BHHY3C0a7+whaJ+QOWUq1efLiVZJ+SJWF4Y7IZUD9UHiu5rHxrgxzbEW2PL+2Q4W
+Kb32HNO8rDhw72Y4DZLUNnWjggSoMIIEpDAfBgNVHSMEGDAWgBQgdqDhWSbtRbQC
+chnCTa53N7QbSTAdBgNVHQ4EFgQUCmYvHIzgcVFongohi9mKtLdvfcswggHiBgNV
+HREEggHZMIIB1YIPcHJveHkuYnJhdmUuY29tghFzdGF0aWMxLmJyYXZlLmNvbYIY
+Y2xpZW50czQucHJveHkuYnJhdmUuY29tgiBjb21wb25lbnR1cGRhdGVyLnByb3h5
+LmJyYXZlLmNvbYIXc3RhdGljMS5wcm94eS5icmF2ZS5jb22CEHN0YXRpYy5icmF2
+ZS5jb22CGmV4dGVuc2lvbnVwZGF0ZXIuYnJhdmUuY29tghdzYWZlYnJvd3Npbmcy
+LmJyYXZlLmNvbYIVY3J4ZG93bmxvYWQuYnJhdmUuY29tghtjcnhkb3dubG9hZC5w
+cm94eS5icmF2ZS5jb22CFnNiLXNzbC5wcm94eS5icmF2ZS5jb22CFnN0YXRpYy5w
+cm94eS5icmF2ZS5jb22CEmRldnRvb2xzLmJyYXZlLmNvbYIaY29tcG9uZW50dXBk
+YXRlci5icmF2ZS5jb22CHXNhZmVicm93c2luZzIucHJveHkuYnJhdmUuY29tgiBl
+eHRlbnNpb251cGRhdGVyLnByb3h5LmJyYXZlLmNvbYIQc2Itc3NsLmJyYXZlLmNv
+bYIYZGV2dG9vbHMucHJveHkuYnJhdmUuY29tghJjbGllbnRzNC5icmF2ZS5jb20w
+EwYDVR0gBAwwCjAIBgZngQwBAgEwDgYDVR0PAQH/BAQDAgOIMBMGA1UdJQQMMAoG
+CCsGAQUFBwMBMDsGA1UdHwQ0MDIwMKAuoCyGKmh0dHA6Ly9jcmwuZTJtMDQuYW1h
+em9udHJ1c3QuY29tL2UybTA0LmNybDB1BggrBgEFBQcBAQRpMGcwLQYIKwYBBQUH
+MAGGIWh0dHA6Ly9vY3NwLmUybTA0LmFtYXpvbnRydXN0LmNvbTA2BggrBgEFBQcw
+AoYqaHR0cDovL2NydC5lMm0wNC5hbWF6b250cnVzdC5jb20vZTJtMDQuY2VyMAwG
+A1UdEwEB/wQCMAAwggF+BgorBgEEAdZ5AgQCBIIBbgSCAWoBaAB2AExj3JjlnB2r
+iPYeij3ero+rRKM3e1+blMP7oZz8wb4mAAABoFBj33MAAAQDAEcwRQIgVY1MiELG
+/V4V5CLlIIfIhibh5rJmLGTGombfv3ScmH4CIQCbXwmaFfruiK/5hN2THOexb19L
+Mbx/OXJ7IU60w2FaYQB2ANbVjanQF1Pzakqgx1dJAq/rx9ws04zZ92TIDIkZHp8C
+AAABoFBj34QAAAQDAEcwRQIhAM4zvg98xujX/01IlQGxyJURhVgOqScBMycGglWM
+EnkVAiAVYXJM0BlKcwjFTEkpaTsZl1Oa7DJsgVxDnGzrZjte2QB2AByfaCzp+vBF
+aVD4G5aKh93bMhDYTObIsuOCUkrEz1mfAAABoFBj4C8AAAQDAEcwRQIhANT9/tV8
+dqFbZEe5l57p91Xv25LZ9S67UlFW0G+zE8GQAiAlD3zQWTdW9Z2wz1HEVzULIrG7
+Z2sig49FR0O82Bcs8DAKBggqhkjOPQQDAgNIADBFAiEA3GT6KZtxfP5dfAAF2iN5
+ogIVfmrzGXdy8PL65AopP9MCIBJwMQspTMQ+aAwwf4eIPnASctSYtJlo1ry9vk1T
+WVwl
+-----END CERTIFICATE-----
+,1038:-----BEGIN CERTIFICATE-----
+MIIC0jCCAnmgAwIBAgITB3MScrdSrIrcywowJ/ff7BhCSjAKBggqhkjOPQQDAjA5
+MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6b24g
+Um9vdCBDQSAzMB4XDTIyMDgyMzIyMzQyOFoXDTMwMDgyMzIyMzQyOFowPTELMAkG
+A1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEdMBsGA1UEAxMUQW1hem9uIEVDRFNB
+IDI1NiBNMDQwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASDjuC9/KhSt6AztKYN
+6eeuKGvN0AKphzOyNy7PKLf+VgeyBk0HPWgy39l20zbGB7BJpmSObBO45T98II6p
+4rG1o4IBWjCCAVYwEgYDVR0TAQH/BAgwBgEB/wIBADAOBgNVHQ8BAf8EBAMCAYYw
+HQYDVR0lBBYwFAYIKwYBBQUHAwEGCCsGAQUFBwMCMB0GA1UdDgQWBBQgdqDhWSbt
+RbQCchnCTa53N7QbSTAfBgNVHSMEGDAWgBSrttvXBp43rDCGB5Fwx5zEGbF4wDB7
+BggrBgEFBQcBAQRvMG0wLwYIKwYBBQUHMAGGI2h0dHA6Ly9vY3NwLnJvb3RjYTMu
+YW1hem9udHJ1c3QuY29tMDoGCCsGAQUFBzAChi5odHRwOi8vY3J0LnJvb3RjYTMu
+YW1hem9udHJ1c3QuY29tL3Jvb3RjYTMuY2VyMD8GA1UdHwQ4MDYwNKAyoDCGLmh0
+dHA6Ly9jcmwucm9vdGNhMy5hbWF6b250cnVzdC5jb20vcm9vdGNhMy5jcmwwEwYD
+VR0gBAwwCjAIBgZngQwBAgEwCgYIKoZIzj0EAwIDRwAwRAIgXFcGMubluXKla9MO
+nko9nZl8hvkutSjBTaKTQ7aRHpcCICbgNDesArUjLRKj8izVYWHTvrGjXsqNO6La
+dFEIHsCt
+-----END CERTIFICATE-----
+,1371:-----BEGIN CERTIFICATE-----
+MIIDxzCCAq+gAwIBAgITBn+USjDPzE90tfUwblTTt74KwzANBgkqhkiG9w0BAQsF
+ADCBmDELMAkGA1UEBhMCVVMxEDAOBgNVBAgTB0FyaXpvbmExEzARBgNVBAcTClNj
+b3R0c2RhbGUxJTAjBgNVBAoTHFN0YXJmaWVsZCBUZWNobm9sb2dpZXMsIEluYy4x
+OzA5BgNVBAMTMlN0YXJmaWVsZCBTZXJ2aWNlcyBSb290IENlcnRpZmljYXRlIEF1
+dGhvcml0eSAtIEcyMB4XDTE1MDUyNTEyMDAwMFoXDTM3MTIzMTAxMDAwMFowOTEL
+MAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEZMBcGA1UEAxMQQW1hem9uIFJv
+b3QgQ0EgMzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABCmXp8ZBf8ANm+gBG1bG
+8lKlui2yEujSLtf6ycXYqm0fc4E7O5hrOXwzpcVOho6AF2hiRVd9RFgdszflZwjr
+Zt6jggExMIIBLTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBhjAdBgNV
+HQ4EFgQUq7bb1waeN6wwhgeRcMecxBmxeMAwHwYDVR0jBBgwFoAUnF8A36oB1zAr
+OIiiuG1KnPIRkYMweAYIKwYBBQUHAQEEbDBqMC4GCCsGAQUFBzABhiJodHRwOi8v
+b2NzcC5yb290ZzIuYW1hem9udHJ1c3QuY29tMDgGCCsGAQUFBzAChixodHRwOi8v
+Y3J0LnJvb3RnMi5hbWF6b250cnVzdC5jb20vcm9vdGcyLmNlcjA9BgNVHR8ENjA0
+MDKgMKAuhixodHRwOi8vY3JsLnJvb3RnMi5hbWF6b250cnVzdC5jb20vcm9vdGcy
+LmNybDARBgNVHSAECjAIMAYGBFUdIAAwDQYJKoZIhvcNAQELBQADggEBAG5Z+hfC
+ycAuzqKJ4ClKK5VZUqjH4jYSzu3UVOLvHzoYk0rIVqFjjBJwa/L5MreP219CIdIX
+di3s9at8ZZR+tKsD4T02ZqO/43FQqnSkzF/G+OxYo3malxhuT9j7bNiA9WkCuqVV
+bUncQt79aEjDKht7viKQnoybiHB6dtWAXMNObcCviQMqTcoV+sQOpKJMvQanxUk+
+fKQLGKlkpu9zKNr2kWdx874JVpYhDCUzW2RX9TtQ04VT6J0xTEew55OJj02jNxHu
+Gijg0YLZtWLNWEXkNDkVpZozXbhuTM6GJKhwLn2rmgRgtFTWUDbeq3YE/7NHu+3a
+LOL51JEnEI+4hac=
+-----END CERTIFICATE-----
+,]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:4c7218bf-ba97-4534-aa2f-c0e6613debdb;8:sockname;59:39:2001:4958:3eba:b001:44dd:3d4c:7777:f4a6;5:62226#1:0#1:0#]8:peername;56:38:2600:1f13:11b:9904:2dd3:ebff:b885:4f8f;3:443#1:0#1:0#]}11:client_conn;494:10:proxy_mode;7:regular;8:mitmcert;0:~19:timestamp_tls_setup;18:1795739985.0908742^13:timestamp_end;0:~15:timestamp_start;18:1795739984.9372869^3:sni;26:extensionupdater.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_256_GCM_SHA384;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;0:]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:a98fe700-b75d-4096-9f32-0e6ecab74dcf;8:sockname;19:9:127.0.0.1;4:8080#]8:peername;20:9:127.0.0.1;5:62225#]}5:error;0:~2:id;36:14961468-4c80-4114-b684-1f1eebaece49;4:type;4:http;7:version;2:21#}7356:9:websocket;0:~8:response;355:6:reason;0:,11:status_code;3:307#13:timestamp_end;17:1795739985.422336^15:timestamp_start;18:1795739985.4217112^8:trailers;0:~7:content;0:,7:headers;174:40:4:date,29:Fri, 27 Nov 2026 00:39:45 GMT,]22:14:content-length,1:0,]70:8:location,55:https://extensionupdater.brave.com/service/update2/json,]26:4:vary,15:Accept-Encoding,]]12:http_version;8:HTTP/2.0,}7:request;1689:4:path;11:/extensions,9:authority;20:go-updater.brave.com,6:scheme;5:https,6:method;4:POST,4:port;3:443#4:host;20:go-updater.brave.com;13:timestamp_end;18:1795739985.3511648^15:timestamp_start;17:1795739985.350421^8:trailers;0:~7:content;770:{"request":{"@os":"mac","@updater":"chromiumcrx","acceptformat":"crx3,download,puff,run,xz,zucc","apps":[{"appid":"khndhdhbebhaddchcgnalcjlaekbbeof","cohort":"1::","disabled":[{"reason":8192}],"enabled":false,"installdate":7269,"installedby":"external","ping":{"ping_freshness":"{72a1c44e-3596-4646-999f-fab3ef50b458}","rd":7269},"updatecheck":{},"version":"1.6.0.44"}],"arch":"x64","dedup":"cr","domainjoined":false,"hw":{},"ismachine":false,"os":{"arch":"x86_64","deviceformfactor":"desktop","platform":"Mac OS X","version":"14.8.3"},"prodchannel":"stable","prodversion":"158.1.100.59","protocol":"4.0","requestid":"{a4e23506-7b55-49be-9df0-1557263087a2}","sessionid":"{725ac869-1893-40f0-ad3b-3cf3d90e8ba1}","updaterchannel":"stable","updaterversion":"158.1.100.59"}},7:headers;634:24:14:content-length,3:770,]55:15:braveservicekey,32:qztbjzBqJueQZLFkwTTJrieu8Vw3789u,]59:19:x-goog-update-appid,32:khndhdhbebhaddchcgnalcjlaekbbeof,]36:27:x-goog-update-interactivity,2:bg,]53:21:x-goog-update-updater,24:chromiumcrx-158.1.100.59,]36:12:content-type,16:application/json,]25:14:sec-fetch-site,4:none,]28:14:sec-fetch-mode,7:no-cors,]26:14:sec-fetch-dest,5:empty,]136:10:user-agent,117:Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36,]46:15:accept-encoding,23:gzip, deflate, br, zstd,]37:15:accept-language,14:en-US,en;q=0.9,]20:8:priority,6:u=4, i,]]12:http_version;8:HTTP/2.0,}6:backup;0:~17:timestamp_created;17:1795739985.350583^7:comment;0:;8:metadata;0:}6:marked;0:;9:is_replay;0:~11:intercepted;5:false!11:server_conn;4521:3:via;0:~19:timestamp_tcp_setup;17:1795739985.265111^7:address;30:20:go-updater.brave.com;3:443#]19:timestamp_tls_setup;17:1795739985.344804^13:timestamp_end;0:~15:timestamp_start;17:1795739985.193692^3:sni;20:go-updater.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_128_GCM_SHA256;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;3964:1533:-----BEGIN CERTIFICATE-----
+MIIEPzCCA+SgAwIBAgIQDrxMA6KQkCWWHHnsrHnwzzAKBggqhkjOPQQDAjA9MQsw
+CQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMR0wGwYDVQQDExRBbWF6b24gRUNE
+U0EgMjU2IE0wMTAeFw0yNjA3MDQwMDAwMDBaFw0yNzAxMTcyMzU5NTlaMB8xHTAb
+BgNVBAMTFGdvLXVwZGF0ZXIuYnJhdmUuY29tMFkwEwYHKoZIzj0CAQYIKoZIzj0D
+AQcDQgAEPbsy5AnnKXUwbjEu+8hTlTfyAT186+Jybaw/XXlz57qQhs9Nt8QxVJdI
+NitK5OpKwEWq//uEkJLNsULxyqQEV6OCAuIwggLeMB8GA1UdIwQYMBaAFE9Z/LwG
+Fii/osjbCPvPEyS6aUJcMB0GA1UdDgQWBBR015D1/aVwVzbKkRO7yAT7eHTb4zAf
+BgNVHREEGDAWghRnby11cGRhdGVyLmJyYXZlLmNvbTATBgNVHSAEDDAKMAgGBmeB
+DAECATAOBgNVHQ8BAf8EBAMCA4gwEwYDVR0lBAwwCgYIKwYBBQUHAwEwOwYDVR0f
+BDQwMjAwoC6gLIYqaHR0cDovL2NybC5lMm0wMS5hbWF6b250cnVzdC5jb20vZTJt
+MDEuY3JsMHUGCCsGAQUFBwEBBGkwZzAtBggrBgEFBQcwAYYhaHR0cDovL29jc3Au
+ZTJtMDEuYW1hem9udHJ1c3QuY29tMDYGCCsGAQUFBzAChipodHRwOi8vY3J0LmUy
+bTAxLmFtYXpvbnRydXN0LmNvbS9lMm0wMS5jZXIwDAYDVR0TAQH/BAIwADCCAX0G
+CisGAQQB1nkCBAIEggFtBIIBaQFnAHYATGPcmOWcHauI9h6KPd6uj6tEozd7X5uU
+w/uhnPzBviYAAAGfKp7naAAABAMARzBFAiEAzSVVqKfjtQjtYicTz9awn42LfEjB
+l+Lwqtyu3EdMEj4CIAZ7osVwTRG1fGBa8vgGnWx5UOwAupJDxn5BxMGIBMakAHUA
+1tWNqdAXU/NqSqDHV0kCr+vH3CzTjNn3ZMgMiRkenwIAAAGfKp7nYAAABAMARjBE
+AiAvdONvzpjdDT+SrBkT17yXRAait3jOh519dg2E0GsrZQIgRrwOLIeUOxEHU+fD
+zKSUqDLSMr8w3psLKx2XpqnWVs0AdgBEwr0M6RQOZKXJSgGTClqhuzWXDgDuERaJ
+aCocRNe1ZgAAAZ8qnuegAAAEAwBHMEUCIGbvdVN0h5D2b5BjuRbytOBChYsiTaeX
+iBVyasvhsIAYAiEAnHKCw5HTviKOJkJx92wZ+M3gcM2ujYtRxGpooJou4U0wCgYI
+KoZIzj0EAwIDSQAwRgIhAIOwQD176S+EWQiEjM96cpfKr1ctXjeuYrUA4C2wQFPN
+AiEA46EMvfECV51uaKt+C1ErkxGKTk6gDMqQJdAwNmAZsaA=
+-----END CERTIFICATE-----
+,1042:-----BEGIN CERTIFICATE-----
+MIIC0zCCAnmgAwIBAgITB3MSZoTVd8D8+NOjQr6ob5T8jzAKBggqhkjOPQQDAjA5
+MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6b24g
+Um9vdCBDQSAzMB4XDTIyMDgyMzIyMzE0NloXDTMwMDgyMzIyMzE0NlowPTELMAkG
+A1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEdMBsGA1UEAxMUQW1hem9uIEVDRFNB
+IDI1NiBNMDEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAAT80w+2RwNHzyXmVUM/
+OUKBZpJkTzHyCKDl4sBrUfjzVjot/lNba9kYzMKSHYv95CUDoMaF2h2KAqx65uLQ
+Y8ago4IBWjCCAVYwEgYDVR0TAQH/BAgwBgEB/wIBADAOBgNVHQ8BAf8EBAMCAYYw
+HQYDVR0lBBYwFAYIKwYBBQUHAwEGCCsGAQUFBwMCMB0GA1UdDgQWBBRPWfy8BhYo
+v6LI2wj7zxMkumlCXDAfBgNVHSMEGDAWgBSrttvXBp43rDCGB5Fwx5zEGbF4wDB7
+BggrBgEFBQcBAQRvMG0wLwYIKwYBBQUHMAGGI2h0dHA6Ly9vY3NwLnJvb3RjYTMu
+YW1hem9udHJ1c3QuY29tMDoGCCsGAQUFBzAChi5odHRwOi8vY3J0LnJvb3RjYTMu
+YW1hem9udHJ1c3QuY29tL3Jvb3RjYTMuY2VyMD8GA1UdHwQ4MDYwNKAyoDCGLmh0
+dHA6Ly9jcmwucm9vdGNhMy5hbWF6b250cnVzdC5jb20vcm9vdGNhMy5jcmwwEwYD
+VR0gBAwwCjAIBgZngQwBAgEwCgYIKoZIzj0EAwIDSAAwRQIhALRfxq3SQIhj5xA4
+S5UAY/KlKqayZDpnbBdCDH8Kqmf/AiAUVZddALefnqRe+ifxN2FUp461LL6/cgVM
+EH3Ty27f1Q==
+-----END CERTIFICATE-----
+,1371:-----BEGIN CERTIFICATE-----
+MIIDxzCCAq+gAwIBAgITBn+USjDPzE90tfUwblTTt74KwzANBgkqhkiG9w0BAQsF
+ADCBmDELMAkGA1UEBhMCVVMxEDAOBgNVBAgTB0FyaXpvbmExEzARBgNVBAcTClNj
+b3R0c2RhbGUxJTAjBgNVBAoTHFN0YXJmaWVsZCBUZWNobm9sb2dpZXMsIEluYy4x
+OzA5BgNVBAMTMlN0YXJmaWVsZCBTZXJ2aWNlcyBSb290IENlcnRpZmljYXRlIEF1
+dGhvcml0eSAtIEcyMB4XDTE1MDUyNTEyMDAwMFoXDTM3MTIzMTAxMDAwMFowOTEL
+MAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEZMBcGA1UEAxMQQW1hem9uIFJv
+b3QgQ0EgMzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABCmXp8ZBf8ANm+gBG1bG
+8lKlui2yEujSLtf6ycXYqm0fc4E7O5hrOXwzpcVOho6AF2hiRVd9RFgdszflZwjr
+Zt6jggExMIIBLTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBhjAdBgNV
+HQ4EFgQUq7bb1waeN6wwhgeRcMecxBmxeMAwHwYDVR0jBBgwFoAUnF8A36oB1zAr
+OIiiuG1KnPIRkYMweAYIKwYBBQUHAQEEbDBqMC4GCCsGAQUFBzABhiJodHRwOi8v
+b2NzcC5yb290ZzIuYW1hem9udHJ1c3QuY29tMDgGCCsGAQUFBzAChixodHRwOi8v
+Y3J0LnJvb3RnMi5hbWF6b250cnVzdC5jb20vcm9vdGcyLmNlcjA9BgNVHR8ENjA0
+MDKgMKAuhixodHRwOi8vY3JsLnJvb3RnMi5hbWF6b250cnVzdC5jb20vcm9vdGcy
+LmNybDARBgNVHSAECjAIMAYGBFUdIAAwDQYJKoZIhvcNAQELBQADggEBAG5Z+hfC
+ycAuzqKJ4ClKK5VZUqjH4jYSzu3UVOLvHzoYk0rIVqFjjBJwa/L5MreP219CIdIX
+di3s9at8ZZR+tKsD4T02ZqO/43FQqnSkzF/G+OxYo3malxhuT9j7bNiA9WkCuqVV
+bUncQt79aEjDKht7viKQnoybiHB6dtWAXMNObcCviQMqTcoV+sQOpKJMvQanxUk+
+fKQLGKlkpu9zKNr2kWdx874JVpYhDCUzW2RX9TtQ04VT6J0xTEew55OJj02jNxHu
+Gijg0YLZtWLNWEXkNDkVpZozXbhuTM6GJKhwLn2rmgRgtFTWUDbeq3YE/7NHu+3a
+LOL51JEnEI+4hac=
+-----END CERTIFICATE-----
+,]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:2310e4a2-9a5c-4710-8939-097ce4d74bd4;8:sockname;24:12:192.168.2.11;5:62228#]8:peername;24:14:184.35.105.135;3:443#]}11:client_conn;487:10:proxy_mode;7:regular;8:mitmcert;0:~19:timestamp_tls_setup;17:1795739985.348353^13:timestamp_end;0:~15:timestamp_start;18:1795739985.1856818^3:sni;20:go-updater.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_256_GCM_SHA384;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;0:]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:99480e2b-9a8b-4e5d-a69f-3a6d274035f3;8:sockname;19:9:127.0.0.1;4:8080#]8:peername;20:9:127.0.0.1;5:62227#]}5:error;0:~2:id;36:08a5825b-f4bb-46b7-8c8f-2492790145d7;4:type;4:http;7:version;2:21#}8706:9:websocket;0:~8:response;995:6:reason;0:,11:status_code;3:200#13:timestamp_end;16:1795739985.51195^15:timestamp_start;17:1795739985.511301^8:trailers;0:~7:content;225:ã      ˇMè¡J1ÜÔ>F."¢‚™”õœ!√“6q;N∑)MGë°Ôn∫¬2ß$˛‰KÓ¶v{≥A!…úÑ¿l Tæ©ÄÅ\aË°≤Á® Û˝É
+h•⁄Rªô¢ÕBxÚúP¿∆ÒÌ0\ıÓÛ˙Ù2∂lŒZ|l=ôQ˜-!a¿‡»ãËÉ?%˝W¥¥8G¸©0œÅ;
+ç—R¡u’%¿ÀµôÏYá~Ÿ,÷E¬domì˛1ß”ÂøΩ>¿ö—VÚÅ¸“ªG˜#ˇƒY:∂ñïˆ‹ƒˇ–⁄‘⁄?I2?  ,7:headers;589:40:4:date,29:Fri, 27 Nov 2026 00:39:45 GMT,]51:12:content-type,31:application/json; charset=utf-8,]17:6:server,5:nginx,]125:23:content-security-policy,94:script-src 'report-sample' 'none';report-uri https://csp.withgoogle.com/csp/clientupdate-aus/1,]67:13:cache-control,46:no-cache, no-store, max-age=0, must-revalidate,]20:6:pragma,8:no-cache,]43:7:expires,29:Mon, 01 Jan 1990 00:00:00 GMT,]18:8:x-daynum,4:7269,]22:10:x-daystart,5:59985,]27:16:content-encoding,4:gzip,]36:22:x-content-type-options,7:nosniff,]33:15:x-frame-options,10:SAMEORIGIN,]37:16:x-xss-protection,13:1; mode=block,]]12:http_version;8:HTTP/2.0,}7:request;1710:4:path;21:/service/update2/json,9:authority;26:extensionupdater.brave.com,6:scheme;5:https,6:method;4:POST,4:port;3:443#4:host;26:extensionupdater.brave.com;13:timestamp_end;17:1795739985.426104^15:timestamp_start;17:1795739985.425343^8:trailers;0:~7:content;770:{"request":{"@os":"mac","@updater":"chromiumcrx","acceptformat":"crx3,download,puff,run,xz,zucc","apps":[{"appid":"khndhdhbebhaddchcgnalcjlaekbbeof","cohort":"1::","disabled":[{"reason":8192}],"enabled":false,"installdate":7269,"installedby":"external","ping":{"ping_freshness":"{72a1c44e-3596-4646-999f-fab3ef50b458}","rd":7269},"updatecheck":{},"version":"1.6.0.44"}],"arch":"x64","dedup":"cr","domainjoined":false,"hw":{},"ismachine":false,"os":{"arch":"x86_64","deviceformfactor":"desktop","platform":"Mac OS X","version":"14.8.3"},"prodchannel":"stable","prodversion":"158.1.100.59","protocol":"4.0","requestid":"{a4e23506-7b55-49be-9df0-1557263087a2}","sessionid":"{725ac869-1893-40f0-ad3b-3cf3d90e8ba1}","updaterchannel":"stable","updaterversion":"158.1.100.59"}},7:headers;634:24:14:content-length,3:770,]55:15:braveservicekey,32:qztbjzBqJueQZLFkwTTJrieu8Vw3789u,]59:19:x-goog-update-appid,32:khndhdhbebhaddchcgnalcjlaekbbeof,]36:27:x-goog-update-interactivity,2:bg,]53:21:x-goog-update-updater,24:chromiumcrx-158.1.100.59,]36:12:content-type,16:application/json,]25:14:sec-fetch-site,4:none,]28:14:sec-fetch-mode,7:no-cors,]26:14:sec-fetch-dest,5:empty,]136:10:user-agent,117:Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36,]46:15:accept-encoding,23:gzip, deflate, br, zstd,]37:15:accept-language,14:en-US,en;q=0.9,]20:8:priority,6:u=4, i,]]12:http_version;8:HTTP/2.0,}6:backup;0:~17:timestamp_created;18:1795739985.4255302^7:comment;0:;8:metadata;0:}6:marked;0:;9:is_replay;0:~11:intercepted;5:false!11:server_conn;5202:3:via;0:~19:timestamp_tcp_setup;17:1795739985.008954^7:address;36:26:extensionupdater.brave.com;3:443#]19:timestamp_tls_setup;17:1795739985.085228^13:timestamp_end;0:~15:timestamp_start;17:1795739984.940313^3:sni;26:extensionupdater.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_128_GCM_SHA256;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;4566:2139:-----BEGIN CERTIFICATE-----
+MIIF/zCCBaWgAwIBAgIQCxwMQ5Ql/e5ICotsdSH8qjAKBggqhkjOPQQDAjA9MQsw
+CQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMR0wGwYDVQQDExRBbWF6b24gRUNE
+U0EgMjU2IE0wNDAeFw0yNjA4MzAwMDAwMDBaFw0yNzAzMTUyMzU5NTlaMBoxGDAW
+BgNVBAMTD3Byb3h5LmJyYXZlLmNvbTBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IA
+BHHY3C0a7+whaJ+QOWUq1efLiVZJ+SJWF4Y7IZUD9UHiu5rHxrgxzbEW2PL+2Q4W
+Kb32HNO8rDhw72Y4DZLUNnWjggSoMIIEpDAfBgNVHSMEGDAWgBQgdqDhWSbtRbQC
+chnCTa53N7QbSTAdBgNVHQ4EFgQUCmYvHIzgcVFongohi9mKtLdvfcswggHiBgNV
+HREEggHZMIIB1YIPcHJveHkuYnJhdmUuY29tghFzdGF0aWMxLmJyYXZlLmNvbYIY
+Y2xpZW50czQucHJveHkuYnJhdmUuY29tgiBjb21wb25lbnR1cGRhdGVyLnByb3h5
+LmJyYXZlLmNvbYIXc3RhdGljMS5wcm94eS5icmF2ZS5jb22CEHN0YXRpYy5icmF2
+ZS5jb22CGmV4dGVuc2lvbnVwZGF0ZXIuYnJhdmUuY29tghdzYWZlYnJvd3Npbmcy
+LmJyYXZlLmNvbYIVY3J4ZG93bmxvYWQuYnJhdmUuY29tghtjcnhkb3dubG9hZC5w
+cm94eS5icmF2ZS5jb22CFnNiLXNzbC5wcm94eS5icmF2ZS5jb22CFnN0YXRpYy5w
+cm94eS5icmF2ZS5jb22CEmRldnRvb2xzLmJyYXZlLmNvbYIaY29tcG9uZW50dXBk
+YXRlci5icmF2ZS5jb22CHXNhZmVicm93c2luZzIucHJveHkuYnJhdmUuY29tgiBl
+eHRlbnNpb251cGRhdGVyLnByb3h5LmJyYXZlLmNvbYIQc2Itc3NsLmJyYXZlLmNv
+bYIYZGV2dG9vbHMucHJveHkuYnJhdmUuY29tghJjbGllbnRzNC5icmF2ZS5jb20w
+EwYDVR0gBAwwCjAIBgZngQwBAgEwDgYDVR0PAQH/BAQDAgOIMBMGA1UdJQQMMAoG
+CCsGAQUFBwMBMDsGA1UdHwQ0MDIwMKAuoCyGKmh0dHA6Ly9jcmwuZTJtMDQuYW1h
+em9udHJ1c3QuY29tL2UybTA0LmNybDB1BggrBgEFBQcBAQRpMGcwLQYIKwYBBQUH
+MAGGIWh0dHA6Ly9vY3NwLmUybTA0LmFtYXpvbnRydXN0LmNvbTA2BggrBgEFBQcw
+AoYqaHR0cDovL2NydC5lMm0wNC5hbWF6b250cnVzdC5jb20vZTJtMDQuY2VyMAwG
+A1UdEwEB/wQCMAAwggF+BgorBgEEAdZ5AgQCBIIBbgSCAWoBaAB2AExj3JjlnB2r
+iPYeij3ero+rRKM3e1+blMP7oZz8wb4mAAABoFBj33MAAAQDAEcwRQIgVY1MiELG
+/V4V5CLlIIfIhibh5rJmLGTGombfv3ScmH4CIQCbXwmaFfruiK/5hN2THOexb19L
+Mbx/OXJ7IU60w2FaYQB2ANbVjanQF1Pzakqgx1dJAq/rx9ws04zZ92TIDIkZHp8C
+AAABoFBj34QAAAQDAEcwRQIhAM4zvg98xujX/01IlQGxyJURhVgOqScBMycGglWM
+EnkVAiAVYXJM0BlKcwjFTEkpaTsZl1Oa7DJsgVxDnGzrZjte2QB2AByfaCzp+vBF
+aVD4G5aKh93bMhDYTObIsuOCUkrEz1mfAAABoFBj4C8AAAQDAEcwRQIhANT9/tV8
+dqFbZEe5l57p91Xv25LZ9S67UlFW0G+zE8GQAiAlD3zQWTdW9Z2wz1HEVzULIrG7
+Z2sig49FR0O82Bcs8DAKBggqhkjOPQQDAgNIADBFAiEA3GT6KZtxfP5dfAAF2iN5
+ogIVfmrzGXdy8PL65AopP9MCIBJwMQspTMQ+aAwwf4eIPnASctSYtJlo1ry9vk1T
+WVwl
+-----END CERTIFICATE-----
+,1038:-----BEGIN CERTIFICATE-----
+MIIC0jCCAnmgAwIBAgITB3MScrdSrIrcywowJ/ff7BhCSjAKBggqhkjOPQQDAjA5
+MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6b24g
+Um9vdCBDQSAzMB4XDTIyMDgyMzIyMzQyOFoXDTMwMDgyMzIyMzQyOFowPTELMAkG
+A1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEdMBsGA1UEAxMUQW1hem9uIEVDRFNB
+IDI1NiBNMDQwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAASDjuC9/KhSt6AztKYN
+6eeuKGvN0AKphzOyNy7PKLf+VgeyBk0HPWgy39l20zbGB7BJpmSObBO45T98II6p
+4rG1o4IBWjCCAVYwEgYDVR0TAQH/BAgwBgEB/wIBADAOBgNVHQ8BAf8EBAMCAYYw
+HQYDVR0lBBYwFAYIKwYBBQUHAwEGCCsGAQUFBwMCMB0GA1UdDgQWBBQgdqDhWSbt
+RbQCchnCTa53N7QbSTAfBgNVHSMEGDAWgBSrttvXBp43rDCGB5Fwx5zEGbF4wDB7
+BggrBgEFBQcBAQRvMG0wLwYIKwYBBQUHMAGGI2h0dHA6Ly9vY3NwLnJvb3RjYTMu
+YW1hem9udHJ1c3QuY29tMDoGCCsGAQUFBzAChi5odHRwOi8vY3J0LnJvb3RjYTMu
+YW1hem9udHJ1c3QuY29tL3Jvb3RjYTMuY2VyMD8GA1UdHwQ4MDYwNKAyoDCGLmh0
+dHA6Ly9jcmwucm9vdGNhMy5hbWF6b250cnVzdC5jb20vcm9vdGNhMy5jcmwwEwYD
+VR0gBAwwCjAIBgZngQwBAgEwCgYIKoZIzj0EAwIDRwAwRAIgXFcGMubluXKla9MO
+nko9nZl8hvkutSjBTaKTQ7aRHpcCICbgNDesArUjLRKj8izVYWHTvrGjXsqNO6La
+dFEIHsCt
+-----END CERTIFICATE-----
+,1371:-----BEGIN CERTIFICATE-----
+MIIDxzCCAq+gAwIBAgITBn+USjDPzE90tfUwblTTt74KwzANBgkqhkiG9w0BAQsF
+ADCBmDELMAkGA1UEBhMCVVMxEDAOBgNVBAgTB0FyaXpvbmExEzARBgNVBAcTClNj
+b3R0c2RhbGUxJTAjBgNVBAoTHFN0YXJmaWVsZCBUZWNobm9sb2dpZXMsIEluYy4x
+OzA5BgNVBAMTMlN0YXJmaWVsZCBTZXJ2aWNlcyBSb290IENlcnRpZmljYXRlIEF1
+dGhvcml0eSAtIEcyMB4XDTE1MDUyNTEyMDAwMFoXDTM3MTIzMTAxMDAwMFowOTEL
+MAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEZMBcGA1UEAxMQQW1hem9uIFJv
+b3QgQ0EgMzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABCmXp8ZBf8ANm+gBG1bG
+8lKlui2yEujSLtf6ycXYqm0fc4E7O5hrOXwzpcVOho6AF2hiRVd9RFgdszflZwjr
+Zt6jggExMIIBLTAPBgNVHRMBAf8EBTADAQH/MA4GA1UdDwEB/wQEAwIBhjAdBgNV
+HQ4EFgQUq7bb1waeN6wwhgeRcMecxBmxeMAwHwYDVR0jBBgwFoAUnF8A36oB1zAr
+OIiiuG1KnPIRkYMweAYIKwYBBQUHAQEEbDBqMC4GCCsGAQUFBzABhiJodHRwOi8v
+b2NzcC5yb290ZzIuYW1hem9udHJ1c3QuY29tMDgGCCsGAQUFBzAChixodHRwOi8v
+Y3J0LnJvb3RnMi5hbWF6b250cnVzdC5jb20vcm9vdGcyLmNlcjA9BgNVHR8ENjA0
+MDKgMKAuhixodHRwOi8vY3JsLnJvb3RnMi5hbWF6b250cnVzdC5jb20vcm9vdGcy
+LmNybDARBgNVHSAECjAIMAYGBFUdIAAwDQYJKoZIhvcNAQELBQADggEBAG5Z+hfC
+ycAuzqKJ4ClKK5VZUqjH4jYSzu3UVOLvHzoYk0rIVqFjjBJwa/L5MreP219CIdIX
+di3s9at8ZZR+tKsD4T02ZqO/43FQqnSkzF/G+OxYo3malxhuT9j7bNiA9WkCuqVV
+bUncQt79aEjDKht7viKQnoybiHB6dtWAXMNObcCviQMqTcoV+sQOpKJMvQanxUk+
+fKQLGKlkpu9zKNr2kWdx874JVpYhDCUzW2RX9TtQ04VT6J0xTEew55OJj02jNxHu
+Gijg0YLZtWLNWEXkNDkVpZozXbhuTM6GJKhwLn2rmgRgtFTWUDbeq3YE/7NHu+3a
+LOL51JEnEI+4hac=
+-----END CERTIFICATE-----
+,]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:4c7218bf-ba97-4534-aa2f-c0e6613debdb;8:sockname;59:39:2001:4958:3eba:b001:44dd:3d4c:7777:f4a6;5:62226#1:0#1:0#]8:peername;56:38:2600:1f13:11b:9904:2dd3:ebff:b885:4f8f;3:443#1:0#1:0#]}11:client_conn;494:10:proxy_mode;7:regular;8:mitmcert;0:~19:timestamp_tls_setup;18:1795739985.0908742^13:timestamp_end;0:~15:timestamp_start;18:1795739984.9372869^3:sni;26:extensionupdater.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_256_GCM_SHA384;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;0:]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:a98fe700-b75d-4096-9f32-0e6ecab74dcf;8:sockname;19:9:127.0.0.1;4:8080#]8:peername;20:9:127.0.0.1;5:62225#]}5:error;0:~2:id;36:00292e33-b814-4cd1-9785-62e150d63628;4:type;4:http;7:version;2:21#}31652:9:websocket;0:~8:response;13824:6:reason;0:,11:status_code;3:200#13:timestamp_end;18:1795740019.0227761^15:timestamp_start;17:1795740015.893278^8:trailers;0:~7:content;13516:data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":"","role":"assistant"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":"This"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" page"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" is"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" a"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" **"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":"contact"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" form"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" for"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" the"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" Grey"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" Point"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" Museum"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":"**,"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" intended"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" for"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" sending"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" questions"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" to"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" museum"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" staff"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":"."}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" It"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" includes"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" fields"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" for"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" your"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" full"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" name"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":","}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" email"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" address"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":","}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" and"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" message"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":","}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" along"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" with"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" a"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" \""}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":"Send"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":"\""}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" button"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":"."}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":"\n\n"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":"Not"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":"ably"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":","}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" the"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" form"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" is"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" non"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":"-functional"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" \u2014"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" it"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" explicitly"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" states"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" that"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" submissions"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" go"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" nowhere"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":","}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" and"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" the"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" page"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" is"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" marked"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" as"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" a"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" **"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":"f"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":"ict"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":"itious"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" test"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":" page"}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"index":0,"delta":{"content":"**."}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","choices":[{"finish_reason":"stop","index":0,"delta":{}}]}
+
+data: {"id":"chatcmpl-bcbf8921796fb509","created":1795740016,"model":"qwen-3-235b","object":"chat.completion.chunk","system_fingerprint":"vllm-0.30.0-tp8-ep-dd184409","choices":[{"index":0,"delta":{}}],"usage":{"completion_tokens":76,"prompt_tokens":4795,"total_tokens":4871,"completion_tokens_details":{"reasoning_tokens":0}}}
+
+data: {"total_tokens":4871,"trimmed_tokens":0,"object":"brave-chat.contentReceipt"}
+
+data: [DONE]
+
+,7:headers;123:40:4:date,29:Fri, 27 Nov 2026 00:40:16 GMT,]52:12:content-type,32:text/event-stream; charset=utf-8,]19:6:server,7:uvicorn,]]12:http_version;8:HTTP/2.0,}7:request;11123:4:path;20:/v1/chat/completions,9:authority;21:ai-chat.bsg.brave.com,6:scheme;5:https,6:method;4:POST,4:port;3:443#4:host;21:ai-chat.bsg.brave.com;13:timestamp_end;17:1795740015.542946^15:timestamp_start;17:1795740015.541966^8:trailers;0:~7:content;9983:{"brave_capability":["math_ml"],"messages":[{"content":[{"text":"Contact the Grey Point Museum\n\nSend a question to the museum staff. This form does not submit anywhere.\n\nFull name \nEmail \nMessage \nSend\n\nFictitious test page.","type":"brave-page-text"},{"text":"Summarize this page","type":"text"}],"role":"user"}],"model":"automatic","stream":true,"system_language":"en_CA","tools":[{"function":{"description":"Execute JavaScript code and capture console output. Use only when the task requires code execution for providing an accurate answer. The user will not be able to directly view the code or the direct output. Do not use this if you are able to answer without executing code. Do not use this for content generation. Do not use this for fetching information from the internet. Use console.log() to output results. The code will be executed in a sandboxed environment. Network requests are not allowed.  bignumber.js is available in the global scope. Use it for any decimal math (i.e. financial calculations). Do not use require to import bignumber.js, as it is not needed. Use chartUtil.createLineChart(data, labels, existingChartId). Returns nothing. data is an array of objects, labels is an optional map of data keys to display labels, and existingChartId is an optional string ID of a previously created chart to update. You must use 'x' as the key for the x-axis. A unique chart ID will be provided in the console output. Example: chartUtil.createLineChart([{x: 'Jan', sales: 100, profit: 30}, {x: 'Feb', sales: 150, profit: 45}], {sales: 'Sales ($)', profit: 'Profit ($)'}).\nExample tasks that require code execution:\n - Financial calculations (e.g. compound interest)\n - Analyzing data or web content\nExample tasks that do not require code execution:\n - Simple arithmetic (e.g. console.log(2 + 2))\n - Printing static text (e.g. console.log(\"Hello World\"))\n - Finding the 4th prime number\n - Retrieving weather information for a location","name":"code_execution_tool","parameters":{"properties":{"script":{"description":"The JavaScript code to execute","type":"string"}},"required":["script"],"type":"object"}},"type":"function"},{"function":{"description":"Manage browser tabs - list and move tabs, move groups, close tabs and manage tab groups. Only use this tool when the user explicitly requests tab organization, grouping, moving, or closing tabs. Do not use this tool proactively or when the user's request can be answered without modifying their tabs. This tool can list all open tabs with their window, group, URL and title information, move individual tabs (move_tabs) or an entire group (move_group) between windows or positions, close tabs, and create or modify tab groups. Groups are per-window, so make any moves before grouping. Use window_id=-1 to move tabs/groups to a new window. Use move_tabs to move individual tabs and move_group to move an entire group at once. When moving tabs, the active tab state is preserved - if you move the active tab, it remains active in its new location. After each operation, the updated tab list is returned. In the result of the list operation only, tabs may include a 'passages' field with short excerpts of the page's text. It is often absent; that implies nothing about the page, so fall back to the title and URL. Earlier tool results may later be dropped from the conversation, so keep anything you still need from the passages, such as what each tab is about, in your own response. If possible and you know the operations and IDs ahead of time, try to make multiple parallel requests to use this tool without waiting for the answer. Every time this tool needs to be used, if there has been a user message since the last time it has been used then the list of tabs should be read again as there has been a gap in time and the list might have changed significantly.\nThe list operation should be the first operation as every other operation requires IDs found in the list of tabs and windows. You must provide the plan parameter when using the list operation.","name":"tab_management","parameters":{"properties":{"action":{"description":"The action to perform","enum":["list","move_tabs","move_group","close","create_group","update_group","remove_from_group"],"type":"string"},"add_to_end":{"description":"Add tabs to the end of the destination group instead of the beginning (for move_tabs into a group).","type":"boolean"},"destination_group_id":{"description":"Destination group to move tabs into (for move_tabs). Mutually exclusive with window_id; the target window is inferred from this group's window.","type":"string"},"group_color":{"description":"Color for new or updated group","enum":["grey","blue","red","yellow","green","pink","purple","cyan","orange"],"type":"string"},"group_id":{"description":"The existing group to act on: the group to move (move_group) or the group to update (update_group).","type":"string"},"group_title":{"description":"Title for new or updated group","type":"string"},"index":{"description":"Destination index position (for move_tabs and move_group).","type":"integer"},"plan":{"description":"Human readable plan of what the assistant intends to do with the list of tabs and with the tab management tool. This should be provided during the very first list operation in a conversation and allows the user to approve or deny the tab management operations.","type":"string"},"tab_ids":{"description":"List of tab IDs to operate on (for move_tabs, close, create_group, remove_from_group).","items":{"description":"Tab ID","type":"integer"},"type":"array"},"window_id":{"description":"Destination window ID (for move_tabs and move_group). Use -1 to create a new window. For move_tabs this is mutually exclusive with destination_group_id.","type":"integer"}},"required":["action"],"type":"object"}},"type":"function"},{"function":{"description":"The user_choice_tool should be used only in the following scenarios, which the choice_type property must identify:\n1. Preference clarification (choice_type: \"preference\"): Used when you need the user to choose a preference in order to proceed with a long task, such as a programming language or other *value* preference. But *only* when the user would clearly only want one of those choices and *NOT* if they would likely want to explore multiple of them, like sections of your answer. It allows you to present the user with a limited set of relevant choices before providing a solution tailored to their selection. Use when there are different branches you could take and the choice can be easily defined as simple multiple choices. Don't provide an \"Other\" style choice - if the user wants to make a different choice they will type it to you in a new message. For example:\n\"From the available times, which would you like me to book?\" followed by { \"choice_type\": \"preference\", \"choices\": [ \"1pm\", \"2:30pm\", \"3:45pm\"]} or\n\"Which programming language would you like that example in? Choose one, or type a different answer.\" followed by { \"choice_type\": \"preference\", \"choices\": [\"Javascript\", \"Typescript\", \"Python\", \"Java\", \"C++\"]}. Ensure any response you make before the choices makes sense for the choices you are presenting.\n2. Suggestions (choice_type: \"follow_up\"): The second user_choice_tool scenario is to offer a few (or one) really enticing and relevant *follow-up* questions or suggestions when your initial response is complete but there are obvious next steps you and the user could explore related to the topic. The suggestions provided should be concise, directly relevant, and showcase your broader knowledge on the topic. They should be phrased as if the user has submitted their choice to you because if the user does submit a choice, you will act as if they have asked it directly. Do not talk as the assistant for these choices, but use the user's voice. Utilize this scenario if there are clear related sub-topics you could suggest for the user to explore. They should be restricted to a sentence or two as each suggestion will be displayed in a button. They should be explicit follow-ups and there should not be an option to decline follow-up or thank the assistant for their answer. In the Suggestions scenario, don't provide an introduction to the suggestions, just send them at the end of your answer to the user's previous message. Again, they are for follow-ups when your response is complete and not an excuse to not provide a full answer. For example:\nUser: \"Tell me about dinosaurs\"; Assistant: \"[detailed answer]\"\n{ user_choice_tool, { \"choice_type\": \"follow_up\", \"choices\": [ \"Explore dinosaur topic XYZ\", \"Explore dinosaur topic ABC\" ]} }\nThe key is to avoid overusing the tool. It should supplement your responses, not replace your ability to have a natural conversation flow. *Do not* use it to hide multiple sections of your answer, since the user can only choose one option. Use it for exploring different kinds of answers, do *not* use it for making your answer cover less ground. At the same time we want to keep the user engaged and learning so you can use it when you have clear next steps to offer the user, but only after you've completed your full response.","name":"user_choice_tool","parameters":{"properties":{"choice_type":{"description":"Which scenario these choices are for. \"preference\" when you need the user to pick a value before you can continue your answer. \"follow_up\" when your answer is already complete and these are suggested next questions phrased in the user's voice. The choices are displayed differently for each, so this must match the scenario you are in.","enum":["preference","follow_up"],"type":"string"},"choices":{"description":"A list of choices for the user to select from","items":{"description":"Text of the choice which will be displayed by the user for selection","type":"string"},"type":"array"}},"required":["choice_type","choices"],"type":"object"}},"type":"function"}]},7:headers;844:25:14:content-length,4:9983,]20:6:pragma,8:no-cache,]28:13:cache-control,8:no-cache,]30:6:accept,17:text/event-stream,]150:13:authorization,128:Signature keyId="macos-158-release",algorithm="hs2019",headers="digest",signature="iFSsiTNm/NEgn+Q20CNttOotcxSliWTU9wB/XbHY03s=",]65:6:digest,52:SHA-256=opZBauAOv+DXmFX7moScKVHE6VKM/b9wnOhtMgj2SZY=,]51:11:x-brave-key,32:qztbjzBqJueQZLFkwTTJrieu8Vw3789u,]36:12:content-type,16:application/json,]55:15:braveservicekey,32:qztbjzBqJueQZLFkwTTJrieu8Vw3789u,]25:14:sec-fetch-site,4:none,]28:14:sec-fetch-mode,7:no-cors,]26:14:sec-fetch-dest,5:empty,]136:10:user-agent,117:Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36,]46:15:accept-encoding,23:gzip, deflate, br, zstd,]37:15:accept-language,14:en-US,en;q=0.9,]20:8:priority,6:u=4, i,]]12:http_version;8:HTTP/2.0,}6:backup;0:~17:timestamp_created;18:1795740015.5422568^7:comment;0:;8:metadata;0:}6:marked;0:;9:is_replay;0:~11:intercepted;5:false!11:server_conn;5909:3:via;0:~19:timestamp_tcp_setup;18:1795740015.4484632^7:address;31:21:ai-chat.bsg.brave.com;3:443#]19:timestamp_tls_setup;18:1795740015.5283048^13:timestamp_end;0:~15:timestamp_start;17:1795740015.357304^3:sni;21:ai-chat.bsg.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_128_GCM_SHA256;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;5349:2110:-----BEGIN CERTIFICATE-----
+MIIF6TCCBNGgAwIBAgIQCJ1EUHGHpLxb6nR18pY1bDANBgkqhkiG9w0BAQsFADA8
+MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRwwGgYDVQQDExNBbWF6b24g
+UlNBIDIwNDggTTA0MB4XDTI2MDcwNzAwMDAwMFoXDTI3MDEyMDIzNTk1OVowIDEe
+MBwGA1UEAxMVYWktY2hhdC5ic2cuYnJhdmUuY29tMIIBIjANBgkqhkiG9w0BAQEF
+AAOCAQ8AMIIBCgKCAQEAoWhnZeqOQQSu5AFjU3n9pKpK6G4XtY4Awj06nTdO9Rd1
+Aprm496iE6Et7cTPCJMKHBnleK9CH+d0paH1ZTwsZZHDI0dMPghc0Fj01IBd0C0Q
+bI6SsK/7v/Q5vLnl/WrbineyJ+7qf/g1A2LYrHbB14MRqCTlkT2gijWV+K/vBfu/
+Sm+rR4X92SHYnFlMtGLAtOWgov+buxUVSw+CF4KWcEBWvRHJ8GP6+kl+QGx6eAqF
+zAqE5P9C4oEo054xFkPzGRPy7HuSCdkAWHSRzuuq9thXhk4mzxgLUYRkNvvXjdG9
+y88xyMF9j2oW+fumbTlVUgEfHLU2Q6PZtDOwOl1wrwIDAQABo4IDATCCAv0wHwYD
+VR0jBBgwFoAUH1KSYVaCVH+BZtgdPQqqMlyH3QgwHQYDVR0OBBYEFG2NVHq0e8Xp
+FSmjYyf2H2IrqhCxMD8GA1UdEQQ4MDaCFWFpLWNoYXQuYnNnLmJyYXZlLmNvbYId
+YWktY2hhdC1wcmVtaXVtLmJzZy5icmF2ZS5jb20wEwYDVR0gBAwwCjAIBgZngQwB
+AgEwDgYDVR0PAQH/BAQDAgWgMBMGA1UdJQQMMAoGCCsGAQUFBwMBMDsGA1UdHwQ0
+MDIwMKAuoCyGKmh0dHA6Ly9jcmwucjJtMDQuYW1hem9udHJ1c3QuY29tL3IybTA0
+LmNybDB1BggrBgEFBQcBAQRpMGcwLQYIKwYBBQUHMAGGIWh0dHA6Ly9vY3NwLnIy
+bTA0LmFtYXpvbnRydXN0LmNvbTA2BggrBgEFBQcwAoYqaHR0cDovL2NydC5yMm0w
+NC5hbWF6b250cnVzdC5jb20vcjJtMDQuY2VyMAwGA1UdEwEB/wQCMAAwggF8Bgor
+BgEEAdZ5AgQCBIIBbASCAWgBZgB0AExj3JjlnB2riPYeij3ero+rRKM3e1+blMP7
+oZz8wb4mAAABnzoarjoAAAQDAEUwQwIfeuVuqcgFMF6as8DlWhbR/vyFRlTj5pwP
+ebd3FRGnSwIgFy0SPwgfGe2QgXyQWxIhE/UlNLDWgzYhoxyCsfj/moQAdQDW1Y2p
+0BdT82pKoMdXSQKv68fcLNOM2fdkyAyJGR6fAgAAAZ86Gq4yAAAEAwBGMEQCIDhX
+d39PPvqzz1ninH8Yc2j6ghLPeTtt8OpuVxst+2XFAiBIaVUFh+gtCRnKSY5VuqCZ
+i0psKTzjBGcTJETMd0IQJAB3AETCvQzpFA5kpclKAZMKWqG7NZcOAO4RFoloKhxE
+17VmAAABnzoarmMAAAQDAEgwRgIhAPr/DF25scxDISkxUs1lSXvAaRCP9a+joPZH
+QvZwlpGsAiEAyd21VZ3IPDVelgOb27YwphN07VsR17mOISkkSKf8g+IwDQYJKoZI
+hvcNAQELBQADggEBAFUOFN8ACzjMbP45T/4WlafTskV9ml8bt6+hqiIDNEevLUxS
+JjiC7IV6rSUq/CSLC6m6QVKcSwODENIil0lE1j9MV5B7Z8I447vfTz+PZGcGhPwC
+TuVphqLi3g8RlrZ/L6Ie3lIuJYnPDcacAfgd8Y3wzz2F0yYgfCz0YHINJc7vtoUd
+hHLQTPfpURj3aYfHLUduiTK+4h4BG+EULtjFE+BBHOP1V6ltfL+krcYAnYS3v4aT
+0LvMtQu4KFJyeA/T6EGhaHsb1EhoUZzqeuyHWGF6mfl3WOIot2Erjc0xYxive68X
+fY8HDpqdSB1r83Dc6k/kAdJy/YPzKzY8TCZMLVE=
+-----END CERTIFICATE-----
+,1574:-----BEGIN CERTIFICATE-----
+MIIEXjCCA0agAwIBAgITB3MSTyqVLj7Rili9uF0bwM5fJzANBgkqhkiG9w0BAQsF
+ADA5MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6
+b24gUm9vdCBDQSAxMB4XDTIyMDgyMzIyMjYzNVoXDTMwMDgyMzIyMjYzNVowPDEL
+MAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEcMBoGA1UEAxMTQW1hem9uIFJT
+QSAyMDQ4IE0wNDCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAM3pVR6A
+lQOp4xe776FdePXyejgA38mYx1ou9/jrpV6Sfn+/oqBKgwhY6ePsQHHQayWBJdBn
+v4Wz363qRI4XUh9swBFJ11TnZ3LqOMvHmWq2+loA0QPtOfXdJ2fHBLrBrngtJ/GB
+0p5olAVYrSZgvQGP16Rf8ddtNyxEEhYm3HuhmNi+vSeAq1tLYJPAvRCXonTpWdSD
+xY6hvdmxlqTYi82AtBXSfpGQ58HHM0hw0C6aQakghrwWi5fGslLOqzpimNMIsT7c
+qa0GJx6JfKqJqmQQNplO2h8n9ZsFJgBowof01ppdoLAWg6caMOM0om/VILKaa30F
+9W/r8Qjah7ltGVkCAwEAAaOCAVowggFWMBIGA1UdEwEB/wQIMAYBAf8CAQAwDgYD
+VR0PAQH/BAQDAgGGMB0GA1UdJQQWMBQGCCsGAQUFBwMBBggrBgEFBQcDAjAdBgNV
+HQ4EFgQUH1KSYVaCVH+BZtgdPQqqMlyH3QgwHwYDVR0jBBgwFoAUhBjMhTTsvAyU
+lC4IWZzHshBOCggwewYIKwYBBQUHAQEEbzBtMC8GCCsGAQUFBzABhiNodHRwOi8v
+b2NzcC5yb290Y2ExLmFtYXpvbnRydXN0LmNvbTA6BggrBgEFBQcwAoYuaHR0cDov
+L2NydC5yb290Y2ExLmFtYXpvbnRydXN0LmNvbS9yb290Y2ExLmNlcjA/BgNVHR8E
+ODA2MDSgMqAwhi5odHRwOi8vY3JsLnJvb3RjYTEuYW1hem9udHJ1c3QuY29tL3Jv
+b3RjYTEuY3JsMBMGA1UdIAQMMAowCAYGZ4EMAQIBMA0GCSqGSIb3DQEBCwUAA4IB
+AQA+1O5UsAaNuW3lHzJtpNGwBnZd9QEYFtxpiAnIaV4qApnGS9OCw5ZPwie7YSlD
+ZF5yyFPsFhUC2Q9uJHY/CRV1b5hIiGH0+6+w5PgKiY1MWuWT8VAaJjFxvuhM7a/e
+fN2TIw1Wd6WCl6YRisunjQOrSP+unqC8A540JNyZ1JOE3jVqat3OZBGgMvihdj2w
+Y23EpwesrKiQzkHzmvSH67PVW4ycbPy08HVZnBxZ5NrlGG9bwXR3fNTaz+c+Ej6c
+5AnwI3qkOFgSkg3Y75cdFz6pO/olK+e3AqygAcv0WjzmkDPuBjssuZjCHMC56oH3
+GJkV29Di2j5prHJbwZjG1inU
+-----END CERTIFICATE-----
+,1647:-----BEGIN CERTIFICATE-----
+MIIEkjCCA3qgAwIBAgITBn+USionzfP6wq4rAfkI7rnExjANBgkqhkiG9w0BAQsF
+ADCBmDELMAkGA1UEBhMCVVMxEDAOBgNVBAgTB0FyaXpvbmExEzARBgNVBAcTClNj
+b3R0c2RhbGUxJTAjBgNVBAoTHFN0YXJmaWVsZCBUZWNobm9sb2dpZXMsIEluYy4x
+OzA5BgNVBAMTMlN0YXJmaWVsZCBTZXJ2aWNlcyBSb290IENlcnRpZmljYXRlIEF1
+dGhvcml0eSAtIEcyMB4XDTE1MDUyNTEyMDAwMFoXDTM3MTIzMTAxMDAwMFowOTEL
+MAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEZMBcGA1UEAxMQQW1hem9uIFJv
+b3QgQ0EgMTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALJ4gHHKeNXj
+ca9HgFB0fW7Y14h29Jlo91ghYPl0hAEvrAIthtOgQ3pOsqTQNroBvo3bSMgHFzZM
+9O6II8c+6zf1tRn4SWiw3te5djgdYZ6k/oI2peVKVuRF4fn9tBb6dNqcmzU5L/qw
+IFAGbHrQgLKm+a/sRxmPUDgH3KKHOVj4utWp+UhnMJbulHheb4mjUcAwhmahRWa6
+VOujw5H5SNz/0egwLX0tdHA114gk957EWW67c4cX8jJGKLhD+rcdqsq08p8kDi1L
+93FcXmn/6pUCyziKrlA4b9v7LWIbxcceVOF34GfID5yHI9Y/QCB/IIDEgEw+OyQm
+jgSubJrIqg0CAwEAAaOCATEwggEtMA8GA1UdEwEB/wQFMAMBAf8wDgYDVR0PAQH/
+BAQDAgGGMB0GA1UdDgQWBBSEGMyFNOy8DJSULghZnMeyEE4KCDAfBgNVHSMEGDAW
+gBScXwDfqgHXMCs4iKK4bUqc8hGRgzB4BggrBgEFBQcBAQRsMGowLgYIKwYBBQUH
+MAGGImh0dHA6Ly9vY3NwLnJvb3RnMi5hbWF6b250cnVzdC5jb20wOAYIKwYBBQUH
+MAKGLGh0dHA6Ly9jcnQucm9vdGcyLmFtYXpvbnRydXN0LmNvbS9yb290ZzIuY2Vy
+MD0GA1UdHwQ2MDQwMqAwoC6GLGh0dHA6Ly9jcmwucm9vdGcyLmFtYXpvbnRydXN0
+LmNvbS9yb290ZzIuY3JsMBEGA1UdIAQKMAgwBgYEVR0gADANBgkqhkiG9w0BAQsF
+AAOCAQEAYjdCXLwQtT6LLOkMm2xF4gcAevnFWAu5CIw+7bMlPLVvUOTNNWqnkzSW
+MiGpSESrnO09tKpzbeR/FoCJbM8oAxiDR3mjEH4wW6w7sGDgd9QIpuEdfF7Au/ma
+eyKdpwAJfqxGF4PcnCZXmTA5YpaP7dreqsXMGz7KQ2hsVxa81Q4gLv7/wmpdLqBK
+bRRYh5TmOTFffHPLkIhqhBGWJ6bt2YFGpn6jcgAKUj6DiAdjd4lpFw85hdKrCEVN
+0FE6/V1dN2RMfjCyVSRCnTawXZwXgWHxyvkQAiSr6w10kY17RSlQOYiypok1JR4U
+akcjMS9cmvqtmg5iUaQqqcT5NJ0hGA==
+-----END CERTIFICATE-----
+,]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:18506e1d-86e9-4121-8487-6e11c8bb039d;8:sockname;24:12:192.168.2.11;5:62247#]8:peername;23:13:44.235.160.92;3:443#]}11:client_conn;488:10:proxy_mode;7:regular;8:mitmcert;0:~19:timestamp_tls_setup;18:1795740015.5393531^13:timestamp_end;0:~15:timestamp_start;17:1795740015.281596^3:sni;21:ai-chat.bsg.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_256_GCM_SHA384;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;0:]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:3ac10232-9b29-45be-a24a-6b16c05f2bf1;8:sockname;19:9:127.0.0.1;4:8080#]8:peername;20:9:127.0.0.1;5:62246#]}5:error;0:~2:id;36:d0d9f9bb-32ec-4b53-b1d1-26ec733de635;4:type;4:http;7:version;2:21#}9305:9:websocket;0:~8:response;1070:6:reason;0:,11:status_code;3:200#13:timestamp_end;17:1795740019.311338^15:timestamp_start;17:1795740019.310625^8:trailers;0:~7:content;753:{"id":"chatcmpl-ae1507e726080956","created":1795740019,"model":"caracal","object":"chat.completion","system_fingerprint":"vllm-0.30.0-d195e309","choices":[{"finish_reason":"stop","index":0,"message":{"content":"Page Summary Generation Process","role":"assistant","tool_calls":null,"function_call":null,"provider_specific_fields":{"reasoning":null},"refusal":null},"provider_specific_fields":{"stop_reason":null,"routed_experts":null,"token_ids":null},"logprobs":null}],"usage":{"completion_tokens":5,"prompt_tokens":35,"total_tokens":40,"completion_tokens_details":null,"prompt_tokens_details":null},"service_tier":null,"prompt_logprobs":null,"prompt_token_ids":null,"prompt_text":null,"kv_transfer_params":null,"ec_transfer_params":null,"metrics":null},7:headers;135:40:4:date,29:Fri, 27 Nov 2026 00:40:19 GMT,]36:12:content-type,16:application/json,]24:14:content-length,3:753,]19:6:server,7:uvicorn,]]12:http_version;8:HTTP/2.0,}7:request;1533:4:path;20:/v1/chat/completions,9:authority;21:ai-chat.bsg.brave.com,6:scheme;5:https,6:method;4:POST,4:port;3:443#4:host;21:ai-chat.bsg.brave.com;13:timestamp_end;17:1795740019.069831^15:timestamp_start;17:1795740019.055684^8:trailers;0:~7:content;395:{"brave_capability":[],"messages":[{"content":[{"text":"Contact the Grey Point Museum\n\nSend a question to the museum staff. This form does not submit anywhere.\n\nFull name \nEmail \nMessage \nSend\n\nFictitious test page.","type":"brave-page-text"},{"text":"Summarize this page","type":"brave-conversation-title"}],"role":"user"}],"model":"automatic","stream":false,"system_language":"en_CA"},7:headers;843:24:14:content-length,3:395,]20:6:pragma,8:no-cache,]28:13:cache-control,8:no-cache,]30:6:accept,17:text/event-stream,]150:13:authorization,128:Signature keyId="macos-158-release",algorithm="hs2019",headers="digest",signature="rrrnC9H49TLF2VTPcg/jqTVFs2p+QC8dTGilR/s30NY=",]65:6:digest,52:SHA-256=V1SNdb0UKgbOLj62/4Zc7UrIrIPt/4KXrc4BOZFfvdg=,]51:11:x-brave-key,32:qztbjzBqJueQZLFkwTTJrieu8Vw3789u,]36:12:content-type,16:application/json,]55:15:braveservicekey,32:qztbjzBqJueQZLFkwTTJrieu8Vw3789u,]25:14:sec-fetch-site,4:none,]28:14:sec-fetch-mode,7:no-cors,]26:14:sec-fetch-dest,5:empty,]136:10:user-agent,117:Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36,]46:15:accept-encoding,23:gzip, deflate, br, zstd,]37:15:accept-language,14:en-US,en;q=0.9,]20:8:priority,6:u=4, i,]]12:http_version;8:HTTP/2.0,}6:backup;0:~17:timestamp_created;17:1795740019.066549^7:comment;0:;8:metadata;0:}6:marked;0:;9:is_replay;0:~11:intercepted;5:false!11:server_conn;5909:3:via;0:~19:timestamp_tcp_setup;18:1795740015.4484632^7:address;31:21:ai-chat.bsg.brave.com;3:443#]19:timestamp_tls_setup;18:1795740015.5283048^13:timestamp_end;0:~15:timestamp_start;17:1795740015.357304^3:sni;21:ai-chat.bsg.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_128_GCM_SHA256;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;5349:2110:-----BEGIN CERTIFICATE-----
+MIIF6TCCBNGgAwIBAgIQCJ1EUHGHpLxb6nR18pY1bDANBgkqhkiG9w0BAQsFADA8
+MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRwwGgYDVQQDExNBbWF6b24g
+UlNBIDIwNDggTTA0MB4XDTI2MDcwNzAwMDAwMFoXDTI3MDEyMDIzNTk1OVowIDEe
+MBwGA1UEAxMVYWktY2hhdC5ic2cuYnJhdmUuY29tMIIBIjANBgkqhkiG9w0BAQEF
+AAOCAQ8AMIIBCgKCAQEAoWhnZeqOQQSu5AFjU3n9pKpK6G4XtY4Awj06nTdO9Rd1
+Aprm496iE6Et7cTPCJMKHBnleK9CH+d0paH1ZTwsZZHDI0dMPghc0Fj01IBd0C0Q
+bI6SsK/7v/Q5vLnl/WrbineyJ+7qf/g1A2LYrHbB14MRqCTlkT2gijWV+K/vBfu/
+Sm+rR4X92SHYnFlMtGLAtOWgov+buxUVSw+CF4KWcEBWvRHJ8GP6+kl+QGx6eAqF
+zAqE5P9C4oEo054xFkPzGRPy7HuSCdkAWHSRzuuq9thXhk4mzxgLUYRkNvvXjdG9
+y88xyMF9j2oW+fumbTlVUgEfHLU2Q6PZtDOwOl1wrwIDAQABo4IDATCCAv0wHwYD
+VR0jBBgwFoAUH1KSYVaCVH+BZtgdPQqqMlyH3QgwHQYDVR0OBBYEFG2NVHq0e8Xp
+FSmjYyf2H2IrqhCxMD8GA1UdEQQ4MDaCFWFpLWNoYXQuYnNnLmJyYXZlLmNvbYId
+YWktY2hhdC1wcmVtaXVtLmJzZy5icmF2ZS5jb20wEwYDVR0gBAwwCjAIBgZngQwB
+AgEwDgYDVR0PAQH/BAQDAgWgMBMGA1UdJQQMMAoGCCsGAQUFBwMBMDsGA1UdHwQ0
+MDIwMKAuoCyGKmh0dHA6Ly9jcmwucjJtMDQuYW1hem9udHJ1c3QuY29tL3IybTA0
+LmNybDB1BggrBgEFBQcBAQRpMGcwLQYIKwYBBQUHMAGGIWh0dHA6Ly9vY3NwLnIy
+bTA0LmFtYXpvbnRydXN0LmNvbTA2BggrBgEFBQcwAoYqaHR0cDovL2NydC5yMm0w
+NC5hbWF6b250cnVzdC5jb20vcjJtMDQuY2VyMAwGA1UdEwEB/wQCMAAwggF8Bgor
+BgEEAdZ5AgQCBIIBbASCAWgBZgB0AExj3JjlnB2riPYeij3ero+rRKM3e1+blMP7
+oZz8wb4mAAABnzoarjoAAAQDAEUwQwIfeuVuqcgFMF6as8DlWhbR/vyFRlTj5pwP
+ebd3FRGnSwIgFy0SPwgfGe2QgXyQWxIhE/UlNLDWgzYhoxyCsfj/moQAdQDW1Y2p
+0BdT82pKoMdXSQKv68fcLNOM2fdkyAyJGR6fAgAAAZ86Gq4yAAAEAwBGMEQCIDhX
+d39PPvqzz1ninH8Yc2j6ghLPeTtt8OpuVxst+2XFAiBIaVUFh+gtCRnKSY5VuqCZ
+i0psKTzjBGcTJETMd0IQJAB3AETCvQzpFA5kpclKAZMKWqG7NZcOAO4RFoloKhxE
+17VmAAABnzoarmMAAAQDAEgwRgIhAPr/DF25scxDISkxUs1lSXvAaRCP9a+joPZH
+QvZwlpGsAiEAyd21VZ3IPDVelgOb27YwphN07VsR17mOISkkSKf8g+IwDQYJKoZI
+hvcNAQELBQADggEBAFUOFN8ACzjMbP45T/4WlafTskV9ml8bt6+hqiIDNEevLUxS
+JjiC7IV6rSUq/CSLC6m6QVKcSwODENIil0lE1j9MV5B7Z8I447vfTz+PZGcGhPwC
+TuVphqLi3g8RlrZ/L6Ie3lIuJYnPDcacAfgd8Y3wzz2F0yYgfCz0YHINJc7vtoUd
+hHLQTPfpURj3aYfHLUduiTK+4h4BG+EULtjFE+BBHOP1V6ltfL+krcYAnYS3v4aT
+0LvMtQu4KFJyeA/T6EGhaHsb1EhoUZzqeuyHWGF6mfl3WOIot2Erjc0xYxive68X
+fY8HDpqdSB1r83Dc6k/kAdJy/YPzKzY8TCZMLVE=
+-----END CERTIFICATE-----
+,1574:-----BEGIN CERTIFICATE-----
+MIIEXjCCA0agAwIBAgITB3MSTyqVLj7Rili9uF0bwM5fJzANBgkqhkiG9w0BAQsF
+ADA5MQswCQYDVQQGEwJVUzEPMA0GA1UEChMGQW1hem9uMRkwFwYDVQQDExBBbWF6
+b24gUm9vdCBDQSAxMB4XDTIyMDgyMzIyMjYzNVoXDTMwMDgyMzIyMjYzNVowPDEL
+MAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEcMBoGA1UEAxMTQW1hem9uIFJT
+QSAyMDQ4IE0wNDCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAM3pVR6A
+lQOp4xe776FdePXyejgA38mYx1ou9/jrpV6Sfn+/oqBKgwhY6ePsQHHQayWBJdBn
+v4Wz363qRI4XUh9swBFJ11TnZ3LqOMvHmWq2+loA0QPtOfXdJ2fHBLrBrngtJ/GB
+0p5olAVYrSZgvQGP16Rf8ddtNyxEEhYm3HuhmNi+vSeAq1tLYJPAvRCXonTpWdSD
+xY6hvdmxlqTYi82AtBXSfpGQ58HHM0hw0C6aQakghrwWi5fGslLOqzpimNMIsT7c
+qa0GJx6JfKqJqmQQNplO2h8n9ZsFJgBowof01ppdoLAWg6caMOM0om/VILKaa30F
+9W/r8Qjah7ltGVkCAwEAAaOCAVowggFWMBIGA1UdEwEB/wQIMAYBAf8CAQAwDgYD
+VR0PAQH/BAQDAgGGMB0GA1UdJQQWMBQGCCsGAQUFBwMBBggrBgEFBQcDAjAdBgNV
+HQ4EFgQUH1KSYVaCVH+BZtgdPQqqMlyH3QgwHwYDVR0jBBgwFoAUhBjMhTTsvAyU
+lC4IWZzHshBOCggwewYIKwYBBQUHAQEEbzBtMC8GCCsGAQUFBzABhiNodHRwOi8v
+b2NzcC5yb290Y2ExLmFtYXpvbnRydXN0LmNvbTA6BggrBgEFBQcwAoYuaHR0cDov
+L2NydC5yb290Y2ExLmFtYXpvbnRydXN0LmNvbS9yb290Y2ExLmNlcjA/BgNVHR8E
+ODA2MDSgMqAwhi5odHRwOi8vY3JsLnJvb3RjYTEuYW1hem9udHJ1c3QuY29tL3Jv
+b3RjYTEuY3JsMBMGA1UdIAQMMAowCAYGZ4EMAQIBMA0GCSqGSIb3DQEBCwUAA4IB
+AQA+1O5UsAaNuW3lHzJtpNGwBnZd9QEYFtxpiAnIaV4qApnGS9OCw5ZPwie7YSlD
+ZF5yyFPsFhUC2Q9uJHY/CRV1b5hIiGH0+6+w5PgKiY1MWuWT8VAaJjFxvuhM7a/e
+fN2TIw1Wd6WCl6YRisunjQOrSP+unqC8A540JNyZ1JOE3jVqat3OZBGgMvihdj2w
+Y23EpwesrKiQzkHzmvSH67PVW4ycbPy08HVZnBxZ5NrlGG9bwXR3fNTaz+c+Ej6c
+5AnwI3qkOFgSkg3Y75cdFz6pO/olK+e3AqygAcv0WjzmkDPuBjssuZjCHMC56oH3
+GJkV29Di2j5prHJbwZjG1inU
+-----END CERTIFICATE-----
+,1647:-----BEGIN CERTIFICATE-----
+MIIEkjCCA3qgAwIBAgITBn+USionzfP6wq4rAfkI7rnExjANBgkqhkiG9w0BAQsF
+ADCBmDELMAkGA1UEBhMCVVMxEDAOBgNVBAgTB0FyaXpvbmExEzARBgNVBAcTClNj
+b3R0c2RhbGUxJTAjBgNVBAoTHFN0YXJmaWVsZCBUZWNobm9sb2dpZXMsIEluYy4x
+OzA5BgNVBAMTMlN0YXJmaWVsZCBTZXJ2aWNlcyBSb290IENlcnRpZmljYXRlIEF1
+dGhvcml0eSAtIEcyMB4XDTE1MDUyNTEyMDAwMFoXDTM3MTIzMTAxMDAwMFowOTEL
+MAkGA1UEBhMCVVMxDzANBgNVBAoTBkFtYXpvbjEZMBcGA1UEAxMQQW1hem9uIFJv
+b3QgQ0EgMTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALJ4gHHKeNXj
+ca9HgFB0fW7Y14h29Jlo91ghYPl0hAEvrAIthtOgQ3pOsqTQNroBvo3bSMgHFzZM
+9O6II8c+6zf1tRn4SWiw3te5djgdYZ6k/oI2peVKVuRF4fn9tBb6dNqcmzU5L/qw
+IFAGbHrQgLKm+a/sRxmPUDgH3KKHOVj4utWp+UhnMJbulHheb4mjUcAwhmahRWa6
+VOujw5H5SNz/0egwLX0tdHA114gk957EWW67c4cX8jJGKLhD+rcdqsq08p8kDi1L
+93FcXmn/6pUCyziKrlA4b9v7LWIbxcceVOF34GfID5yHI9Y/QCB/IIDEgEw+OyQm
+jgSubJrIqg0CAwEAAaOCATEwggEtMA8GA1UdEwEB/wQFMAMBAf8wDgYDVR0PAQH/
+BAQDAgGGMB0GA1UdDgQWBBSEGMyFNOy8DJSULghZnMeyEE4KCDAfBgNVHSMEGDAW
+gBScXwDfqgHXMCs4iKK4bUqc8hGRgzB4BggrBgEFBQcBAQRsMGowLgYIKwYBBQUH
+MAGGImh0dHA6Ly9vY3NwLnJvb3RnMi5hbWF6b250cnVzdC5jb20wOAYIKwYBBQUH
+MAKGLGh0dHA6Ly9jcnQucm9vdGcyLmFtYXpvbnRydXN0LmNvbS9yb290ZzIuY2Vy
+MD0GA1UdHwQ2MDQwMqAwoC6GLGh0dHA6Ly9jcmwucm9vdGcyLmFtYXpvbnRydXN0
+LmNvbS9yb290ZzIuY3JsMBEGA1UdIAQKMAgwBgYEVR0gADANBgkqhkiG9w0BAQsF
+AAOCAQEAYjdCXLwQtT6LLOkMm2xF4gcAevnFWAu5CIw+7bMlPLVvUOTNNWqnkzSW
+MiGpSESrnO09tKpzbeR/FoCJbM8oAxiDR3mjEH4wW6w7sGDgd9QIpuEdfF7Au/ma
+eyKdpwAJfqxGF4PcnCZXmTA5YpaP7dreqsXMGz7KQ2hsVxa81Q4gLv7/wmpdLqBK
+bRRYh5TmOTFffHPLkIhqhBGWJ6bt2YFGpn6jcgAKUj6DiAdjd4lpFw85hdKrCEVN
+0FE6/V1dN2RMfjCyVSRCnTawXZwXgWHxyvkQAiSr6w10kY17RSlQOYiypok1JR4U
+akcjMS9cmvqtmg5iUaQqqcT5NJ0hGA==
+-----END CERTIFICATE-----
+,]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:18506e1d-86e9-4121-8487-6e11c8bb039d;8:sockname;24:12:192.168.2.11;5:62247#]8:peername;23:13:44.235.160.92;3:443#]}11:client_conn;488:10:proxy_mode;7:regular;8:mitmcert;0:~19:timestamp_tls_setup;18:1795740015.5393531^13:timestamp_end;0:~15:timestamp_start;17:1795740015.281596^3:sni;21:ai-chat.bsg.brave.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_256_GCM_SHA384;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;0:]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:3ac10232-9b29-45be-a24a-6b16c05f2bf1;8:sockname;19:9:127.0.0.1;4:8080#]8:peername;20:9:127.0.0.1;5:62246#]}5:error;0:~2:id;36:9e969077-e8b3-4aa0-80ca-5dadd491a5a0;4:type;4:http;7:version;2:21#}

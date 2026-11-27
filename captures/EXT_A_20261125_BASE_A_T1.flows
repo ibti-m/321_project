@@ -1,0 +1,68 @@
+7061:9:websocket;0:~8:response;811:6:reason;0:,11:status_code;3:304#13:timestamp_end;18:1795658352.7559512^15:timestamp_start;18:1795658352.7546968^8:trailers;0:~7:content;0:,7:headers;629:341:23:content-security-policy,309:sandbox allow-downloads allow-forms allow-modals allow-orientation-lock allow-pointer-lock allow-popups allow-popups-to-escape-sandbox allow-presentation allow-scripts allow-storage-access-by-user-activation allow-top-navigation allow-top-navigation-by-user-activation allow-top-navigation-to-custom-protocols,]45:26:cross-origin-opener-policy,11:same-origin,]36:22:x-content-type-options,7:nosniff,]17:9:x-country,2:ca,]33:15:x-frame-options,10:SAMEORIGIN,]24:16:x-xss-protection,1:0,]40:4:date,29:Thu, 26 Nov 2026 01:59:12 GMT,]60:7:alt-svc,46:h3=":443"; ma=2592000,h3-29=":443"; ma=2592000,]]12:http_version;8:HTTP/2.0,}7:request;773:4:path;63:/chrome-variations/seed?osname=mac&channel=stable&milestone=158,9:authority;29:clientservices.googleapis.com,6:scheme;5:https,6:method;3:GET,4:port;3:443#4:host;29:clientservices.googleapis.com;13:timestamp_end;18:1795658352.7102778^15:timestamp_start;17:1795658352.709538^8:trailers;0:~7:content;0:,7:headers;421:88:13:if-none-match,67:SMChYyMDI2MTEyNC0xMjE1MzUuMjgwMDAwEgsIARADGJ4BIAAoAQ==#S60a0A54otQ=,]19:4:a-im,9:x-bm,gzip,]25:14:sec-fetch-site,4:none,]28:14:sec-fetch-mode,7:no-cors,]26:14:sec-fetch-dest,5:empty,]136:10:user-agent,117:Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36,]46:15:accept-encoding,23:gzip, deflate, br, zstd,]20:8:priority,6:u=4, i,]]12:http_version;8:HTTP/2.0,}6:backup;0:~17:timestamp_created;17:1795658352.709733^7:comment;0:;8:metadata;0:}6:marked;0:;9:is_replay;0:~11:intercepted;5:false!11:server_conn;4678:3:via;0:~19:timestamp_tcp_setup;17:1795658352.628649^7:address;39:29:clientservices.googleapis.com;3:443#]19:timestamp_tls_setup;18:1795658352.6959949^13:timestamp_end;0:~15:timestamp_start;17:1795658351.556607^3:sni;29:clientservices.googleapis.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_256_GCM_SHA384;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;4052:1801:-----BEGIN CERTIFICATE-----
+MIIFBTCCBKugAwIBAgIRAJ5oHELSQZj4CaS20OU0KKswCgYIKoZIzj0EAwIwOzEL
+MAkGA1UEBhMCVVMxHjAcBgNVBAoTFUdvb2dsZSBUcnVzdCBTZXJ2aWNlczEMMAoG
+A1UEAxMDV0UyMB4XDTI2MTEwMzA4Mjg0MFoXDTI3MDEyNjA4MjgzOVowIjEgMB4G
+A1UEAxMXdXBsb2FkLnZpZGVvLmdvb2dsZS5jb20wWTATBgcqhkjOPQIBBggqhkjO
+PQMBBwNCAAQsHRP5vKX5ZtDfADiMwS+auzwQ2DIY1RHsEUw53ZstG2IuIW3dQc5i
+RuwG/uC/3M9rmKojMAssjhIsv+xu5ZyRo4IDpzCCA6MwDgYDVR0PAQH/BAQDAgeA
+MBMGA1UdJQQMMAoGCCsGAQUFBwMBMAwGA1UdEwEB/wQCMAAwHQYDVR0OBBYEFDyR
+A8RmrjGkgrxbErABuBnVBnzlMB8GA1UdIwQYMBaAFHW+xHeuifZEN33PsWgfHRrr
+3DRZMDUGCCsGAQUFBwEBBCkwJzAlBggrBgEFBQcwAoYZaHR0cDovL2kucGtpLmdv
+b2cvd2UyLmNydDCCAZgGA1UdEQSCAY8wggGLghd1cGxvYWQudmlkZW8uZ29vZ2xl
+LmNvbYIUKi5jbGllbnRzLmdvb2dsZS5jb22CESouZG9jcy5nb29nbGUuY29tghIq
+LmRyaXZlLmdvb2dsZS5jb22CEyouZ2RhdGEueW91dHViZS5jb22CECouZ29vZ2xl
+YXBpcy5jb22CEyoucGhvdG9zLmdvb2dsZS5jb22CFyoueW91dHViZS0zcmQtcGFy
+dHkuY29tghF1cGxvYWQuZ29vZ2xlLmNvbYITKi51cGxvYWQuZ29vZ2xlLmNvbYIS
+dXBsb2FkLnlvdXR1YmUuY29tghQqLnVwbG9hZC55b3V0dWJlLmNvbYIfdXBsb2Fk
+cy5zdGFnZS5nZGF0YS55b3V0dWJlLmNvbYIVYmctY2FsbC1kb25hdGlvbi5nb29n
+ghtiZy1jYWxsLWRvbmF0aW9uLWFscGhhLmdvb2eCHGJnLWNhbGwtZG9uYXRpb24t
+Y2FuYXJ5Lmdvb2eCGWJnLWNhbGwtZG9uYXRpb24tZGV2Lmdvb2cwEwYDVR0gBAww
+CjAIBgZngQwBAgEwNgYDVR0fBC8wLTAroCmgJ4YlaHR0cDovL2MucGtpLmdvb2cv
+d2UyL3lLNW5QaHRIS1FzLmNybDCCAQwGCisGAQQB1nkCBAIEgf0EgfoA+AB9AFlu
+bDOGlLJZcqJWyKDo3ZBKdugIPdqHOwEIOCgUPO5ZAAABoaC9STwACAAABQAbPbBk
+BAMARjBEAiBaZpe5EPUShwbnfNgOW7Exh+nOyieNCoTvsbia5XOrpQIgd3rQU1+u
+d8WaEthur84VTKQrnxGJRNhx82Kwgw7w+lcAdwBgTJqven93XwHUBvySDciZ6wsc
+ffjJUhv6+hd3O5eLyQAAAaGgvUnNAAAEAwBIMEYCIQDtPRiD/cOtSvTzIRFV08iZ
+pJpjLIChDaZ25GNvLJCIOAIhANx65+uS18pW4pC6iwvkGHiE11FIj0n5NUpH87/e
+JfDCMAoGCCqGSM49BAMCA0gAMEUCIAgdGBr0BG0uNq5Y+hCVotONVYaHpbUsmGkj
+OmPJu1RRAiEAi1BZR74R3ebhwx1ePJj/PNylKexSjvM/Qg3p+csMfNk=
+-----END CERTIFICATE-----
+,969:-----BEGIN CERTIFICATE-----
+MIICnjCCAiWgAwIBAgIQf/Mta0CdFdWWWwWHOnxy4DAKBggqhkjOPQQDAzBHMQsw
+CQYDVQQGEwJVUzEiMCAGA1UEChMZR29vZ2xlIFRydXN0IFNlcnZpY2VzIExMQzEU
+MBIGA1UEAxMLR1RTIFJvb3QgUjQwHhcNMjMxMjEzMDkwMDAwWhcNMjkwMjIwMTQw
+MDAwWjA7MQswCQYDVQQGEwJVUzEeMBwGA1UEChMVR29vZ2xlIFRydXN0IFNlcnZp
+Y2VzMQwwCgYDVQQDEwNXRTIwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAAQ1fh/y
+FO2QfeGeKjRDhsHVlugncN+eBMupyoZ5CwhNRorCdKS72b/u/SPXOPNL71QX4b7n
+ylUlqAwwrC1dTqFRo4H+MIH7MA4GA1UdDwEB/wQEAwIBhjAdBgNVHSUEFjAUBggr
+BgEFBQcDAQYIKwYBBQUHAwIwEgYDVR0TAQH/BAgwBgEB/wIBADAdBgNVHQ4EFgQU
+db7Ed66J9kQ3fc+xaB8dGuvcNFkwHwYDVR0jBBgwFoAUgEzW63T/STaj1dj8tT7F
+avCUHYwwNAYIKwYBBQUHAQEEKDAmMCQGCCsGAQUFBzAChhhodHRwOi8vaS5wa2ku
+Z29vZy9yNC5jcnQwKwYDVR0fBCQwIjAgoB6gHIYaaHR0cDovL2MucGtpLmdvb2cv
+ci9yNC5jcmwwEwYDVR0gBAwwCjAIBgZngQwBAgEwCgYIKoZIzj0EAwMDZwAwZAIw
+C724NlXINaPS2X05c9P394K4CdGBb+VkRdveqsAORRKPrJPoH2DsLn5ELCKUkeys
+AjAv3wyQdkwtaWHVT/2YmBiE2zTqmOybzYhi/9Jl5TNqmgztI0k4L1G/kdASosk4
+ONo=
+-----END CERTIFICATE-----
+,1265:-----BEGIN CERTIFICATE-----
+MIIDejCCAmKgAwIBAgIQf+UwvzMTQ77dghYQST2KGzANBgkqhkiG9w0BAQsFADBX
+MQswCQYDVQQGEwJCRTEZMBcGA1UEChMQR2xvYmFsU2lnbiBudi1zYTEQMA4GA1UE
+CxMHUm9vdCBDQTEbMBkGA1UEAxMSR2xvYmFsU2lnbiBSb290IENBMB4XDTIzMTEx
+NTAzNDMyMVoXDTI4MDEyODAwMDA0MlowRzELMAkGA1UEBhMCVVMxIjAgBgNVBAoT
+GUdvb2dsZSBUcnVzdCBTZXJ2aWNlcyBMTEMxFDASBgNVBAMTC0dUUyBSb290IFI0
+MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAE83Rzp2iLYK5DuDXFgTB7S0md+8Fhzube
+Rr1r1WEYNa5A3XP3iZEwWus87oV8okB2O6nGuEfYKueSkWpz6bFyOZ8pn6KY019e
+WIZlD6GEZQbR3IvJx3PIjGov5cSr0R2Ko4H/MIH8MA4GA1UdDwEB/wQEAwIBhjAd
+BgNVHSUEFjAUBggrBgEFBQcDAQYIKwYBBQUHAwIwDwYDVR0TAQH/BAUwAwEB/zAd
+BgNVHQ4EFgQUgEzW63T/STaj1dj8tT7FavCUHYwwHwYDVR0jBBgwFoAUYHtmGkUN
+l8qJUC99BM00qP/8/UswNgYIKwYBBQUHAQEEKjAoMCYGCCsGAQUFBzAChhpodHRw
+Oi8vaS5wa2kuZ29vZy9nc3IxLmNydDAtBgNVHR8EJjAkMCKgIKAehhxodHRwOi8v
+Yy5wa2kuZ29vZy9yL2dzcjEuY3JsMBMGA1UdIAQMMAowCAYGZ4EMAQIBMA0GCSqG
+SIb3DQEBCwUAA4IBAQAYQrsPBtYDh5bjP2OBDwmkoWhIDDkic574y04tfzHpn+cJ
+odI2D4SseesQ6bDrarZ7C30ddLibZatoKiws3UL9xnELz4ct92vID24FfVbiI1hY
++SW6FoVHkNeWIP0GCbaM4C6uVdF5dTUsMVs/ZbzNnIdCp5Gxmx5ejvEau8otR/Cs
+kGN+hr/W5GvT1tMBjgWKZ1i4//emhA1JG1BbPzoLJQvyEotc03lXjTaCzv8mEbep
+8RqZ7a2CPsgRbuvTPBwcOMBBmuFeU88+FSBX6+7iP0il8b4Z0QFqIwwMHfs/L6K1
+vepuoxtGzi4CZ68zJpiq1UvSqTbFJjtbD4seiMHl
+-----END CERTIFICATE-----
+,]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:2490fdce-fde7-435f-8b3d-ced1e4956518;8:sockname;57:37:2001:4958:3eba:b001:cc0:7d7:e238:6b43;5:53762#1:0#1:0#]8:peername;41:23:2607:f8b0:4023:1804::71;3:443#1:0#1:0#]}11:client_conn;496:10:proxy_mode;7:regular;8:mitmcert;0:~19:timestamp_tls_setup;18:1795658352.7071831^13:timestamp_end;0:~15:timestamp_start;17:1795658351.550366^3:sni;29:clientservices.googleapis.com;11:tls_version;7:TLSv1.3;11:cipher_list;0:]6:cipher;22:TLS_AES_256_GCM_SHA384;11:alpn_offers;16:2:h2,8:http/1.1,]4:alpn;2:h2,16:certificate_list;0:]3:tls;4:true!5:error;0:~18:transport_protocol;3:tcp;2:id;36:58daa859-391a-4341-bc46-49df2383fba9;8:sockname;19:9:127.0.0.1;4:8080#]8:peername;20:9:127.0.0.1;5:53761#]}5:error;0:~2:id;36:70eee8c2-332b-44d5-8fdc-910a61f71fd6;4:type;4:http;7:version;2:21#}

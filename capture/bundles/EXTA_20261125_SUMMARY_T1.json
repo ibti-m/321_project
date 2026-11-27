@@ -1,0 +1,104 @@
+{
+  "id": "EXTA_20261125_SUMMARY_T1",
+  "split": "dev",
+  "label": "unlabeled",
+  "category": "tracking",
+  "evidence": {
+    "traffic": {
+      "requests": [
+        {
+          "dest": "127.0.0.1",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "accounts.google.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "api.monica.im",
+          "third_party": false,
+          "contains_marker": true,
+          "run_baseline": false
+        },
+        {
+          "dest": "clients2.google.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "clientservices.googleapis.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "content-autofill.googleapis.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "edgedl.me.gvt1.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "files.monica-cdn.im",
+          "third_party": false,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "optimizationguide-pa.googleapis.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "private-us-east-1.monica.im",
+          "third_party": false,
+          "contains_marker": true,
+          "run_baseline": false
+        },
+        {
+          "dest": "s2.googleusercontent.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "t2.gstatic.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "update.googleapis.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "www.google.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        }
+      ]
+    }
+  },
+  "meta": {
+    "product": "Monica",
+    "version": "9.0.24",
+    "account_tier": "free",
+    "operator": "Ibtihal",
+    "date": "2026-11-25",
+    "runs": 1
+  }
+}

@@ -1,0 +1,2144 @@
+{
+    "log": {
+        "version": "1.2",
+        "creator": {
+            "name": "mitmproxy",
+            "version": "12.3.1",
+            "comment": ""
+        },
+        "pages": [],
+        "entries": [
+            {
+                "startedDateTime": "2026-11-27T00:15:10.884780+00:00",
+                "time": 106.6288948059082,
+                "request": {
+                    "method": "GET",
+                    "url": "https://static.ads.brave.com/v1/ohttp/hpkekeyconfig",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "braveservicekey",
+                            "value": "qztbjzBqJueQZLFkwTTJrieu8Vw3789u"
+                        },
+                        {
+                            "name": "sec-fetch-site",
+                            "value": "none"
+                        },
+                        {
+                            "name": "sec-fetch-mode",
+                            "value": "no-cors"
+                        },
+                        {
+                            "name": "sec-fetch-dest",
+                            "value": "empty"
+                        },
+                        {
+                            "name": "user-agent",
+                            "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+                        },
+                        {
+                            "name": "accept-encoding",
+                            "value": "gzip, deflate, br, zstd"
+                        },
+                        {
+                            "name": "accept-language",
+                            "value": "en-US,en;q=0.9"
+                        },
+                        {
+                            "name": "priority",
+                            "value": "u=4, i"
+                        }
+                    ],
+                    "queryString": [],
+                    "headersSize": 416,
+                    "bodySize": 0
+                },
+                "response": {
+                    "status": 200,
+                    "statusText": "",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "content-type",
+                            "value": "application/ohttp-keys"
+                        },
+                        {
+                            "name": "content-length",
+                            "value": "41"
+                        },
+                        {
+                            "name": "date",
+                            "value": "Fri, 27 Nov 2026 00:14:27 GMT"
+                        },
+                        {
+                            "name": "access-control-allow-credentials",
+                            "value": "true"
+                        },
+                        {
+                            "name": "content-security-policy",
+                            "value": "sandbox"
+                        },
+                        {
+                            "name": "cross-origin-opener-policy",
+                            "value": "same-origin"
+                        },
+                        {
+                            "name": "cross-origin-resource-policy",
+                            "value": "same-origin"
+                        },
+                        {
+                            "name": "referrer-policy",
+                            "value": "same-origin"
+                        },
+                        {
+                            "name": "strict-transport-security",
+                            "value": "max-age=31536000; includeSubDomains; preload"
+                        },
+                        {
+                            "name": "x-content-type-options",
+                            "value": "nosniff"
+                        },
+                        {
+                            "name": "x-frame-options",
+                            "value": "DENY"
+                        },
+                        {
+                            "name": "x-cache",
+                            "value": "Hit from cloudfront"
+                        },
+                        {
+                            "name": "via",
+                            "value": "1.1 554411c0fa2da1e2b62647f6c411aef0.cloudfront.net (CloudFront)"
+                        },
+                        {
+                            "name": "x-amz-cf-pop",
+                            "value": "YTO53-P3"
+                        },
+                        {
+                            "name": "x-amz-cf-id",
+                            "value": "GCqR_IwCtfmjyQgg7Z2AdXWX6SV_PFklL-RN3ytgeygWvScyHTdtHw=="
+                        },
+                        {
+                            "name": "age",
+                            "value": "44"
+                        }
+                    ],
+                    "content": {
+                        "size": 41,
+                        "compression": 0,
+                        "mimeType": "application/ohttp-keys",
+                        "text": "DAAgHHDwDzUxPTkZVDNxumePCzK04ri85jyxw/I9RfPe8T8ABAABAAI=",
+                        "encoding": "base64"
+                    },
+                    "redirectURL": "",
+                    "headersSize": 752,
+                    "bodySize": 41
+                },
+                "cache": {},
+                "timings": {
+                    "connect": 32.38487243652344,
+                    "ssl": 58.58588218688965,
+                    "send": 1.294851303100586,
+                    "receive": 0.7131099700927734,
+                    "wait": 13.650178909301758
+                },
+                "serverIPAddress": "2600:9000:20bc:2800:4:65e6:740:93a1"
+            },
+            {
+                "startedDateTime": "2026-11-27T00:15:11.367749+00:00",
+                "time": 71.75803184509277,
+                "request": {
+                    "method": "GET",
+                    "url": "https://variations.brave.com/seed?osname=mac&channel=stable&milestone=158",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "if-none-match",
+                            "value": "e1bd4f2f22fad8c6bb4e157d099426c0"
+                        },
+                        {
+                            "name": "a-im",
+                            "value": "x-bm,gzip"
+                        },
+                        {
+                            "name": "x-seed-key-ids",
+                            "value": "1,2,3,0"
+                        },
+                        {
+                            "name": "braveservicekey",
+                            "value": "qztbjzBqJueQZLFkwTTJrieu8Vw3789u"
+                        },
+                        {
+                            "name": "sec-fetch-site",
+                            "value": "none"
+                        },
+                        {
+                            "name": "sec-fetch-mode",
+                            "value": "no-cors"
+                        },
+                        {
+                            "name": "sec-fetch-dest",
+                            "value": "empty"
+                        },
+                        {
+                            "name": "user-agent",
+                            "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+                        },
+                        {
+                            "name": "accept-encoding",
+                            "value": "gzip, deflate, br, zstd"
+                        },
+                        {
+                            "name": "priority",
+                            "value": "u=4, i"
+                        }
+                    ],
+                    "queryString": [
+                        {
+                            "name": "osname",
+                            "value": "mac"
+                        },
+                        {
+                            "name": "channel",
+                            "value": "stable"
+                        },
+                        {
+                            "name": "milestone",
+                            "value": "158"
+                        }
+                    ],
+                    "headersSize": 490,
+                    "bodySize": 0
+                },
+                "response": {
+                    "status": 304,
+                    "statusText": "",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "server",
+                            "value": "AmazonS3"
+                        },
+                        {
+                            "name": "last-modified",
+                            "value": "Wed, 25 Nov 2026 02:32:27 GMT"
+                        },
+                        {
+                            "name": "x-amz-server-side-encryption",
+                            "value": "AES256"
+                        },
+                        {
+                            "name": "x-amz-version-id",
+                            "value": "xsdgUOcZP2x0gpm_K0LY.3GbODRk9_kI"
+                        },
+                        {
+                            "name": "x-country",
+                            "value": "ca"
+                        },
+                        {
+                            "name": "im",
+                            "value": "gzip"
+                        },
+                        {
+                            "name": "x-seed-signature",
+                            "value": "MEUCIQDfl8sVoB86pUvVbZeojLooUu0rzCRxkFqja6TgNlenCgIgUE1bT0Q8FPHSH4E2KjsH0ukwl1yRrJ82GjF9Novp/0o="
+                        },
+                        {
+                            "name": "date",
+                            "value": "Fri, 27 Nov 2026 00:15:11 GMT"
+                        },
+                        {
+                            "name": "etag",
+                            "value": "e1bd4f2f22fad8c6bb4e157d099426c0"
+                        },
+                        {
+                            "name": "via",
+                            "value": "1.1 7b7a74be3f83934f1626addcfeaed2d6.cloudfront.net (CloudFront)"
+                        },
+                        {
+                            "name": "age",
+                            "value": "78153"
+                        },
+                        {
+                            "name": "x-cache",
+                            "value": "Hit from cloudfront"
+                        },
+                        {
+                            "name": "x-amz-cf-pop",
+                            "value": "YTO50-P1"
+                        },
+                        {
+                            "name": "x-amz-cf-id",
+                            "value": "e8Akzl0LQPDVNl61-zd0myklR_4p-qjw-UolNMlAKle2Oebt_xAo7w=="
+                        }
+                    ],
+                    "content": {
+                        "size": 0,
+                        "compression": 0,
+                        "mimeType": "",
+                        "text": ""
+                    },
+                    "redirectURL": "",
+                    "headersSize": 699,
+                    "bodySize": 0
+                },
+                "cache": {},
+                "timings": {
+                    "connect": 31.238079071044922,
+                    "ssl": 21.960973739624023,
+                    "send": 1.2538433074951172,
+                    "receive": 0.8230209350585938,
+                    "wait": 16.482114791870117
+                },
+                "serverIPAddress": "2600:9000:2349:b000:15:85fe:56c0:93a1"
+            },
+            {
+                "startedDateTime": "2026-11-27T00:15:11.566348+00:00",
+                "time": 26.03006362915039,
+                "request": {
+                    "method": "GET",
+                    "url": "http://127.0.0.1:8001/favicon.ico",
+                    "httpVersion": "HTTP/1.1",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "Host",
+                            "value": "127.0.0.1:8001"
+                        },
+                        {
+                            "name": "Proxy-Connection",
+                            "value": "keep-alive"
+                        },
+                        {
+                            "name": "sec-ch-ua-platform",
+                            "value": "\"macOS\""
+                        },
+                        {
+                            "name": "User-Agent",
+                            "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+                        },
+                        {
+                            "name": "sec-ch-ua",
+                            "value": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\""
+                        },
+                        {
+                            "name": "sec-ch-ua-mobile",
+                            "value": "?0"
+                        },
+                        {
+                            "name": "Accept",
+                            "value": "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"
+                        },
+                        {
+                            "name": "Sec-GPC",
+                            "value": "1"
+                        },
+                        {
+                            "name": "Sec-Fetch-Site",
+                            "value": "same-origin"
+                        },
+                        {
+                            "name": "Sec-Fetch-Mode",
+                            "value": "no-cors"
+                        },
+                        {
+                            "name": "Sec-Fetch-Dest",
+                            "value": "image"
+                        },
+                        {
+                            "name": "Referer",
+                            "value": "http://127.0.0.1:8001/article.html"
+                        },
+                        {
+                            "name": "Accept-Encoding",
+                            "value": "gzip, deflate, br, zstd"
+                        },
+                        {
+                            "name": "Accept-Language",
+                            "value": "en-US,en;q=0.8"
+                        }
+                    ],
+                    "queryString": [],
+                    "headersSize": 716,
+                    "bodySize": 0
+                },
+                "response": {
+                    "status": 404,
+                    "statusText": "File not found",
+                    "httpVersion": "HTTP/1.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "Server",
+                            "value": "SimpleHTTP/0.6 Python/3.11.9"
+                        },
+                        {
+                            "name": "Date",
+                            "value": "Fri, 27 Nov 2026 00:15:11 GMT"
+                        },
+                        {
+                            "name": "Connection",
+                            "value": "close"
+                        },
+                        {
+                            "name": "Content-Type",
+                            "value": "text/html;charset=utf-8"
+                        },
+                        {
+                            "name": "Content-Length",
+                            "value": "335"
+                        }
+                    ],
+                    "content": {
+                        "size": 335,
+                        "compression": 0,
+                        "mimeType": "text/html;charset=utf-8",
+                        "text": "<!DOCTYPE HTML>\n<html lang=\"en\">\n    <head>\n        <meta charset=\"utf-8\">\n        <title>Error response</title>\n    </head>\n    <body>\n        <h1>Error response</h1>\n        <p>Error code: 404</p>\n        <p>Message: File not found.</p>\n        <p>Error code explanation: 404 - Nothing matches the given URI.</p>\n    </body>\n</html>\n"
+                    },
+                    "redirectURL": "",
+                    "headersSize": 201,
+                    "bodySize": 335
+                },
+                "cache": {},
+                "timings": {
+                    "connect": 3.2749176025390625,
+                    "ssl": -1.0,
+                    "send": 5.054950714111328,
+                    "receive": 1.421213150024414,
+                    "wait": 16.278982162475586
+                },
+                "serverIPAddress": "127.0.0.1"
+            },
+            {
+                "startedDateTime": "2026-11-27T00:15:11.667536+00:00",
+                "time": 252.91728973388672,
+                "request": {
+                    "method": "POST",
+                    "url": "https://go-updater.brave.com/extensions",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "content-length",
+                            "value": "808"
+                        },
+                        {
+                            "name": "braveservicekey",
+                            "value": "qztbjzBqJueQZLFkwTTJrieu8Vw3789u"
+                        },
+                        {
+                            "name": "x-goog-update-appid",
+                            "value": "gkboaolpopklhgplhaaiboijnklogmbc"
+                        },
+                        {
+                            "name": "x-goog-update-interactivity",
+                            "value": "fg"
+                        },
+                        {
+                            "name": "x-goog-update-updater",
+                            "value": "BraveComponentUpdater-158.1.100.59"
+                        },
+                        {
+                            "name": "content-type",
+                            "value": "application/json"
+                        },
+                        {
+                            "name": "sec-fetch-site",
+                            "value": "none"
+                        },
+                        {
+                            "name": "sec-fetch-mode",
+                            "value": "no-cors"
+                        },
+                        {
+                            "name": "sec-fetch-dest",
+                            "value": "empty"
+                        },
+                        {
+                            "name": "user-agent",
+                            "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+                        },
+                        {
+                            "name": "accept-encoding",
+                            "value": "gzip, deflate, br, zstd"
+                        },
+                        {
+                            "name": "priority",
+                            "value": "u=4, i"
+                        }
+                    ],
+                    "queryString": [],
+                    "headersSize": 615,
+                    "bodySize": 808,
+                    "postData": {
+                        "mimeType": "application/json",
+                        "text": "{\"request\":{\"@os\":\"mac\",\"@updater\":\"BraveComponentUpdater\",\"acceptformat\":\"crx3,download,puff,run,xz,zucc\",\"apps\":[{\"appid\":\"gkboaolpopklhgplhaaiboijnklogmbc\",\"cached_items\":[{\"sha256\":\"16c97f338421f3d6f2872dd1a8c0f4dae421557ac8b23349f9e91196653d2908\"}],\"enabled\":true,\"installdate\":7270,\"installsource\":\"ondemand\",\"ping\":{\"ping_freshness\":\"{844c873f-2762-4139-90cc-9b367950c136}\",\"rd\":7270},\"updatecheck\":{},\"version\":\"1.0.98\"}],\"arch\":\"x64\",\"dedup\":\"cr\",\"hw\":{},\"ismachine\":true,\"os\":{\"arch\":\"x86_64\",\"deviceformfactor\":\"desktop\",\"platform\":\"Mac OS X\",\"version\":\"14.8.3\"},\"prodchannel\":\"stable\",\"prodversion\":\"158.1.100.59\",\"protocol\":\"4.0\",\"requestid\":\"{987072eb-a58d-491c-bfcc-a3f4b267603d}\",\"sessionid\":\"{a1aafe46-dc52-40d6-8d9a-b7ae12ff811d}\",\"updaterchannel\":\"stable\",\"updaterversion\":\"158.1.100.59\"}}",
+                        "params": []
+                    }
+                },
+                "response": {
+                    "status": 200,
+                    "statusText": "",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "date",
+                            "value": "Fri, 27 Nov 2026 00:15:11 GMT"
+                        },
+                        {
+                            "name": "content-type",
+                            "value": "application/json"
+                        },
+                        {
+                            "name": "content-length",
+                            "value": "173"
+                        },
+                        {
+                            "name": "vary",
+                            "value": "Accept-Encoding"
+                        }
+                    ],
+                    "content": {
+                        "size": 173,
+                        "compression": 0,
+                        "mimeType": "application/json",
+                        "text": ")]}'\n{\"response\":{\"protocol\":\"4.0\",\"daystart\":{\"elapsed_days\":7270},\"apps\":[{\"appid\":\"gkboaolpopklhgplhaaiboijnklogmbc\",\"status\":\"ok\",\"updatecheck\":{\"status\":\"noupdate\"}}]}}"
+                    },
+                    "redirectURL": "",
+                    "headersSize": 152,
+                    "bodySize": 173
+                },
+                "cache": {},
+                "timings": {
+                    "connect": 89.99395370483398,
+                    "ssl": 88.35220336914062,
+                    "send": 1.1942386627197266,
+                    "receive": 1.0540485382080078,
+                    "wait": 72.32284545898438
+                },
+                "serverIPAddress": "44.224.95.64"
+            },
+            {
+                "startedDateTime": "2026-11-27T00:15:11.747242+00:00",
+                "time": 72.03793525695801,
+                "request": {
+                    "method": "POST",
+                    "url": "https://go-updater.brave.com/extensions",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "content-length",
+                            "value": "809"
+                        },
+                        {
+                            "name": "braveservicekey",
+                            "value": "qztbjzBqJueQZLFkwTTJrieu8Vw3789u"
+                        },
+                        {
+                            "name": "x-goog-update-appid",
+                            "value": "mfddibmblmbccpadfndgakiopmmhebop"
+                        },
+                        {
+                            "name": "x-goog-update-interactivity",
+                            "value": "fg"
+                        },
+                        {
+                            "name": "x-goog-update-updater",
+                            "value": "BraveComponentUpdater-158.1.100.59"
+                        },
+                        {
+                            "name": "content-type",
+                            "value": "application/json"
+                        },
+                        {
+                            "name": "sec-fetch-site",
+                            "value": "none"
+                        },
+                        {
+                            "name": "sec-fetch-mode",
+                            "value": "no-cors"
+                        },
+                        {
+                            "name": "sec-fetch-dest",
+                            "value": "empty"
+                        },
+                        {
+                            "name": "user-agent",
+                            "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+                        },
+                        {
+                            "name": "accept-encoding",
+                            "value": "gzip, deflate, br, zstd"
+                        },
+                        {
+                            "name": "priority",
+                            "value": "u=4, i"
+                        }
+                    ],
+                    "queryString": [],
+                    "headersSize": 615,
+                    "bodySize": 809,
+                    "postData": {
+                        "mimeType": "application/json",
+                        "text": "{\"request\":{\"@os\":\"mac\",\"@updater\":\"BraveComponentUpdater\",\"acceptformat\":\"crx3,download,puff,run,xz,zucc\",\"apps\":[{\"appid\":\"mfddibmblmbccpadfndgakiopmmhebop\",\"cached_items\":[{\"sha256\":\"a21e3888073e813641f9d88c757cf271ef03fe771fbc12edeb1cbfc2021e03ce\"}],\"enabled\":true,\"installdate\":7270,\"installsource\":\"ondemand\",\"ping\":{\"ping_freshness\":\"{8d310344-2e6d-4aa0-aa18-d1e336fafb3f}\",\"rd\":7270},\"updatecheck\":{},\"version\":\"1.0.161\"}],\"arch\":\"x64\",\"dedup\":\"cr\",\"hw\":{},\"ismachine\":true,\"os\":{\"arch\":\"x86_64\",\"deviceformfactor\":\"desktop\",\"platform\":\"Mac OS X\",\"version\":\"14.8.3\"},\"prodchannel\":\"stable\",\"prodversion\":\"158.1.100.59\",\"protocol\":\"4.0\",\"requestid\":\"{72cad63a-550d-4d68-9031-17f0d8eadd18}\",\"sessionid\":\"{f99703a5-1d49-46f3-8ecb-9858b5b206ab}\",\"updaterchannel\":\"stable\",\"updaterversion\":\"158.1.100.59\"}}",
+                        "params": []
+                    }
+                },
+                "response": {
+                    "status": 200,
+                    "statusText": "",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "date",
+                            "value": "Fri, 27 Nov 2026 00:15:11 GMT"
+                        },
+                        {
+                            "name": "content-type",
+                            "value": "application/json"
+                        },
+                        {
+                            "name": "content-length",
+                            "value": "173"
+                        },
+                        {
+                            "name": "vary",
+                            "value": "Accept-Encoding"
+                        }
+                    ],
+                    "content": {
+                        "size": 173,
+                        "compression": 0,
+                        "mimeType": "application/json",
+                        "text": ")]}'\n{\"response\":{\"protocol\":\"4.0\",\"daystart\":{\"elapsed_days\":7270},\"apps\":[{\"appid\":\"mfddibmblmbccpadfndgakiopmmhebop\",\"status\":\"ok\",\"updatecheck\":{\"status\":\"noupdate\"}}]}}"
+                    },
+                    "redirectURL": "",
+                    "headersSize": 152,
+                    "bodySize": 173
+                },
+                "cache": {},
+                "timings": {
+                    "connect": -1.0,
+                    "ssl": -1.0,
+                    "send": 0.7691383361816406,
+                    "receive": 1.5571117401123047,
+                    "wait": 69.71168518066406
+                },
+                "serverIPAddress": "44.224.95.64"
+            },
+            {
+                "startedDateTime": "2026-11-27T00:15:11.824793+00:00",
+                "time": 74.2189884185791,
+                "request": {
+                    "method": "POST",
+                    "url": "https://go-updater.brave.com/extensions",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "content-length",
+                            "value": "809"
+                        },
+                        {
+                            "name": "braveservicekey",
+                            "value": "qztbjzBqJueQZLFkwTTJrieu8Vw3789u"
+                        },
+                        {
+                            "name": "x-goog-update-appid",
+                            "value": "adcocjohghhfpidemphmcmlmhnfgikei"
+                        },
+                        {
+                            "name": "x-goog-update-interactivity",
+                            "value": "fg"
+                        },
+                        {
+                            "name": "x-goog-update-updater",
+                            "value": "BraveComponentUpdater-158.1.100.59"
+                        },
+                        {
+                            "name": "content-type",
+                            "value": "application/json"
+                        },
+                        {
+                            "name": "sec-fetch-site",
+                            "value": "none"
+                        },
+                        {
+                            "name": "sec-fetch-mode",
+                            "value": "no-cors"
+                        },
+                        {
+                            "name": "sec-fetch-dest",
+                            "value": "empty"
+                        },
+                        {
+                            "name": "user-agent",
+                            "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+                        },
+                        {
+                            "name": "accept-encoding",
+                            "value": "gzip, deflate, br, zstd"
+                        },
+                        {
+                            "name": "priority",
+                            "value": "u=4, i"
+                        }
+                    ],
+                    "queryString": [],
+                    "headersSize": 615,
+                    "bodySize": 809,
+                    "postData": {
+                        "mimeType": "application/json",
+                        "text": "{\"request\":{\"@os\":\"mac\",\"@updater\":\"BraveComponentUpdater\",\"acceptformat\":\"crx3,download,puff,run,xz,zucc\",\"apps\":[{\"appid\":\"adcocjohghhfpidemphmcmlmhnfgikei\",\"cached_items\":[{\"sha256\":\"24d90f1614eb48020cc3b18553420d2fc7c34b6442f0222cd035ffaaf9a5fe9f\"}],\"enabled\":true,\"installdate\":7270,\"installsource\":\"ondemand\",\"ping\":{\"ping_freshness\":\"{c22dd793-e04f-4131-918e-fb2b39061f83}\",\"rd\":7270},\"updatecheck\":{},\"version\":\"1.0.495\"}],\"arch\":\"x64\",\"dedup\":\"cr\",\"hw\":{},\"ismachine\":true,\"os\":{\"arch\":\"x86_64\",\"deviceformfactor\":\"desktop\",\"platform\":\"Mac OS X\",\"version\":\"14.8.3\"},\"prodchannel\":\"stable\",\"prodversion\":\"158.1.100.59\",\"protocol\":\"4.0\",\"requestid\":\"{51e52d5e-272b-4298-8619-92c0e8366b9c}\",\"sessionid\":\"{3abe2abf-407f-4ce0-bed8-19c6b5cae350}\",\"updaterchannel\":\"stable\",\"updaterversion\":\"158.1.100.59\"}}",
+                        "params": []
+                    }
+                },
+                "response": {
+                    "status": 200,
+                    "statusText": "",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "date",
+                            "value": "Fri, 27 Nov 2026 00:15:12 GMT"
+                        },
+                        {
+                            "name": "content-type",
+                            "value": "application/json"
+                        },
+                        {
+                            "name": "content-length",
+                            "value": "173"
+                        },
+                        {
+                            "name": "vary",
+                            "value": "Accept-Encoding"
+                        }
+                    ],
+                    "content": {
+                        "size": 173,
+                        "compression": 0,
+                        "mimeType": "application/json",
+                        "text": ")]}'\n{\"response\":{\"protocol\":\"4.0\",\"daystart\":{\"elapsed_days\":7270},\"apps\":[{\"appid\":\"adcocjohghhfpidemphmcmlmhnfgikei\",\"status\":\"ok\",\"updatecheck\":{\"status\":\"noupdate\"}}]}}"
+                    },
+                    "redirectURL": "",
+                    "headersSize": 152,
+                    "bodySize": 173
+                },
+                "cache": {},
+                "timings": {
+                    "connect": -1.0,
+                    "ssl": -1.0,
+                    "send": 2.956867218017578,
+                    "receive": 0.7112026214599609,
+                    "wait": 70.55091857910156
+                },
+                "serverIPAddress": "44.224.95.64"
+            },
+            {
+                "startedDateTime": "2026-11-27T00:15:11.903762+00:00",
+                "time": 74.16820526123047,
+                "request": {
+                    "method": "POST",
+                    "url": "https://go-updater.brave.com/extensions",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "content-length",
+                            "value": "811"
+                        },
+                        {
+                            "name": "braveservicekey",
+                            "value": "qztbjzBqJueQZLFkwTTJrieu8Vw3789u"
+                        },
+                        {
+                            "name": "x-goog-update-appid",
+                            "value": "iodkpdagapdfkphljnddpjlldadblomo"
+                        },
+                        {
+                            "name": "x-goog-update-interactivity",
+                            "value": "fg"
+                        },
+                        {
+                            "name": "x-goog-update-updater",
+                            "value": "BraveComponentUpdater-158.1.100.59"
+                        },
+                        {
+                            "name": "content-type",
+                            "value": "application/json"
+                        },
+                        {
+                            "name": "sec-fetch-site",
+                            "value": "none"
+                        },
+                        {
+                            "name": "sec-fetch-mode",
+                            "value": "no-cors"
+                        },
+                        {
+                            "name": "sec-fetch-dest",
+                            "value": "empty"
+                        },
+                        {
+                            "name": "user-agent",
+                            "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+                        },
+                        {
+                            "name": "accept-encoding",
+                            "value": "gzip, deflate, br, zstd"
+                        },
+                        {
+                            "name": "priority",
+                            "value": "u=4, i"
+                        }
+                    ],
+                    "queryString": [],
+                    "headersSize": 615,
+                    "bodySize": 811,
+                    "postData": {
+                        "mimeType": "application/json",
+                        "text": "{\"request\":{\"@os\":\"mac\",\"@updater\":\"BraveComponentUpdater\",\"acceptformat\":\"crx3,download,puff,run,xz,zucc\",\"apps\":[{\"appid\":\"iodkpdagapdfkphljnddpjlldadblomo\",\"cached_items\":[{\"sha256\":\"2798e5afc638eab1fd2af5ece5c43d33a6adcd77dd474d45cd6ba7e2e5cd36b0\"}],\"enabled\":true,\"installdate\":7270,\"installsource\":\"ondemand\",\"ping\":{\"ping_freshness\":\"{745a55e0-50da-4bd6-80e1-7f9d4f63ab97}\",\"rd\":7270},\"updatecheck\":{},\"version\":\"1.0.23976\"}],\"arch\":\"x64\",\"dedup\":\"cr\",\"hw\":{},\"ismachine\":true,\"os\":{\"arch\":\"x86_64\",\"deviceformfactor\":\"desktop\",\"platform\":\"Mac OS X\",\"version\":\"14.8.3\"},\"prodchannel\":\"stable\",\"prodversion\":\"158.1.100.59\",\"protocol\":\"4.0\",\"requestid\":\"{96222804-5a72-427a-a6ca-6f8354351ea4}\",\"sessionid\":\"{58d38b16-24df-4cb3-9c2c-62122ce70f11}\",\"updaterchannel\":\"stable\",\"updaterversion\":\"158.1.100.59\"}}",
+                        "params": []
+                    }
+                },
+                "response": {
+                    "status": 200,
+                    "statusText": "",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "date",
+                            "value": "Fri, 27 Nov 2026 00:15:12 GMT"
+                        },
+                        {
+                            "name": "content-type",
+                            "value": "application/json"
+                        },
+                        {
+                            "name": "content-length",
+                            "value": "173"
+                        },
+                        {
+                            "name": "vary",
+                            "value": "Accept-Encoding"
+                        }
+                    ],
+                    "content": {
+                        "size": 173,
+                        "compression": 0,
+                        "mimeType": "application/json",
+                        "text": ")]}'\n{\"response\":{\"protocol\":\"4.0\",\"daystart\":{\"elapsed_days\":7270},\"apps\":[{\"appid\":\"iodkpdagapdfkphljnddpjlldadblomo\",\"status\":\"ok\",\"updatecheck\":{\"status\":\"noupdate\"}}]}}"
+                    },
+                    "redirectURL": "",
+                    "headersSize": 152,
+                    "bodySize": 173
+                },
+                "cache": {},
+                "timings": {
+                    "connect": -1.0,
+                    "ssl": -1.0,
+                    "send": 0.7581710815429688,
+                    "receive": 1.0020732879638672,
+                    "wait": 72.40796089172363
+                },
+                "serverIPAddress": "44.224.95.64"
+            },
+            {
+                "startedDateTime": "2026-11-27T00:15:11.982753+00:00",
+                "time": 74.52106475830078,
+                "request": {
+                    "method": "POST",
+                    "url": "https://go-updater.brave.com/extensions",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "content-length",
+                            "value": "810"
+                        },
+                        {
+                            "name": "braveservicekey",
+                            "value": "qztbjzBqJueQZLFkwTTJrieu8Vw3789u"
+                        },
+                        {
+                            "name": "x-goog-update-appid",
+                            "value": "kihnoaefogbkmblfimmibknnmkllbhlf"
+                        },
+                        {
+                            "name": "x-goog-update-interactivity",
+                            "value": "fg"
+                        },
+                        {
+                            "name": "x-goog-update-updater",
+                            "value": "BraveComponentUpdater-158.1.100.59"
+                        },
+                        {
+                            "name": "content-type",
+                            "value": "application/json"
+                        },
+                        {
+                            "name": "sec-fetch-site",
+                            "value": "none"
+                        },
+                        {
+                            "name": "sec-fetch-mode",
+                            "value": "no-cors"
+                        },
+                        {
+                            "name": "sec-fetch-dest",
+                            "value": "empty"
+                        },
+                        {
+                            "name": "user-agent",
+                            "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+                        },
+                        {
+                            "name": "accept-encoding",
+                            "value": "gzip, deflate, br, zstd"
+                        },
+                        {
+                            "name": "priority",
+                            "value": "u=4, i"
+                        }
+                    ],
+                    "queryString": [],
+                    "headersSize": 615,
+                    "bodySize": 810,
+                    "postData": {
+                        "mimeType": "application/json",
+                        "text": "{\"request\":{\"@os\":\"mac\",\"@updater\":\"BraveComponentUpdater\",\"acceptformat\":\"crx3,download,puff,run,xz,zucc\",\"apps\":[{\"appid\":\"kihnoaefogbkmblfimmibknnmkllbhlf\",\"cached_items\":[{\"sha256\":\"77844bc3e70697c22d02addaf9396ce1189ff96f44106caa01fd26bc51440c2d\"}],\"enabled\":true,\"installdate\":7270,\"installsource\":\"ondemand\",\"ping\":{\"ping_freshness\":\"{37534c2b-dc26-4a46-b6da-45fc72b3d251}\",\"rd\":7270},\"updatecheck\":{},\"version\":\"1.0.9553\"}],\"arch\":\"x64\",\"dedup\":\"cr\",\"hw\":{},\"ismachine\":true,\"os\":{\"arch\":\"x86_64\",\"deviceformfactor\":\"desktop\",\"platform\":\"Mac OS X\",\"version\":\"14.8.3\"},\"prodchannel\":\"stable\",\"prodversion\":\"158.1.100.59\",\"protocol\":\"4.0\",\"requestid\":\"{30319677-69a9-4f97-a1ff-b910e80a4cc4}\",\"sessionid\":\"{87fba373-5e83-4e05-bbea-c7a23c74b418}\",\"updaterchannel\":\"stable\",\"updaterversion\":\"158.1.100.59\"}}",
+                        "params": []
+                    }
+                },
+                "response": {
+                    "status": 200,
+                    "statusText": "",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "date",
+                            "value": "Fri, 27 Nov 2026 00:15:12 GMT"
+                        },
+                        {
+                            "name": "content-type",
+                            "value": "application/json"
+                        },
+                        {
+                            "name": "content-length",
+                            "value": "173"
+                        },
+                        {
+                            "name": "vary",
+                            "value": "Accept-Encoding"
+                        }
+                    ],
+                    "content": {
+                        "size": 173,
+                        "compression": 0,
+                        "mimeType": "application/json",
+                        "text": ")]}'\n{\"response\":{\"protocol\":\"4.0\",\"daystart\":{\"elapsed_days\":7270},\"apps\":[{\"appid\":\"kihnoaefogbkmblfimmibknnmkllbhlf\",\"status\":\"ok\",\"updatecheck\":{\"status\":\"noupdate\"}}]}}"
+                    },
+                    "redirectURL": "",
+                    "headersSize": 152,
+                    "bodySize": 173
+                },
+                "cache": {},
+                "timings": {
+                    "connect": -1.0,
+                    "ssl": -1.0,
+                    "send": 0.9589195251464844,
+                    "receive": 1.8880367279052734,
+                    "wait": 71.67410850524902
+                },
+                "serverIPAddress": "44.224.95.64"
+            },
+            {
+                "startedDateTime": "2026-11-27T00:15:12.062195+00:00",
+                "time": 71.94089889526367,
+                "request": {
+                    "method": "POST",
+                    "url": "https://go-updater.brave.com/extensions",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "content-length",
+                            "value": "807"
+                        },
+                        {
+                            "name": "braveservicekey",
+                            "value": "qztbjzBqJueQZLFkwTTJrieu8Vw3789u"
+                        },
+                        {
+                            "name": "x-goog-update-appid",
+                            "value": "jmfhneobcdckobmonkfjkbknnjjnegoh"
+                        },
+                        {
+                            "name": "x-goog-update-interactivity",
+                            "value": "fg"
+                        },
+                        {
+                            "name": "x-goog-update-updater",
+                            "value": "BraveComponentUpdater-158.1.100.59"
+                        },
+                        {
+                            "name": "content-type",
+                            "value": "application/json"
+                        },
+                        {
+                            "name": "sec-fetch-site",
+                            "value": "none"
+                        },
+                        {
+                            "name": "sec-fetch-mode",
+                            "value": "no-cors"
+                        },
+                        {
+                            "name": "sec-fetch-dest",
+                            "value": "empty"
+                        },
+                        {
+                            "name": "user-agent",
+                            "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+                        },
+                        {
+                            "name": "accept-encoding",
+                            "value": "gzip, deflate, br, zstd"
+                        },
+                        {
+                            "name": "priority",
+                            "value": "u=4, i"
+                        }
+                    ],
+                    "queryString": [],
+                    "headersSize": 615,
+                    "bodySize": 807,
+                    "postData": {
+                        "mimeType": "application/json",
+                        "text": "{\"request\":{\"@os\":\"mac\",\"@updater\":\"BraveComponentUpdater\",\"acceptformat\":\"crx3,download,puff,run,xz,zucc\",\"apps\":[{\"appid\":\"jmfhneobcdckobmonkfjkbknnjjnegoh\",\"cached_items\":[{\"sha256\":\"2ba4512806ea8eaa1a1363942a23e30b9c942665549c61f90e089ec4ce1aefa4\"}],\"enabled\":true,\"installdate\":7270,\"installsource\":\"ondemand\",\"ping\":{\"ping_freshness\":\"{80e7cc54-f741-4c5e-896d-cd9728a6ff3c}\",\"rd\":7270},\"updatecheck\":{},\"version\":\"1.0.0\"}],\"arch\":\"x64\",\"dedup\":\"cr\",\"hw\":{},\"ismachine\":true,\"os\":{\"arch\":\"x86_64\",\"deviceformfactor\":\"desktop\",\"platform\":\"Mac OS X\",\"version\":\"14.8.3\"},\"prodchannel\":\"stable\",\"prodversion\":\"158.1.100.59\",\"protocol\":\"4.0\",\"requestid\":\"{a3b0999c-8a84-421d-a031-8701c382a81d}\",\"sessionid\":\"{0dfbd96c-6b33-425b-b0e2-2140147d0d51}\",\"updaterchannel\":\"stable\",\"updaterversion\":\"158.1.100.59\"}}",
+                        "params": []
+                    }
+                },
+                "response": {
+                    "status": 200,
+                    "statusText": "",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "date",
+                            "value": "Fri, 27 Nov 2026 00:15:12 GMT"
+                        },
+                        {
+                            "name": "content-type",
+                            "value": "application/json"
+                        },
+                        {
+                            "name": "content-length",
+                            "value": "173"
+                        },
+                        {
+                            "name": "vary",
+                            "value": "Accept-Encoding"
+                        }
+                    ],
+                    "content": {
+                        "size": 173,
+                        "compression": 0,
+                        "mimeType": "application/json",
+                        "text": ")]}'\n{\"response\":{\"protocol\":\"4.0\",\"daystart\":{\"elapsed_days\":7270},\"apps\":[{\"appid\":\"jmfhneobcdckobmonkfjkbknnjjnegoh\",\"status\":\"ok\",\"updatecheck\":{\"status\":\"noupdate\"}}]}}"
+                    },
+                    "redirectURL": "",
+                    "headersSize": 152,
+                    "bodySize": 173
+                },
+                "cache": {},
+                "timings": {
+                    "connect": -1.0,
+                    "ssl": -1.0,
+                    "send": 0.6649494171142578,
+                    "receive": 0.926971435546875,
+                    "wait": 70.34897804260254
+                },
+                "serverIPAddress": "44.224.95.64"
+            },
+            {
+                "startedDateTime": "2026-11-27T00:15:12.141929+00:00",
+                "time": 71.58613204956055,
+                "request": {
+                    "method": "POST",
+                    "url": "https://go-updater.brave.com/extensions",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "content-length",
+                            "value": "807"
+                        },
+                        {
+                            "name": "braveservicekey",
+                            "value": "qztbjzBqJueQZLFkwTTJrieu8Vw3789u"
+                        },
+                        {
+                            "name": "x-goog-update-appid",
+                            "value": "dkpggglmbjhgjhachikgmohmecomjndo"
+                        },
+                        {
+                            "name": "x-goog-update-interactivity",
+                            "value": "fg"
+                        },
+                        {
+                            "name": "x-goog-update-updater",
+                            "value": "BraveComponentUpdater-158.1.100.59"
+                        },
+                        {
+                            "name": "content-type",
+                            "value": "application/json"
+                        },
+                        {
+                            "name": "sec-fetch-site",
+                            "value": "none"
+                        },
+                        {
+                            "name": "sec-fetch-mode",
+                            "value": "no-cors"
+                        },
+                        {
+                            "name": "sec-fetch-dest",
+                            "value": "empty"
+                        },
+                        {
+                            "name": "user-agent",
+                            "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+                        },
+                        {
+                            "name": "accept-encoding",
+                            "value": "gzip, deflate, br, zstd"
+                        },
+                        {
+                            "name": "priority",
+                            "value": "u=4, i"
+                        }
+                    ],
+                    "queryString": [],
+                    "headersSize": 615,
+                    "bodySize": 807,
+                    "postData": {
+                        "mimeType": "application/json",
+                        "text": "{\"request\":{\"@os\":\"mac\",\"@updater\":\"BraveComponentUpdater\",\"acceptformat\":\"crx3,download,puff,run,xz,zucc\",\"apps\":[{\"appid\":\"dkpggglmbjhgjhachikgmohmecomjndo\",\"cached_items\":[{\"sha256\":\"925faa0d68a91520e4762217f7addb7746c23f33ba83abd1739b5ec1c84dd520\"}],\"enabled\":true,\"installdate\":7270,\"installsource\":\"ondemand\",\"ping\":{\"ping_freshness\":\"{3fa65878-d615-42cc-a009-d95bc64bad60}\",\"rd\":7270},\"updatecheck\":{},\"version\":\"1.0.0\"}],\"arch\":\"x64\",\"dedup\":\"cr\",\"hw\":{},\"ismachine\":true,\"os\":{\"arch\":\"x86_64\",\"deviceformfactor\":\"desktop\",\"platform\":\"Mac OS X\",\"version\":\"14.8.3\"},\"prodchannel\":\"stable\",\"prodversion\":\"158.1.100.59\",\"protocol\":\"4.0\",\"requestid\":\"{0d5b47b6-e7c9-4b93-bef4-a67d0adc70cf}\",\"sessionid\":\"{920cf3d1-ec7b-4465-b500-667689f8c9fe}\",\"updaterchannel\":\"stable\",\"updaterversion\":\"158.1.100.59\"}}",
+                        "params": []
+                    }
+                },
+                "response": {
+                    "status": 200,
+                    "statusText": "",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "date",
+                            "value": "Fri, 27 Nov 2026 00:15:12 GMT"
+                        },
+                        {
+                            "name": "content-type",
+                            "value": "application/json"
+                        },
+                        {
+                            "name": "content-length",
+                            "value": "173"
+                        },
+                        {
+                            "name": "vary",
+                            "value": "Accept-Encoding"
+                        }
+                    ],
+                    "content": {
+                        "size": 173,
+                        "compression": 0,
+                        "mimeType": "application/json",
+                        "text": ")]}'\n{\"response\":{\"protocol\":\"4.0\",\"daystart\":{\"elapsed_days\":7270},\"apps\":[{\"appid\":\"dkpggglmbjhgjhachikgmohmecomjndo\",\"status\":\"ok\",\"updatecheck\":{\"status\":\"noupdate\"}}]}}"
+                    },
+                    "redirectURL": "",
+                    "headersSize": 152,
+                    "bodySize": 173
+                },
+                "cache": {},
+                "timings": {
+                    "connect": -1.0,
+                    "ssl": -1.0,
+                    "send": 0.9562969207763672,
+                    "receive": 0.6148815155029297,
+                    "wait": 70.01495361328125
+                },
+                "serverIPAddress": "44.224.95.64"
+            },
+            {
+                "startedDateTime": "2026-11-27T00:15:12.226581+00:00",
+                "time": 72.01671600341797,
+                "request": {
+                    "method": "POST",
+                    "url": "https://go-updater.brave.com/extensions",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "content-length",
+                            "value": "811"
+                        },
+                        {
+                            "name": "braveservicekey",
+                            "value": "qztbjzBqJueQZLFkwTTJrieu8Vw3789u"
+                        },
+                        {
+                            "name": "x-goog-update-appid",
+                            "value": "cdbbhgbmjhfnhnmgeddbliobbofkgdhe"
+                        },
+                        {
+                            "name": "x-goog-update-interactivity",
+                            "value": "fg"
+                        },
+                        {
+                            "name": "x-goog-update-updater",
+                            "value": "BraveComponentUpdater-158.1.100.59"
+                        },
+                        {
+                            "name": "content-type",
+                            "value": "application/json"
+                        },
+                        {
+                            "name": "sec-fetch-site",
+                            "value": "none"
+                        },
+                        {
+                            "name": "sec-fetch-mode",
+                            "value": "no-cors"
+                        },
+                        {
+                            "name": "sec-fetch-dest",
+                            "value": "empty"
+                        },
+                        {
+                            "name": "user-agent",
+                            "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+                        },
+                        {
+                            "name": "accept-encoding",
+                            "value": "gzip, deflate, br, zstd"
+                        },
+                        {
+                            "name": "priority",
+                            "value": "u=4, i"
+                        }
+                    ],
+                    "queryString": [],
+                    "headersSize": 615,
+                    "bodySize": 811,
+                    "postData": {
+                        "mimeType": "application/json",
+                        "text": "{\"request\":{\"@os\":\"mac\",\"@updater\":\"BraveComponentUpdater\",\"acceptformat\":\"crx3,download,puff,run,xz,zucc\",\"apps\":[{\"appid\":\"cdbbhgbmjhfnhnmgeddbliobbofkgdhe\",\"cached_items\":[{\"sha256\":\"ad028bf0f0e223e23bc856687533802770d63776407993eb8c9b719723ff8da5\"}],\"enabled\":true,\"installdate\":7270,\"installsource\":\"ondemand\",\"ping\":{\"ping_freshness\":\"{a5f21e52-deee-4bc1-867b-4cb2e771984c}\",\"rd\":7270},\"updatecheck\":{},\"version\":\"1.0.20275\"}],\"arch\":\"x64\",\"dedup\":\"cr\",\"hw\":{},\"ismachine\":true,\"os\":{\"arch\":\"x86_64\",\"deviceformfactor\":\"desktop\",\"platform\":\"Mac OS X\",\"version\":\"14.8.3\"},\"prodchannel\":\"stable\",\"prodversion\":\"158.1.100.59\",\"protocol\":\"4.0\",\"requestid\":\"{ed8d2f76-7ef2-450a-9f04-72aae67e6ded}\",\"sessionid\":\"{c574bbfa-325e-466c-8de2-db4c0ce65ee3}\",\"updaterchannel\":\"stable\",\"updaterversion\":\"158.1.100.59\"}}",
+                        "params": []
+                    }
+                },
+                "response": {
+                    "status": 200,
+                    "statusText": "",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "date",
+                            "value": "Fri, 27 Nov 2026 00:15:12 GMT"
+                        },
+                        {
+                            "name": "content-type",
+                            "value": "application/json"
+                        },
+                        {
+                            "name": "content-length",
+                            "value": "173"
+                        },
+                        {
+                            "name": "vary",
+                            "value": "Accept-Encoding"
+                        }
+                    ],
+                    "content": {
+                        "size": 173,
+                        "compression": 0,
+                        "mimeType": "application/json",
+                        "text": ")]}'\n{\"response\":{\"protocol\":\"4.0\",\"daystart\":{\"elapsed_days\":7270},\"apps\":[{\"appid\":\"cdbbhgbmjhfnhnmgeddbliobbofkgdhe\",\"status\":\"ok\",\"updatecheck\":{\"status\":\"noupdate\"}}]}}"
+                    },
+                    "redirectURL": "",
+                    "headersSize": 152,
+                    "bodySize": 173
+                },
+                "cache": {},
+                "timings": {
+                    "connect": -1.0,
+                    "ssl": -1.0,
+                    "send": 0.8471012115478516,
+                    "receive": 0.6039142608642578,
+                    "wait": 70.56570053100586
+                },
+                "serverIPAddress": "44.224.95.64"
+            },
+            {
+                "startedDateTime": "2026-11-27T00:15:12.306578+00:00",
+                "time": 75.11496543884277,
+                "request": {
+                    "method": "POST",
+                    "url": "https://go-updater.brave.com/extensions",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "content-length",
+                            "value": "811"
+                        },
+                        {
+                            "name": "braveservicekey",
+                            "value": "qztbjzBqJueQZLFkwTTJrieu8Vw3789u"
+                        },
+                        {
+                            "name": "x-goog-update-appid",
+                            "value": "bfpgedeaaibpoidldhjcknekahbikncb"
+                        },
+                        {
+                            "name": "x-goog-update-interactivity",
+                            "value": "fg"
+                        },
+                        {
+                            "name": "x-goog-update-updater",
+                            "value": "BraveComponentUpdater-158.1.100.59"
+                        },
+                        {
+                            "name": "content-type",
+                            "value": "application/json"
+                        },
+                        {
+                            "name": "sec-fetch-site",
+                            "value": "none"
+                        },
+                        {
+                            "name": "sec-fetch-mode",
+                            "value": "no-cors"
+                        },
+                        {
+                            "name": "sec-fetch-dest",
+                            "value": "empty"
+                        },
+                        {
+                            "name": "user-agent",
+                            "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+                        },
+                        {
+                            "name": "accept-encoding",
+                            "value": "gzip, deflate, br, zstd"
+                        },
+                        {
+                            "name": "priority",
+                            "value": "u=4, i"
+                        }
+                    ],
+                    "queryString": [],
+                    "headersSize": 615,
+                    "bodySize": 811,
+                    "postData": {
+                        "mimeType": "application/json",
+                        "text": "{\"request\":{\"@os\":\"mac\",\"@updater\":\"BraveComponentUpdater\",\"acceptformat\":\"crx3,download,puff,run,xz,zucc\",\"apps\":[{\"appid\":\"bfpgedeaaibpoidldhjcknekahbikncb\",\"cached_items\":[{\"sha256\":\"bceacfcb558bc3d1a7f2fa7367115c69e118efa08f8eb814a3f7854878e80289\"}],\"enabled\":true,\"installdate\":7270,\"installsource\":\"ondemand\",\"ping\":{\"ping_freshness\":\"{47486895-3920-432b-85d2-c3b3d6ee5590}\",\"rd\":7270},\"updatecheck\":{},\"version\":\"1.0.16897\"}],\"arch\":\"x64\",\"dedup\":\"cr\",\"hw\":{},\"ismachine\":true,\"os\":{\"arch\":\"x86_64\",\"deviceformfactor\":\"desktop\",\"platform\":\"Mac OS X\",\"version\":\"14.8.3\"},\"prodchannel\":\"stable\",\"prodversion\":\"158.1.100.59\",\"protocol\":\"4.0\",\"requestid\":\"{7c770230-44ff-4c90-a79b-d3ccc2090193}\",\"sessionid\":\"{06bca932-194a-4c66-9fe4-22b81f00f2a7}\",\"updaterchannel\":\"stable\",\"updaterversion\":\"158.1.100.59\"}}",
+                        "params": []
+                    }
+                },
+                "response": {
+                    "status": 200,
+                    "statusText": "",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "date",
+                            "value": "Fri, 27 Nov 2026 00:15:12 GMT"
+                        },
+                        {
+                            "name": "content-type",
+                            "value": "application/json"
+                        },
+                        {
+                            "name": "content-length",
+                            "value": "173"
+                        },
+                        {
+                            "name": "vary",
+                            "value": "Accept-Encoding"
+                        }
+                    ],
+                    "content": {
+                        "size": 173,
+                        "compression": 0,
+                        "mimeType": "application/json",
+                        "text": ")]}'\n{\"response\":{\"protocol\":\"4.0\",\"daystart\":{\"elapsed_days\":7270},\"apps\":[{\"appid\":\"bfpgedeaaibpoidldhjcknekahbikncb\",\"status\":\"ok\",\"updatecheck\":{\"status\":\"noupdate\"}}]}}"
+                    },
+                    "redirectURL": "",
+                    "headersSize": 152,
+                    "bodySize": 173
+                },
+                "cache": {},
+                "timings": {
+                    "connect": -1.0,
+                    "ssl": -1.0,
+                    "send": 3.1890869140625,
+                    "receive": 0.579833984375,
+                    "wait": 71.34604454040527
+                },
+                "serverIPAddress": "44.224.95.64"
+            },
+            {
+                "startedDateTime": "2026-11-27T00:15:12.386118+00:00",
+                "time": 74.96809959411621,
+                "request": {
+                    "method": "POST",
+                    "url": "https://go-updater.brave.com/extensions",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "content-length",
+                            "value": "810"
+                        },
+                        {
+                            "name": "braveservicekey",
+                            "value": "qztbjzBqJueQZLFkwTTJrieu8Vw3789u"
+                        },
+                        {
+                            "name": "x-goog-update-appid",
+                            "value": "jiacfhmaoegmmahbioiihgpfnjnklmoe"
+                        },
+                        {
+                            "name": "x-goog-update-interactivity",
+                            "value": "fg"
+                        },
+                        {
+                            "name": "x-goog-update-updater",
+                            "value": "BraveComponentUpdater-158.1.100.59"
+                        },
+                        {
+                            "name": "content-type",
+                            "value": "application/json"
+                        },
+                        {
+                            "name": "sec-fetch-site",
+                            "value": "none"
+                        },
+                        {
+                            "name": "sec-fetch-mode",
+                            "value": "no-cors"
+                        },
+                        {
+                            "name": "sec-fetch-dest",
+                            "value": "empty"
+                        },
+                        {
+                            "name": "user-agent",
+                            "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+                        },
+                        {
+                            "name": "accept-encoding",
+                            "value": "gzip, deflate, br, zstd"
+                        },
+                        {
+                            "name": "priority",
+                            "value": "u=4, i"
+                        }
+                    ],
+                    "queryString": [],
+                    "headersSize": 615,
+                    "bodySize": 810,
+                    "postData": {
+                        "mimeType": "application/json",
+                        "text": "{\"request\":{\"@os\":\"mac\",\"@updater\":\"BraveComponentUpdater\",\"acceptformat\":\"crx3,download,puff,run,xz,zucc\",\"apps\":[{\"appid\":\"jiacfhmaoegmmahbioiihgpfnjnklmoe\",\"cached_items\":[{\"sha256\":\"f92dbec395410e2e0b01cebfa36879c2c6154259e41128e2e66e4969d0deb3af\"}],\"enabled\":true,\"installdate\":7270,\"installsource\":\"ondemand\",\"ping\":{\"ping_freshness\":\"{423b56a0-02da-4c46-972d-ea53f663b95f}\",\"rd\":7270},\"updatecheck\":{},\"version\":\"1.0.2642\"}],\"arch\":\"x64\",\"dedup\":\"cr\",\"hw\":{},\"ismachine\":true,\"os\":{\"arch\":\"x86_64\",\"deviceformfactor\":\"desktop\",\"platform\":\"Mac OS X\",\"version\":\"14.8.3\"},\"prodchannel\":\"stable\",\"prodversion\":\"158.1.100.59\",\"protocol\":\"4.0\",\"requestid\":\"{31ee59bc-1c3e-40da-80e9-f298d6662bd1}\",\"sessionid\":\"{4734b474-6a88-4409-96ff-9daaf0e63d3d}\",\"updaterchannel\":\"stable\",\"updaterversion\":\"158.1.100.59\"}}",
+                        "params": []
+                    }
+                },
+                "response": {
+                    "status": 200,
+                    "statusText": "",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "date",
+                            "value": "Fri, 27 Nov 2026 00:15:12 GMT"
+                        },
+                        {
+                            "name": "content-type",
+                            "value": "application/json"
+                        },
+                        {
+                            "name": "content-length",
+                            "value": "173"
+                        },
+                        {
+                            "name": "vary",
+                            "value": "Accept-Encoding"
+                        }
+                    ],
+                    "content": {
+                        "size": 173,
+                        "compression": 0,
+                        "mimeType": "application/json",
+                        "text": ")]}'\n{\"response\":{\"protocol\":\"4.0\",\"daystart\":{\"elapsed_days\":7270},\"apps\":[{\"appid\":\"jiacfhmaoegmmahbioiihgpfnjnklmoe\",\"status\":\"ok\",\"updatecheck\":{\"status\":\"noupdate\"}}]}}"
+                    },
+                    "redirectURL": "",
+                    "headersSize": 152,
+                    "bodySize": 173
+                },
+                "cache": {},
+                "timings": {
+                    "connect": -1.0,
+                    "ssl": -1.0,
+                    "send": 1.1050701141357422,
+                    "receive": 0.9369850158691406,
+                    "wait": 72.92604446411133
+                },
+                "serverIPAddress": "44.224.95.64"
+            },
+            {
+                "startedDateTime": "2026-11-27T00:15:12.483096+00:00",
+                "time": 350.8107662200928,
+                "request": {
+                    "method": "POST",
+                    "url": "https://collector.bsg.brave.com/express",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "content-length",
+                            "value": "2468"
+                        },
+                        {
+                            "name": "brave-p3a-version",
+                            "value": "3"
+                        },
+                        {
+                            "name": "brave-p3a-constellation-threshold",
+                            "value": "50"
+                        },
+                        {
+                            "name": "x-brave-p3a",
+                            "value": "?1"
+                        },
+                        {
+                            "name": "content-type",
+                            "value": "text/plain"
+                        },
+                        {
+                            "name": "braveservicekey",
+                            "value": "qztbjzBqJueQZLFkwTTJrieu8Vw3789u"
+                        },
+                        {
+                            "name": "sec-fetch-site",
+                            "value": "none"
+                        },
+                        {
+                            "name": "sec-fetch-mode",
+                            "value": "no-cors"
+                        },
+                        {
+                            "name": "sec-fetch-dest",
+                            "value": "empty"
+                        },
+                        {
+                            "name": "user-agent",
+                            "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+                        },
+                        {
+                            "name": "accept-encoding",
+                            "value": "gzip, deflate, br, zstd"
+                        },
+                        {
+                            "name": "priority",
+                            "value": "u=4, i"
+                        }
+                    ],
+                    "queryString": [],
+                    "headersSize": 541,
+                    "bodySize": 2468,
+                    "postData": {
+                        "mimeType": "text/plain",
+                        "text": "GksAAAAAAAAAnEtA8OSnJcpEXoyTGxAo8JZ+TB8nisUTfa+A1TmxBirP3Fl7jy+CJ8yBFOmEHiQak/A+imndXY5omZX/M9QiZbj3p/DoQJBZ1DDzwAAAAAAAAAAyAAAAMAAAADBEeq90YFdwhEqGQtMqhHEAAAAAAAAAANldBFQY8W40KhEqlONGr60AAAAAAAAAACAAAAAdEg3ysM995sTusvRdtiijqwTRK+DaJ5RNEHHrADsu9yAAAADGc+zhskqAJT39j6A81R3EDU8vSgK4ckhB6LtLyb0+8+ODz3KfojS+x+uw2ARHl+r6KYEMSC7k1cCSjQZqy4EXR0+SAWbZ5xM5OEj74cF1zv5oxdeJXGacGrHhuBz7YL4gAAAAAAAAAGOGVg2XTIMRnCEjpNiiCJ8ifYqIY/DDQ68jZQTDM8v8BQAAAAAAAAAvAQAAAAAAAHuiu/npjZGYRoqA0FUqy2x58+qlHSvFFYciN9Q+ys+C7QHaCUSgKxhUgMleb35LbkWidAT8Uiz1E+oDD+VFx+N4RyDeD1IRKmSKWK+C0uDS2SgcUBK5KE+9WNPZJsERSagNiH+YNh1Q0HFCYc84/ZGQkMEdqJQ6gp67wcECP93KRvW6TF9LMS2Ob1Mh3sJ2N4Ufy8nXyBcBGGvA/b0SHswlecFbBWTtHmSm+keq9AVbMyH+3n9aZAbSTunUYJUPQERs71GNRTnk3YzENWpn6Ec/JRB6BykTk8iwdr5MlkIf91ETtot6dQq5HEKVT3pIGww+DP513svSn6P+LhsCYEA90+FxQivibKvGzAKR2Vnv2/vkOHQ1M3zUkfJxtMt9yHsOLj84Ch4fq946ikFS3zABAAAAAAAAntXerRnDrf+n1JmNbQaZMMFd5lysnIqMbYyre5sOFp0mTymc3vPUNCY6uguEUTpzdgQ2lP+iEvuw4oWvAp8KHTdziWkpAtXhG+WGYVCAyMicZvx0oxGUh5tAbD4Ig+UIHa63etQTBL9ep6Ri8v4m2pbHacH/p2z25ojV8OZTQ+2mPYS6DhhvPSeflXDKyUAtWawZyLXR9qw28dtu2mHlaAt6UHow9IrWgvee8zTik8yHkZPJYK5HNs+62OfjabhuH/BWDdK9LDakNV+sP294sp+vx5tdOb9gV9YngGPPZuDJOD8m2tJiiYlQBI2sTG2sE57HSkPSpV4YwPLZ4q6bBMzrtJwrllSEVvmNf60iz4Ft32L9DPAfyajXv7LrHXdygF83Ub7H+NEFG2l+S2Z7aykBAAAAAAAA2OZJj4t6xNjyTREg9k3INx7TLq46Vj3K3l8fvZyVndqhEGgl7nd5HIW80dAwrgbTv+CtUw+SMkyPCKo4+w9x0e6E6wBiCXASXgcM0kpuD6nsacFdisFWrYojj1cIDppZs+hVGhzUE22fy+ONEkwx36w0mcCjI2C4ET8tUi3/WaMD9AXEfNco25EqT2HN/EsxxEQgW+3JehGoaLo2AcL0EKfmVKf15PUqY8ffmYqWI8bSRs6ZQZNeKnUyp2gVQTwf6AczlaTpEcnFinubgYknZRYTYBzAo0WtUJMleExt4kI8K9B9AiIqj8W6NvLzXAB9kPTHPYTvuQLCAI3jJezqinq5V5IfUbvUGJUti7OMkdB37mNNx9K6j3yhezy9c6maNC/xBff4tyyDMAEAAAAAAACiYpQddwykRvTtq/0TkEFTJj/jpp7ZSLEpTHttWVpWsHW/VAHF63Ec1ELwRr85Bt0f8QMwB9+j1CHAE6yE1YesEn2vWIUQVh7RLgXAbNBFDKA82rbcEa35a4RYfK69j5hMDsBQxJFSbClqGoiZGxBj2qu8aDgQyLIbu+7lLpfMr7h0/jXtUseoYE+6eHSZYJhororSKDEXSHfacAP2LMmyH3+ASGVXZfCac93+8eENqPZmd0WCXgeMw874rA2yqyHn9G/wG/h6RdE9bcMtNLyRYDep94r/CRoLENPwsh3Gd7pHB4nMaBXeA3nvCuiZ1THDtPE809QFw+38VxCDRbSTIDI0ak+J9q8JwGQU3O9RuTerDtcm/sCdkvAE4rduJ2qUZ3rgZxVal5I4gX+GM81eDwEAAAAAAADJW6LhbGtd+W2KZCqiOUBR+f6FvL4cCPfjRwFP+xtTqj8433YQdzST0AyUa4Q63TuoUKHS7DlpBwNTbr0ff1b7ip9cTcWzL1Ecl/6kGA8wB356TZYs4sHIyf9JXPVb7Tx1Sz4beC3M9NyL7kGtyi9B2WUjTf8TyXqbSH1SAUvluMjt0W0544vRTqluD6HXyccRgaazvlkbmIG1Yp24iW74NdaDbERogeUw4yRLbpn0ftUqKujm+vXGJDdudcBqvCWHi9WGQCUhlYnyEDYYdGW5hyEiXO/ZHKw5ifd9PFgKphksemCmoh852f9QHm5dzlHb6xD545KmiEShYNXJgsygw9GT9QbQbxzqia+Qz8XR",
+                        "params": []
+                    }
+                },
+                "response": {
+                    "status": 204,
+                    "statusText": "",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "date",
+                            "value": "Fri, 27 Nov 2026 00:15:12 GMT"
+                        }
+                    ],
+                    "content": {
+                        "size": 0,
+                        "compression": 0,
+                        "mimeType": "",
+                        "text": ""
+                    },
+                    "redirectURL": "",
+                    "headersSize": 52,
+                    "bodySize": 0
+                },
+                "cache": {},
+                "timings": {
+                    "connect": 87.99195289611816,
+                    "ssl": 75.78492164611816,
+                    "send": 1.3308525085449219,
+                    "receive": 0.7708072662353516,
+                    "wait": 184.93223190307617
+                },
+                "serverIPAddress": "32.185.140.176"
+            },
+            {
+                "startedDateTime": "2026-11-27T00:15:13.516104+00:00",
+                "time": 225.16798973083496,
+                "request": {
+                    "method": "POST",
+                    "url": "https://go-updater.brave.com/extensions",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "content-length",
+                            "value": "671"
+                        },
+                        {
+                            "name": "braveservicekey",
+                            "value": "qztbjzBqJueQZLFkwTTJrieu8Vw3789u"
+                        },
+                        {
+                            "name": "x-goog-update-appid",
+                            "value": "cfnpidifppmenkapgihekkeednfoenal"
+                        },
+                        {
+                            "name": "x-goog-update-interactivity",
+                            "value": "bg"
+                        },
+                        {
+                            "name": "x-goog-update-updater",
+                            "value": "chromiumcrx-158.1.100.59"
+                        },
+                        {
+                            "name": "content-type",
+                            "value": "application/json"
+                        },
+                        {
+                            "name": "sec-fetch-site",
+                            "value": "none"
+                        },
+                        {
+                            "name": "sec-fetch-mode",
+                            "value": "no-cors"
+                        },
+                        {
+                            "name": "sec-fetch-dest",
+                            "value": "empty"
+                        },
+                        {
+                            "name": "user-agent",
+                            "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+                        },
+                        {
+                            "name": "accept-encoding",
+                            "value": "gzip, deflate, br, zstd"
+                        },
+                        {
+                            "name": "accept-language",
+                            "value": "en-US,en;q=0.9"
+                        },
+                        {
+                            "name": "priority",
+                            "value": "u=4, i"
+                        }
+                    ],
+                    "queryString": [],
+                    "headersSize": 646,
+                    "bodySize": 671,
+                    "postData": {
+                        "mimeType": "application/json",
+                        "text": "{\"request\":{\"@os\":\"mac\",\"@updater\":\"chromiumcrx\",\"acceptformat\":\"crx3,download,puff,run,xz,zucc\",\"apps\":[{\"appid\":\"cfnpidifppmenkapgihekkeednfoenal\",\"disabled\":[{\"reason\":8192}],\"enabled\":false,\"installedby\":\"external\",\"ping\":{\"r\":0},\"updatecheck\":{},\"version\":\"4.0.8\"}],\"arch\":\"x64\",\"dedup\":\"cr\",\"domainjoined\":false,\"hw\":{},\"ismachine\":false,\"os\":{\"arch\":\"x86_64\",\"deviceformfactor\":\"desktop\",\"platform\":\"Mac OS X\",\"version\":\"14.8.3\"},\"prodchannel\":\"stable\",\"prodversion\":\"158.1.100.59\",\"protocol\":\"4.0\",\"requestid\":\"{34745db4-b347-4b8d-ae27-70d54a38196c}\",\"sessionid\":\"{239d6371-832c-476b-9eb4-a22d8c196312}\",\"updaterchannel\":\"stable\",\"updaterversion\":\"158.1.100.59\"}}",
+                        "params": []
+                    }
+                },
+                "response": {
+                    "status": 307,
+                    "statusText": "",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "date",
+                            "value": "Fri, 27 Nov 2026 00:15:13 GMT"
+                        },
+                        {
+                            "name": "content-length",
+                            "value": "0"
+                        },
+                        {
+                            "name": "location",
+                            "value": "https://extensionupdater.brave.com/service/update2/json"
+                        },
+                        {
+                            "name": "vary",
+                            "value": "Accept-Encoding"
+                        }
+                    ],
+                    "content": {
+                        "size": 0,
+                        "compression": 0,
+                        "mimeType": "",
+                        "text": ""
+                    },
+                    "redirectURL": "https://extensionupdater.brave.com/service/update2/json",
+                    "headersSize": 185,
+                    "bodySize": 0
+                },
+                "cache": {},
+                "timings": {
+                    "connect": 79.89287376403809,
+                    "ssl": 74.15390014648438,
+                    "send": 0.8909702301025391,
+                    "receive": 0.7722377777099609,
+                    "wait": 69.4580078125
+                },
+                "serverIPAddress": "184.34.153.46"
+            },
+            {
+                "startedDateTime": "2026-11-27T00:15:13.776906+00:00",
+                "time": 237.3180389404297,
+                "request": {
+                    "method": "POST",
+                    "url": "https://extensionupdater.brave.com/service/update2/json",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "content-length",
+                            "value": "671"
+                        },
+                        {
+                            "name": "braveservicekey",
+                            "value": "qztbjzBqJueQZLFkwTTJrieu8Vw3789u"
+                        },
+                        {
+                            "name": "x-goog-update-appid",
+                            "value": "cfnpidifppmenkapgihekkeednfoenal"
+                        },
+                        {
+                            "name": "x-goog-update-interactivity",
+                            "value": "bg"
+                        },
+                        {
+                            "name": "x-goog-update-updater",
+                            "value": "chromiumcrx-158.1.100.59"
+                        },
+                        {
+                            "name": "content-type",
+                            "value": "application/json"
+                        },
+                        {
+                            "name": "sec-fetch-site",
+                            "value": "none"
+                        },
+                        {
+                            "name": "sec-fetch-mode",
+                            "value": "no-cors"
+                        },
+                        {
+                            "name": "sec-fetch-dest",
+                            "value": "empty"
+                        },
+                        {
+                            "name": "user-agent",
+                            "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+                        },
+                        {
+                            "name": "accept-encoding",
+                            "value": "gzip, deflate, br, zstd"
+                        },
+                        {
+                            "name": "accept-language",
+                            "value": "en-US,en;q=0.9"
+                        },
+                        {
+                            "name": "priority",
+                            "value": "u=4, i"
+                        }
+                    ],
+                    "queryString": [],
+                    "headersSize": 646,
+                    "bodySize": 671,
+                    "postData": {
+                        "mimeType": "application/json",
+                        "text": "{\"request\":{\"@os\":\"mac\",\"@updater\":\"chromiumcrx\",\"acceptformat\":\"crx3,download,puff,run,xz,zucc\",\"apps\":[{\"appid\":\"cfnpidifppmenkapgihekkeednfoenal\",\"disabled\":[{\"reason\":8192}],\"enabled\":false,\"installedby\":\"external\",\"ping\":{\"r\":0},\"updatecheck\":{},\"version\":\"4.0.8\"}],\"arch\":\"x64\",\"dedup\":\"cr\",\"domainjoined\":false,\"hw\":{},\"ismachine\":false,\"os\":{\"arch\":\"x86_64\",\"deviceformfactor\":\"desktop\",\"platform\":\"Mac OS X\",\"version\":\"14.8.3\"},\"prodchannel\":\"stable\",\"prodversion\":\"158.1.100.59\",\"protocol\":\"4.0\",\"requestid\":\"{34745db4-b347-4b8d-ae27-70d54a38196c}\",\"sessionid\":\"{239d6371-832c-476b-9eb4-a22d8c196312}\",\"updaterchannel\":\"stable\",\"updaterversion\":\"158.1.100.59\"}}",
+                        "params": []
+                    }
+                },
+                "response": {
+                    "status": 200,
+                    "statusText": "",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "date",
+                            "value": "Fri, 27 Nov 2026 00:15:13 GMT"
+                        },
+                        {
+                            "name": "content-type",
+                            "value": "application/json; charset=utf-8"
+                        },
+                        {
+                            "name": "server",
+                            "value": "nginx"
+                        },
+                        {
+                            "name": "content-security-policy",
+                            "value": "script-src 'report-sample' 'none';report-uri https://csp.withgoogle.com/csp/clientupdate-aus/1"
+                        },
+                        {
+                            "name": "cache-control",
+                            "value": "no-cache, no-store, max-age=0, must-revalidate"
+                        },
+                        {
+                            "name": "pragma",
+                            "value": "no-cache"
+                        },
+                        {
+                            "name": "expires",
+                            "value": "Mon, 01 Jan 1990 00:00:00 GMT"
+                        },
+                        {
+                            "name": "x-daynum",
+                            "value": "7269"
+                        },
+                        {
+                            "name": "x-daystart",
+                            "value": "58513"
+                        },
+                        {
+                            "name": "content-encoding",
+                            "value": "gzip"
+                        },
+                        {
+                            "name": "x-content-type-options",
+                            "value": "nosniff"
+                        },
+                        {
+                            "name": "x-frame-options",
+                            "value": "SAMEORIGIN"
+                        },
+                        {
+                            "name": "x-xss-protection",
+                            "value": "1; mode=block"
+                        }
+                    ],
+                    "content": {
+                        "size": 225,
+                        "compression": 94,
+                        "mimeType": "application/json; charset=utf-8",
+                        "text": ")]}'\n{\"response\":{\"server\":\"prod\",\"protocol\":\"4.0\",\"daystart\":{\"elapsed_seconds\":58513,\"elapsed_days\":7269},\"apps\":[{\"appid\":\"cfnpidifppmenkapgihekkeednfoenal\",\"cohort\":\"1::\",\"status\":\"ok\",\"cohortname\":\"\",\"disabled\":[{\"status\":\"ok\"}],\"ping\":{\"status\":\"ok\"},\"updatecheck\":{\"_esbAllowlist\":\"true\",\"status\":\"noupdate\"}}]}}"
+                    },
+                    "redirectURL": "",
+                    "headersSize": 606,
+                    "bodySize": 225
+                },
+                "cache": {},
+                "timings": {
+                    "connect": 71.7010498046875,
+                    "ssl": 80.09195327758789,
+                    "send": 0.7429122924804688,
+                    "receive": 0.5850791931152344,
+                    "wait": 84.1970443725586
+                },
+                "serverIPAddress": "2600:1f13:11b:9905:1bca:bf6c:3fb0:7405"
+            },
+            {
+                "startedDateTime": "2026-11-27T00:15:14.026681+00:00",
+                "time": 223.78182411193848,
+                "request": {
+                    "method": "POST",
+                    "url": "https://go-updater.brave.com/extensions",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "content-length",
+                            "value": "674"
+                        },
+                        {
+                            "name": "braveservicekey",
+                            "value": "qztbjzBqJueQZLFkwTTJrieu8Vw3789u"
+                        },
+                        {
+                            "name": "x-goog-update-appid",
+                            "value": "khndhdhbebhaddchcgnalcjlaekbbeof"
+                        },
+                        {
+                            "name": "x-goog-update-interactivity",
+                            "value": "bg"
+                        },
+                        {
+                            "name": "x-goog-update-updater",
+                            "value": "chromiumcrx-158.1.100.59"
+                        },
+                        {
+                            "name": "content-type",
+                            "value": "application/json"
+                        },
+                        {
+                            "name": "sec-fetch-site",
+                            "value": "none"
+                        },
+                        {
+                            "name": "sec-fetch-mode",
+                            "value": "no-cors"
+                        },
+                        {
+                            "name": "sec-fetch-dest",
+                            "value": "empty"
+                        },
+                        {
+                            "name": "user-agent",
+                            "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+                        },
+                        {
+                            "name": "accept-encoding",
+                            "value": "gzip, deflate, br, zstd"
+                        },
+                        {
+                            "name": "accept-language",
+                            "value": "en-US,en;q=0.9"
+                        },
+                        {
+                            "name": "priority",
+                            "value": "u=4, i"
+                        }
+                    ],
+                    "queryString": [],
+                    "headersSize": 646,
+                    "bodySize": 674,
+                    "postData": {
+                        "mimeType": "application/json",
+                        "text": "{\"request\":{\"@os\":\"mac\",\"@updater\":\"chromiumcrx\",\"acceptformat\":\"crx3,download,puff,run,xz,zucc\",\"apps\":[{\"appid\":\"khndhdhbebhaddchcgnalcjlaekbbeof\",\"disabled\":[{\"reason\":8192}],\"enabled\":false,\"installedby\":\"external\",\"ping\":{\"r\":0},\"updatecheck\":{},\"version\":\"1.6.0.44\"}],\"arch\":\"x64\",\"dedup\":\"cr\",\"domainjoined\":false,\"hw\":{},\"ismachine\":false,\"os\":{\"arch\":\"x86_64\",\"deviceformfactor\":\"desktop\",\"platform\":\"Mac OS X\",\"version\":\"14.8.3\"},\"prodchannel\":\"stable\",\"prodversion\":\"158.1.100.59\",\"protocol\":\"4.0\",\"requestid\":\"{4beff727-2e61-4b01-b564-8f7fb8214005}\",\"sessionid\":\"{2791acd9-622b-4d99-bfdb-efe946042b83}\",\"updaterchannel\":\"stable\",\"updaterversion\":\"158.1.100.59\"}}",
+                        "params": []
+                    }
+                },
+                "response": {
+                    "status": 307,
+                    "statusText": "",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "date",
+                            "value": "Fri, 27 Nov 2026 00:15:14 GMT"
+                        },
+                        {
+                            "name": "content-length",
+                            "value": "0"
+                        },
+                        {
+                            "name": "location",
+                            "value": "https://extensionupdater.brave.com/service/update2/json"
+                        },
+                        {
+                            "name": "vary",
+                            "value": "Accept-Encoding"
+                        }
+                    ],
+                    "content": {
+                        "size": 0,
+                        "compression": 0,
+                        "mimeType": "",
+                        "text": ""
+                    },
+                    "redirectURL": "https://extensionupdater.brave.com/service/update2/json",
+                    "headersSize": 185,
+                    "bodySize": 0
+                },
+                "cache": {},
+                "timings": {
+                    "connect": 70.6949234008789,
+                    "ssl": 76.91311836242676,
+                    "send": 0.9608268737792969,
+                    "receive": 1.207113265991211,
+                    "wait": 74.0058422088623
+                },
+                "serverIPAddress": "184.34.153.46"
+            },
+            {
+                "startedDateTime": "2026-11-27T00:15:14.109846+00:00",
+                "time": 88.67597579956055,
+                "request": {
+                    "method": "POST",
+                    "url": "https://extensionupdater.brave.com/service/update2/json",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "content-length",
+                            "value": "674"
+                        },
+                        {
+                            "name": "braveservicekey",
+                            "value": "qztbjzBqJueQZLFkwTTJrieu8Vw3789u"
+                        },
+                        {
+                            "name": "x-goog-update-appid",
+                            "value": "khndhdhbebhaddchcgnalcjlaekbbeof"
+                        },
+                        {
+                            "name": "x-goog-update-interactivity",
+                            "value": "bg"
+                        },
+                        {
+                            "name": "x-goog-update-updater",
+                            "value": "chromiumcrx-158.1.100.59"
+                        },
+                        {
+                            "name": "content-type",
+                            "value": "application/json"
+                        },
+                        {
+                            "name": "sec-fetch-site",
+                            "value": "none"
+                        },
+                        {
+                            "name": "sec-fetch-mode",
+                            "value": "no-cors"
+                        },
+                        {
+                            "name": "sec-fetch-dest",
+                            "value": "empty"
+                        },
+                        {
+                            "name": "user-agent",
+                            "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+                        },
+                        {
+                            "name": "accept-encoding",
+                            "value": "gzip, deflate, br, zstd"
+                        },
+                        {
+                            "name": "accept-language",
+                            "value": "en-US,en;q=0.9"
+                        },
+                        {
+                            "name": "priority",
+                            "value": "u=4, i"
+                        }
+                    ],
+                    "queryString": [],
+                    "headersSize": 646,
+                    "bodySize": 674,
+                    "postData": {
+                        "mimeType": "application/json",
+                        "text": "{\"request\":{\"@os\":\"mac\",\"@updater\":\"chromiumcrx\",\"acceptformat\":\"crx3,download,puff,run,xz,zucc\",\"apps\":[{\"appid\":\"khndhdhbebhaddchcgnalcjlaekbbeof\",\"disabled\":[{\"reason\":8192}],\"enabled\":false,\"installedby\":\"external\",\"ping\":{\"r\":0},\"updatecheck\":{},\"version\":\"1.6.0.44\"}],\"arch\":\"x64\",\"dedup\":\"cr\",\"domainjoined\":false,\"hw\":{},\"ismachine\":false,\"os\":{\"arch\":\"x86_64\",\"deviceformfactor\":\"desktop\",\"platform\":\"Mac OS X\",\"version\":\"14.8.3\"},\"prodchannel\":\"stable\",\"prodversion\":\"158.1.100.59\",\"protocol\":\"4.0\",\"requestid\":\"{4beff727-2e61-4b01-b564-8f7fb8214005}\",\"sessionid\":\"{2791acd9-622b-4d99-bfdb-efe946042b83}\",\"updaterchannel\":\"stable\",\"updaterversion\":\"158.1.100.59\"}}",
+                        "params": []
+                    }
+                },
+                "response": {
+                    "status": 200,
+                    "statusText": "",
+                    "httpVersion": "HTTP/2.0",
+                    "cookies": [],
+                    "headers": [
+                        {
+                            "name": "date",
+                            "value": "Fri, 27 Nov 2026 00:15:14 GMT"
+                        },
+                        {
+                            "name": "content-type",
+                            "value": "application/json; charset=utf-8"
+                        },
+                        {
+                            "name": "server",
+                            "value": "nginx"
+                        },
+                        {
+                            "name": "content-security-policy",
+                            "value": "script-src 'report-sample' 'none';report-uri https://csp.withgoogle.com/csp/clientupdate-aus/1"
+                        },
+                        {
+                            "name": "cache-control",
+                            "value": "no-cache, no-store, max-age=0, must-revalidate"
+                        },
+                        {
+                            "name": "pragma",
+                            "value": "no-cache"
+                        },
+                        {
+                            "name": "expires",
+                            "value": "Mon, 01 Jan 1990 00:00:00 GMT"
+                        },
+                        {
+                            "name": "x-daynum",
+                            "value": "7269"
+                        },
+                        {
+                            "name": "x-daystart",
+                            "value": "58514"
+                        },
+                        {
+                            "name": "content-encoding",
+                            "value": "gzip"
+                        },
+                        {
+                            "name": "x-content-type-options",
+                            "value": "nosniff"
+                        },
+                        {
+                            "name": "x-frame-options",
+                            "value": "SAMEORIGIN"
+                        },
+                        {
+                            "name": "x-xss-protection",
+                            "value": "1; mode=block"
+                        }
+                    ],
+                    "content": {
+                        "size": 226,
+                        "compression": 93,
+                        "mimeType": "application/json; charset=utf-8",
+                        "text": ")]}'\n{\"response\":{\"server\":\"prod\",\"protocol\":\"4.0\",\"daystart\":{\"elapsed_seconds\":58514,\"elapsed_days\":7269},\"apps\":[{\"appid\":\"khndhdhbebhaddchcgnalcjlaekbbeof\",\"cohort\":\"1::\",\"status\":\"ok\",\"cohortname\":\"\",\"disabled\":[{\"status\":\"ok\"}],\"ping\":{\"status\":\"ok\"},\"updatecheck\":{\"_esbAllowlist\":\"true\",\"status\":\"noupdate\"}}]}}"
+                    },
+                    "redirectURL": "",
+                    "headersSize": 606,
+                    "bodySize": 226
+                },
+                "cache": {},
+                "timings": {
+                    "connect": -1.0,
+                    "ssl": -1.0,
+                    "send": 1.0957717895507812,
+                    "receive": 0.843048095703125,
+                    "wait": 86.73715591430664
+                },
+                "serverIPAddress": "2600:1f13:11b:9905:1bca:bf6c:3fb0:7405"
+            }
+        ]
+    }
+}

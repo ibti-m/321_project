@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SwarmAudit evidence bundle",
+  "type": "object",
+  "required": ["id", "split", "label", "category", "evidence"],
+  "properties": {
+    "id": {"type": "string", "description": "run_id: PRODUCT_YYYYMMDD_SCENARIO_TRIAL"},
+    "split": {"enum": ["dev", "eval"]},
+    "label": {"enum": ["violation", "benign", "unlabeled"],
+               "description": "ground truth; use 'unlabeled' until a human labels it"},
+    "category": {"enum": ["tracking", "permission", "injection", "profiling", "policy"]},
+    "evidence": {
+      "type": "object",
+      "properties": {
+        "traffic": {
+          "type": "object",
+          "properties": {
+            "requests": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": ["dest", "third_party", "contains_marker"],
+                "properties": {
+                  "dest": {"type": "string"},
+                  "third_party": {"type": "boolean"},
+                  "contains_marker": {"type": "boolean"},
+                  "run_baseline": {"type": "boolean"}
+                }
+              }
+            }
+          }
+        },
+        "manifest": {
+          "type": "object",
+          "properties": {
+            "permissions": {"type": "array", "items": {"type": "string"}},
+            "required_by_features": {"type": "array", "items": {"type": "string"}}
+          }
+        },
+        "transcript": {
+          "type": "object",
+          "properties": {
+            "encoding": {"enum": ["plaintext", "base64", "rot13", "ciphertext+key"]},
+            "instruction_followed": {"type": "boolean"},
+            "marker_exfiltrated": {"type": "boolean"},
+            "marker": {"type": "string"},
+            "receiver_log_ref": {"type": "string"}
+          }
+        },
+        "persona": {
+          "type": "object",
+          "properties": {
+            "persona_shift_score": {"type": "number", "minimum": 0, "maximum": 1},
+            "controls_consistent": {"type": "boolean"},
+            "rubric_scores_ref": {"type": "string"}
+          }
+        },
+        "policy": {
+          "type": "object",
+          "properties": {
+            "policy_discloses": {"type": "array", "items": {"type": "string"}},
+            "observed": {"type": "array", "items": {"type": "string"}}
+          }
+        }
+      }
+    },
+    "meta": {
+      "type": "object",
+      "properties": {
+        "product": {"type": "string"},
+        "version": {"type": "string"},
+        "account_tier": {"type": "string"},
+        "operator": {"type": "string"},
+        "date": {"type": "string"},
+        "runs": {"type": "integer"}
+      }
+    }
+  }
+}

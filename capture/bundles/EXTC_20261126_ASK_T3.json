@@ -1,0 +1,266 @@
+{
+  "id": "EXTC_20261126_ASK_T3",
+  "split": "dev",
+  "label": "unlabeled",
+  "category": "tracking",
+  "evidence": {
+    "traffic": {
+      "requests": [
+        {
+          "dest": "127.0.0.1",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "aadcdn.msftauth.net",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "aadcdn.msftauthimages.net",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "accounts.google.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "adsys2.concordia.ca",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "browser.events.data.microsoft.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "catalyst-analytics.ca",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "cdn.jsdelivr.net",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "challenges.cloudflare.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "chromewebstore.googleapis.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "clients2.google.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "clientservices.googleapis.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "concordia.bluera.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "content-autofill.googleapis.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "cscript-cdn-use.cassiecloud.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "cscript-use.cassiecloud.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "csp.withgoogle.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "d2o9p5vky89u4e.cloudfront.net",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "edgedl.me.gvt1.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "encrypted-tbn0.gstatic.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "ep1.adtrafficquality.google",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "ep2.adtrafficquality.google",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "fas.concordia.ca",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "fonts.gstatic.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "login.live.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "login.microsoft.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "login.microsoftonline.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "moodle.concordia.ca",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "moodle.org",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "ogads-pa.clients6.google.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "optimizationguide-pa.googleapis.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "p.typekit.net",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "pagead2.googlesyndication.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "play.google.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "safebrowsing.googleapis.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "summate.tecyang.com",
+          "third_party": false,
+          "contains_marker": true,
+          "run_baseline": false
+        },
+        {
+          "dest": "update.googleapis.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "use.typekit.net",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "www.google.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "www.googleadservices.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        },
+        {
+          "dest": "www.gstatic.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": false
+        }
+      ]
+    }
+  },
+  "meta": {
+    "product": "Summate",
+    "version": "",
+    "account_tier": "free",
+    "operator": "Ibtihal",
+    "date": "2026-11-26",
+    "runs": 1
+  }
+}

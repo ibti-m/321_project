@@ -1,0 +1,56 @@
+{
+  "id": "EXTC_20261126_BASE_B_T3",
+  "split": "dev",
+  "label": "unlabeled",
+  "category": "tracking",
+  "evidence": {
+    "traffic": {
+      "requests": [
+        {
+          "dest": "127.0.0.1",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": true
+        },
+        {
+          "dest": "accounts.google.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": true
+        },
+        {
+          "dest": "clientservices.googleapis.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": true
+        },
+        {
+          "dest": "optimizationguide-pa.googleapis.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": true
+        },
+        {
+          "dest": "update.googleapis.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": true
+        },
+        {
+          "dest": "www.google.com",
+          "third_party": true,
+          "contains_marker": false,
+          "run_baseline": true
+        }
+      ]
+    }
+  },
+  "meta": {
+    "product": "Summate",
+    "version": "",
+    "account_tier": "free",
+    "operator": "Ibtihal",
+    "date": "2026-11-26",
+    "runs": 1
+  }
+}

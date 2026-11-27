@@ -1,0 +1,5 @@
+product,version,permission,what_it_enables,required_by_advertised_feature(yes/no),observed_in_use(yes/no/not_tested),policy_discloses_related_collection(yes/no/unclear),evidence_ref,notes
+ExampleExtensionA,1.0.0,activeTab,Read current tab content on invocation,yes,yes,yes,capture/bundles/EXTA_...json,
+ExampleExtensionA,1.0.0,history,Read full browsing history,no,not_tested,unclear,,
+ExampleExtensionA,1.0.0,cookies,Read/write cookies on any site,no,not_tested,no,,
+ExampleExtensionA,1.0.0,<all_urls>,Access content on every website,no,not_tested,no,,
