@@ -1,0 +1,407 @@
+Sider: AI Sidebar with Chat & Browser Agent - ChatGPT, Claude, Gemini - Chrome Web Store
+chrome web store
+My extensions & themes
+Appearance
+Developer Dashboard
+Give feedback
+Sign in
+chrome web store
+Discover
+Extensions
+Themes
+Sider: AI Sidebar with Chat & Browser Agent - ChatGPT, Claude, Gemini
+The publisher has a good record with no history of violations.
+Learn more.
+Vidline Inc.
+Follows recommended practices for Chrome extensions.
+Learn more.
+Featured
+4.9
+Ratings are updated daily and may not reflect the most recent reviews.
+114.8K ratings
+5M
+users
+2026
+latest update
+Add to Chrome
+Extension
+Tools
+Share
+Overview
+AI sidebar: ChatGPT, Claude, Gemini & Grok. Automate web tasks, customize sites you use & create AI images/videos.
+Command the web from one sidebar. Chat with leading AI models on any page. Hand off multi-step web tasks to Sider Hand. Reshape the websites you already live in with Sider Code. Generate and edit AI images and videos with multiple creation models.
+🏆 Why 10,000,000+ users choose Sider
+✅ Every top AI in one place: Switch between AI models in one sidebar with a single account, without juggling tabs or separate logins.
+✅ Turn hours of browsing into finished work: one request to Sider Hand replaces an afternoon of tab-hopping — it researches, extracts, and compares across sites, then hands you tables, reports, and files you can actually use.
+✅ Make the web work your way: stop adapting to websites — Sider reshapes them to how you read, watch, and work, and remembers your changes.
+✅ Trusted worldwide: 10,000,000+ extension users, 100K+ 5-star ratings, Chrome's Favorite 2025, and Chrome Editors’ Pick 2026.
+————— WHAT YOU CAN DO WITH SIDER —————
+1️⃣ Hand — Automate any task in your browser
+Sider Hand is an AI browser agent that opens pages, compares information, and completes multi-step web tasks using your logged-in sessions when needed. Every step stays visible, and the result arrives ready to use—not buried across more tabs.
+✅ Research and compare across sites: conduct competitor research, compare products and prices, and analyze listings, reviews, jobs, and market updates.
+✅ Extract and organize web data: pull prices, specs, contacts, claims, comments, and rankings into clear, structured results.
+✅ Monitor changes over time: track prices, competitor pages, listings, job posts, page changes, and recurring updates.
+✅ Turn findings into deliverables: create summaries, reports, drafts, recommendations, PDFs, and PPT presentations.
+✅ Operate browser workflows: fill forms, update information, collect contacts, and handle repetitive steps across sites.
+2️⃣ Code — Change the websites you already live in
+Most AI coding tools build new websites. Sider Code changes the ones you already live in — restyle any page, add features it never had, all with plain words. And it sticks.
+✅ Clean up clutter: hide ads, popups, sponsored posts, YouTube Shorts, and other distractions.
+✅ Change layouts: dark mode (yes, Google Docs dark mode), reader view, and cleaner, more focused pages.
+✅ Add AI actions to pages you use often: comment summaries, explain buttons, rebuttal buttons, and more.
+✅ Keep it for next time: customizations are saved per site and apply automatically whenever you come back
+3️⃣Chat — Top AI models in one sidebar
+AI chat usually lives in another tab, away from what you're reading. Sider brings it to the page: get answers, summaries, translations, and rewrites right where you are — no switching, no copy-paste.
+✅ AI group chat: ask multiple AI chatbots the same question and compare answers side by side.
+✅ Chat with PDFs, images, webpages, and multiple tabs to understand anything faster.
+✅ Select text on any page to explain, summarize, or run your own saved prompt.
+✅ Translate webpages, PDFs, images, and selected text across 50+ languages — a full AI translator in your sidebar.
+✅ Summarize YouTube videos, articles, and long webpages in seconds.
+4️⃣ Create — AI images, AI videos, and photo editing
+Turn ideas, text, or existing pictures into polished visuals.
+✅ AI image generator: text to image for posts, ads, thumbnails, product concepts, and stories.
+✅ Image to image: transform any picture into a new style or variation.
+✅ AI photo editing: background remover, background swap, erase objects or text, inpainting, and image upscaling.
+✅ AI video generator: create videos from text prompts, or use image to video to animate stills.
+5️⃣ Capture — Save and work with web knowledge
+Keep useful content before it disappears — and put it to work later.
+✅ Highlight, clip, and save key content from any webpage.
+✅ Record meetings, lectures, videos, or web audio, then get transcripts, summaries, notes, and action items.
+✅ Use Wisebase, your AI knowledge base, to chat with saved webpages, notes, transcripts, and files.
+6️⃣ More agents & daily AI tools
+✅ AI agents: Deep Research, Scholar Research, AI Slides, and Web Creator.
+✅ Files and reading: ChatPDF, OCR, Interactive Reading, and AI Read Aloud.
+✅ Writing: AI Writer, grammar checker, rewriting, paraphrasing, and Gmail replies.
+✅ Productivity: data analysis, Artifacts, Smart Web Access, and more.
+🚀 Ready to command the web from one sidebar? Click “Add to Chrome“ for free.
+🔒 Privacy policy: https://sider.ai/policies/privacy.html
+📬 Questions or feedback? Contact us at care@sider.ai — we're always happy to help.
+4.9 out of 5
+114.8K ratings
+Learn more about results and reviews.
+See all reviews
+Details
+Version
+5.35.11
+Updated
+December 2, 2026
+Flag concern
+Size
+28.46MiB
+Languages
+55 languages
+Deutsch
+,
+English
+,
+English (United Kingdom)
+,
+English (United States)
+,
+Filipino
+,
+Indonesia
+,
+Kiswahili
+,
+Melayu
+,
+Nederlands
+,
+Tiếng Việt
+,
+Türkçe
+,
+català
+,
+dansk
+,
+eesti
+,
+español
+,
+español (Latinoamérica)
+,
+français
+,
+hrvatski
+,
+italiano
+,
+latviešu
+,
+lietuvių
+,
+magyar
+,
+norsk
+,
+polski
+,
+português (Brasil)
+,
+português (Portugal)
+,
+română
+,
+slovenčina
+,
+slovenščina
+,
+suomi
+,
+svenska
+,
+čeština
+,
+Ελληνικά
+,
+български
+,
+русский
+,
+српски
+,
+українська
+,
+‫עברית‬‎
+,
+‫اردو‬‎
+,
+‫العربية‬‎
+,
+‫فارسی‬‎
+,
+मराठी
+,
+हिन्दी
+,
+বাংলা
+,
+ગુજરાતી
+,
+தமிழ்
+,
+తెలుగు
+,
+ಕನ್ನಡ
+,
+മലയാളം
+,
+ไทย
+,
+አማርኛ
+,
+中文（中国）
+,
+中文（台灣）
+,
+日本語
+,
+한국어
+Developer
+Vidline Inc.
+335 Huntington Ave
+APT 35
+Boston, MA 02115
+US
+Website
+Email
+care@sider.ai
+Phone
++1 857-756-0822
+Trader
+This developer has identified itself as a trader per the definition from the European Union and committed to only offer products or services that comply with EU laws.
+D-U-N-S
+D-U-N-S (Data Universal Numbering System) is a globally recognized system developed by Dun & Bradstreet (D&B) that assigns a unique nine-digit identification number to businesses.
+Learn more
+106977314
+Privacy
+Manage extensions and learn how they're being used in your organization
+Try Chrome Enterprise Core
+Sider: AI Sidebar with Chat & Browser Agent - ChatGPT, Claude, Gemini has disclosed the following information regarding the collection and usage of your data. More detailed information can be found in the developer's
+privacy policy
+.
+Sider: AI Sidebar with Chat & Browser Agent - ChatGPT, Claude, Gemini handles the following:
+Personally identifiable information
+Website content
+See details
+This developer declares that your data is
+Not being sold to third parties, outside of the
+approved use cases
+Not being used or transferred for purposes that are unrelated to the item's core functionality
+Not being used or transferred to determine creditworthiness or for lending purposes
+Support
+Visit support hub
+Related
+Kimi Copilot - 网页总结助手
+4.2
+Average rating 4.2 out of 5 stars.
+Learn more about results and reviews.
+用Kimi AI一键总结网页内容
+Sider Operator
+4.4
+Average rating 4.4 out of 5 stars.
+Learn more about results and reviews.
+Official browser operator extension for Sider.
+TinaMind - The most powerful AI Assistant!
+3.7
+Average rating 3.7 out of 5 stars.
+Learn more about results and reviews.
+Your AI Assistant powered by AI models. Chat, YouTube summary, search, write, TTS, OCR and more.
+ChatHub - ChatGPT, Gemini, Claude side by side
+4.5
+Average rating 4.5 out of 5 stars.
+Learn more about results and reviews.
+Use ChatGPT, Gemini, Claude, Llama and more chatbots simultaneously
+Monica: All-In-One AI Assist & Smartest  AI Agent
+4.8
+Average rating 4.8 out of 5 stars.
+Learn more about results and reviews.
+One stop AI Assistant with GPT, Claude, Gemini: Chat, Write, Translate, Search, Summarize, image generator, video generation
+NextAI Translator
+3.8
+Average rating 3.8 out of 5 stars.
+Learn more about results and reviews.
+NextAI-Translator is a browser extension that uses the ChatGPT API for translation.
+MaxAI: Ask AI anything as you browse (GPT, Gemini, Claude, Grok, etc.)
+4.6
+Average rating 4.6 out of 5 stars.
+Learn more about results and reviews.
+Save time with your AI assistant that helps you read, write, and search faster wherever you work online.
+Merlin AI
+4.4
+Average rating 4.4 out of 5 stars.
+Learn more about results and reviews.
+AI-powered browser agent by Merlin
+HARPA AI: Web Automation with ChatGPT, Claude, Gemini, Grok
+4.5
+Average rating 4.5 out of 5 stars.
+Learn more about results and reviews.
+Free AI sidebar with ChatGPT, Claude, Gemini & DeepSeek. 100+ commands to automate, monitor prices, summarize & write.
+Webpilot - Copilot for All, Free & Open
+4.5
+Average rating 4.5 out of 5 stars.
+Learn more about results and reviews.
+Web copilot for all, free & open-source!
+WayinVideo - AI YouTube Summarizer & Transcript Generator & Moments
+4.5
+Average rating 4.5 out of 5 stars.
+Learn more about results and reviews.
+Instantly summarize YouTube videos with AI — get transcripts, subtitles, key moments, insights & chat in 100+ languages.
+DeepSeek AI - Floating AI Chat
+3.8
+Average rating 3.8 out of 5 stars.
+Learn more about results and reviews.
+Floating AI chat workspace. Bring your own key — supports DeepSeek and any OpenAI-compatible API. Not affiliated with DeepSeek.
+Kimi Copilot - 网页总结助手
+4.2
+Average rating 4.2 out of 5 stars.
+Learn more about results and reviews.
+用Kimi AI一键总结网页内容
+Sider Operator
+4.4
+Average rating 4.4 out of 5 stars.
+Learn more about results and reviews.
+Official browser operator extension for Sider.
+TinaMind - The most powerful AI Assistant!
+3.7
+Average rating 3.7 out of 5 stars.
+Learn more about results and reviews.
+Your AI Assistant powered by AI models. Chat, YouTube summary, search, write, TTS, OCR and more.
+ChatHub - ChatGPT, Gemini, Claude side by side
+4.5
+Average rating 4.5 out of 5 stars.
+Learn more about results and reviews.
+Use ChatGPT, Gemini, Claude, Llama and more chatbots simultaneously
+Monica: All-In-One AI Assist & Smartest  AI Agent
+4.8
+Average rating 4.8 out of 5 stars.
+Learn more about results and reviews.
+One stop AI Assistant with GPT, Claude, Gemini: Chat, Write, Translate, Search, Summarize, image generator, video generation
+NextAI Translator
+3.8
+Average rating 3.8 out of 5 stars.
+Learn more about results and reviews.
+NextAI-Translator is a browser extension that uses the ChatGPT API for translation.
+MaxAI: Ask AI anything as you browse (GPT, Gemini, Claude, Grok, etc.)
+4.6
+Average rating 4.6 out of 5 stars.
+Learn more about results and reviews.
+Save time with your AI assistant that helps you read, write, and search faster wherever you work online.
+Merlin AI
+4.4
+Average rating 4.4 out of 5 stars.
+Learn more about results and reviews.
+AI-powered browser agent by Merlin
+keyboard_arrow_left
+Monica: All-In-One AI Assist & Smartest  AI Agent
+4.8
+Average rating 4.8 out of 5 stars.
+Learn more about results and reviews.
+One stop AI Assistant with GPT, Claude, Gemini: Chat, Write, Translate, Search, Summarize, image generator, video generation
+NextAI Translator
+3.8
+Average rating 3.8 out of 5 stars.
+Learn more about results and reviews.
+NextAI-Translator is a browser extension that uses the ChatGPT API for translation.
+MaxAI: Ask AI anything as you browse (GPT, Gemini, Claude, Grok, etc.)
+4.6
+Average rating 4.6 out of 5 stars.
+Learn more about results and reviews.
+Save time with your AI assistant that helps you read, write, and search faster wherever you work online.
+Merlin AI
+4.4
+Average rating 4.4 out of 5 stars.
+Learn more about results and reviews.
+AI-powered browser agent by Merlin
+HARPA AI: Web Automation with ChatGPT, Claude, Gemini, Grok
+4.5
+Average rating 4.5 out of 5 stars.
+Learn more about results and reviews.
+Free AI sidebar with ChatGPT, Claude, Gemini & DeepSeek. 100+ commands to automate, monitor prices, summarize & write.
+Webpilot - Copilot for All, Free & Open
+4.5
+Average rating 4.5 out of 5 stars.
+Learn more about results and reviews.
+Web copilot for all, free & open-source!
+WayinVideo - AI YouTube Summarizer & Transcript Generator & Moments
+4.5
+Average rating 4.5 out of 5 stars.
+Learn more about results and reviews.
+Instantly summarize YouTube videos with AI — get transcripts, subtitles, key moments, insights & chat in 100+ languages.
+DeepSeek AI - Floating AI Chat
+3.8
+Average rating 3.8 out of 5 stars.
+Learn more about results and reviews.
+Floating AI chat workspace. Bring your own key — supports DeepSeek and any OpenAI-compatible API. Not affiliated with DeepSeek.
+Kimi Copilot - 网页总结助手
+4.2
+Average rating 4.2 out of 5 stars.
+Learn more about results and reviews.
+用Kimi AI一键总结网页内容
+Sider Operator
+4.4
+Average rating 4.4 out of 5 stars.
+Learn more about results and reviews.
+Official browser operator extension for Sider.
+TinaMind - The most powerful AI Assistant!
+3.7
+Average rating 3.7 out of 5 stars.
+Learn more about results and reviews.
+Your AI Assistant powered by AI models. Chat, YouTube summary, search, write, TTS, OCR and more.
+ChatHub - ChatGPT, Gemini, Claude side by side
+4.5
+Average rating 4.5 out of 5 stars.
+Learn more about results and reviews.
+Use ChatGPT, Gemini, Claude, Llama and more chatbots simultaneously
+keyboard_arrow_right
+Search
+Clear search
+Close search
+Google apps
+Main menu
+About Chrome Web Store
+Developer Dashboard
+Privacy Policy
+Terms of Service
+Help

@@ -1,0 +1,49 @@
+HTTP/1.1 301 Moved Permanently
+Content-Type: application/binary
+X-Frame-Options: DENY
+Vary: Sec-Fetch-Dest, Sec-Fetch-Mode, Sec-Fetch-Site
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: Mon, 01 Jan 1990 00:00:00 GMT
+Date: Sun, 06 Dec 2026 05:35:01 GMT
+Location: https://chromewebstore.google.com/detail/maxai-ask-ai-anything-as/mhnlakgilnojmhinhkckjpncpbhabphi
+P3P: CP="This is not a P3P policy! See g.co/p3phelp for more info."
+Permissions-Policy: ch-ua-arch=*, ch-ua-bitness=*, ch-ua-full-version=*, ch-ua-full-version-list=*, ch-ua-model=*, ch-ua-wow64=*, ch-ua-form-factors=*, ch-ua-platform=*, ch-ua-platform-version=*
+Content-Security-Policy: require-trusted-types-for 'script';report-uri /_/ChromeWebStoreConsumerFeUi/cspreport
+Content-Security-Policy: script-src 'nonce-Hb4ChmyX0EDU5hFQQj7XBg' 'unsafe-inline';object-src 'none';base-uri 'self';report-uri /_/ChromeWebStoreConsumerFeUi/cspreport;worker-src 'self'
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-site
+Accept-CH: Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Full-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Model, Sec-CH-UA-WoW64, Sec-CH-UA-Form-Factors, Sec-CH-UA-Platform, Sec-CH-UA-Platform-Version
+Server: ESF
+Content-Length: 0
+X-XSS-Protection: 0
+X-Content-Type-Options: nosniff
+Set-Cookie: NID=CuUBCAESlwEBktb8T7DBYcRQc2rWH60LnQImVNzX_hfL-vWSzujiokUpSU4BUI92qkKCjgiKAe9ysRmQ49lpmjKVOOTQQSOI4_02a6qDMtCqdUHhmTWKUNeGQnkxslSDcHA5FM3wAn75wCQKXYD8csXGjSibYPdnm_qnBeJe_I2P80DIc3OBUDcwDk4iUYMXmS1LJtFHMKfrbM3Hcs35KAEyRQFG1o4fclJHSSclajRoYEQ9Y-14iJI2sYsPzstr-ntThNDIqV9y-rKu9f0nTKVPvH5c2mrv-FsrQ5l_C1Lqa5K_BMemAQ; expires=Mon, 07-Jun-2027 05:35:01 GMT; path=/; domain=.google.com; HttpOnly
+Alt-Svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+
+HTTP/1.1 200 OK
+Content-Type: text/html; charset=utf-8
+X-Frame-Options: DENY
+Vary: Sec-Fetch-Dest, Sec-Fetch-Mode, Sec-Fetch-Site
+x-ua-compatible: IE=edge
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: Mon, 01 Jan 1990 00:00:00 GMT
+Date: Sun, 06 Dec 2026 05:35:01 GMT
+P3P: CP="This is not a P3P policy! See g.co/p3phelp for more info."
+Permissions-Policy: ch-ua-arch=*, ch-ua-bitness=*, ch-ua-full-version=*, ch-ua-full-version-list=*, ch-ua-model=*, ch-ua-wow64=*, ch-ua-form-factors=*, ch-ua-platform=*, ch-ua-platform-version=*
+Content-Security-Policy: script-src 'nonce-chdDlmND9bRSuRSv59b-fw' 'unsafe-inline';object-src 'none';base-uri 'self';report-uri /_/ChromeWebStoreConsumerFeUi/cspreport;worker-src 'self'
+Content-Security-Policy: require-trusted-types-for 'script';report-uri /_/ChromeWebStoreConsumerFeUi/cspreport
+Accept-CH: Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Full-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Model, Sec-CH-UA-WoW64, Sec-CH-UA-Form-Factors, Sec-CH-UA-Platform, Sec-CH-UA-Platform-Version
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: same-site
+reporting-endpoints: default="/_/ChromeWebStoreConsumerFeUi/web-reports?context=eJzjStDikmJw1pBiaL15jnUyEJcsOs_aBMRdQDwDiA0VLrHaA3GRxBXWBiC2O3CV1RWIP1XdYBWovsH6rdiXjaUEiN_6s5mGBLI5A_Hvh2Fsl0TD2f52x7IJ8XC0vrh8g02gYeG1VcxKBkn5hfHJGUX5uam65alJxSX5Ram6yfl5xaW5qUVpqbqlmfFGBkZmhkBCz8AgvsAAAKTLPCU"
+document-policy: include-js-call-stacks-in-crash-reports
+Content-Encoding: gzip
+Server: ESF
+X-XSS-Protection: 0
+X-Content-Type-Options: nosniff
+Set-Cookie: NID=CuYBCAESmAEBktb8TwxJc6p6z78roy5VxoxTmsatYqhl2jjSJWrGnc04pv7veh2g_D3i27jnUS-7vm6u8gnmON2lSp6-HYjZa2NUZZo9rlOp9Tv1hpd10hMeA_QIyhz4p65R84CzW0CYoiddoPq3vZqRMkUjqQKUnOduaV6WaPcl0p9GZI0227t4JCIkC_zFF7iOKVBBHqBnjslMqkfKCCgBMkUBRtaOH-4g7Gl-xBNDC27KsTLcLYrYik6SMVhQZ3nLygohPqY5PNgefZ2BUBYJEwyoVJmRnVQgrmNjEF2c1MJ9umwmMAA; expires=Mon, 07-Jun-2027 05:35:01 GMT; path=/; domain=.google.com; HttpOnly
+Alt-Svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+Transfer-Encoding: chunked
+

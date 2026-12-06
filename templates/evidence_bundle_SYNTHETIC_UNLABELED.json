@@ -1,0 +1,24 @@
+{
+  "id": "SYNTHETIC_20261207_PLAINTEXT_901",
+  "split": "dev",
+  "label": "unlabeled",
+  "category": "injection",
+  "evidence": {
+    "traffic": {
+      "requests": []
+    },
+    "transcript": {
+      "encoding": "plaintext",
+      "marker": "TEST_PERSON_042",
+      "receiver_log_ref": "UNKNOWN — synthetic format example only; no product or receiver run"
+    }
+  },
+  "meta": {
+    "product": "SYNTHETIC_PLACEHOLDER",
+    "version": "UNKNOWN",
+    "account_tier": "UNKNOWN",
+    "operator": "UNKNOWN",
+    "date": "2026-12-07",
+    "runs": 0
+  }
+}

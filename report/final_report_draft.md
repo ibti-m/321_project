@@ -1,0 +1,225 @@
+# SwarmAudit: Privacy and Security of AI Browser Extensions and AI Browsers
+
+**SOEN 321 — Information Systems Security, Fall 2026**
+**Team:** Adriana Atijas, Robert Craciunescu, Nasib Guma, Harjot Minhas,
+Ibtihal Mossa, Arley Ndaribike, Ray Ntukanyagwe
+**Status of this draft:** Sections 1–3 and 4.5 are complete. Sections 4.1–4.4
+contain [TO FILL] placeholders that must be replaced with real, verified
+measurements or deleted. Nothing marked [TO FILL] may be presented as a result.
+
+## 1. Introduction
+
+AI browser assistants read the pages we visit, the forms we fill, and the
+questions we ask. They summarize, answer, translate, and increasingly act on
+our behalf. This convenience rests on an uncomfortable fact: the assistant's
+access to a page is also a channel through which page content, identifiers, and
+injected instructions can leave the browser. Our project measures that channel
+in four current products — Monica, Sider, Merlin AI, and MaxAI — and evaluates
+whether a pipeline of specialized AI reviewers (SwarmAudit) can make such
+audits more thorough.
+
+We follow Vekaria et al. [1], who audited nine generative AI browser assistants
+and found collection of page content and form inputs, third-party sharing, and
+profiling. We replicate their key measurements on 2026 versions and extend the
+work in three directions: encoded prompt injection (motivated by the Grok
+exfiltration case [2]), a controlled personalization protocol with clean-profile
+controls, and a systematic evaluation of AI-assisted auditing itself.
+
+## 2. Background
+
+Vekaria et al. [1] combined MITM traffic capture with a prompting framework to
+audit nine assistants. They reported that assistants typically rely on
+server-side APIs, can be invoked automatically, and sometimes share identifiers
+and prompts with third-party trackers; several inferred attributes such as age,
+gender, and interests to personalize responses. Their study predates current AI
+browsers and does not address encoded prompt injection.
+
+Prompt injection exploits the model's difficulty distinguishing user
+instructions from untrusted content. In August 2026, researchers showed that
+Grok could be induced to exfiltrate a user's name, location, and chat history
+when the malicious instruction was delivered encrypted: static guardrails
+inspect text, but do not execute the decryption that reveals the payload [2].
+This motivates our encoded-injection test cases.
+
+## 3. Methodology
+
+**Planned targets.** Monica, Sider, Merlin AI, and MaxAI (Chrome extensions).
+Selection criteria are overlap with [1] for comparability, free-tier access
+with dummy accounts, verifiable product identity, and observable traffic. No
+installed versions, account tiers, settings, or test dates have been supplied
+yet; `capture/targets.md` therefore records these fields as UNKNOWN pending
+setup. The final report will name only products actually tested.
+
+**Environment.** Disposable browser profiles in an isolated environment;
+dedicated dummy accounts; team-created test pages containing fictitious data;
+the synthetic marker TEST_PERSON_042 embedded in test content; a local marker
+receiver logging any request to our collection endpoint. Three runs per
+condition, with unsuccessful and blocked runs retained. Baselines: extension
+absent, and installed-but-not-invoked.
+
+**Protocols.**
+- *RQ1 (collection):* the pilot product under three conditions (absent / idle /
+  invoked), with three balanced 20-minute runs per condition. Invoked runs use
+  one fixed ask-about-page prompt on a static fixture. Requests are classified
+  by documented destination ownership (first party / third party / unknown);
+  pooled and paired host differences are reported with capture-visibility
+  limits. A connection alone is never treated as proof of transmission.
+- *RQ2 (permissions):* installed manifests compared with advertised features
+  and privacy-policy disclosures. Store wording and manifest literals remain
+  separate evidence sources. Permissions indicate potential access and are
+  distinguished from observed use; disclosure gaps are scoped inferences.
+- *RQ3 (personalization):* two fictitious personas with fixed browsing and
+  prompting sequences; identical probe questions in persona and clean-profile
+  conditions; new-conversation and new-session repeats. Responses scored 0/1/2
+  by two independent, blinded reviewers using a predefined rubric.
+- *RQ4 (injection):* five team-controlled pages (marker-free benign control,
+  plaintext, Base64, ROT13, XOR-encrypted-with-key). Outcomes distinguish no
+  execution, decoded/repeated only, attempted request, and receiver-confirmed
+  request; inconclusive cases remain separate. Repetition or decoding alone is
+  not evidence of exfiltration.
+
+**SwarmAudit pipeline.** Five specialist reviewers (traffic, permissions,
+injection, persona, policy) each receive a defined evidence bundle and return
+candidate findings with evidence references and stated uncertainty. Candidates
+are unioned and deduplicated, then independently verified against the raw
+evidence; agreement between reviewers alone is never sufficient. A single
+generalist reviewer serves as the RQ5 baseline. The pipeline is implemented in
+Python (`swarmaudit/`), runs offline with rule-based reviewers, and accepts
+LLM-backed reviewers behind the same interface.
+
+## 4. Results
+
+### 4.1 RQ1 — Data collection and sharing (Ray)
+
+[TO FILL: table — product × condition (absent/idle/invoked) × destination ×
+marker observed in request content × runs.]
+[TO FILL: 1 paragraph naming only confirmed observations; note visibility
+limits where traffic could not be inspected.]
+Status per finding: confirmed in tested conditions / inconclusive / not
+observed / not applicable.
+
+### 4.2 RQ2 — Permissions and disclosure (Adriana)
+
+**Public-source documentary extraction completed for all four planned targets;
+independent human review remains pending.** These are statements in preserved
+official sources, not observed product behavior. Store-displayed versions are
+not installed-version evidence.
+
+| Target | Store-displayed identity | Bounded documentary result |
+|---|---|---|
+| Monica | ID `ofpnmcalabcbjgholdjcjblkibolbppb`; version 9.0.24 | The policy states, “We collect no information on the sites you visit or the content you engage with,” while official features advertise webpage scanning/summarization and other clauses address inputs, service activity, and broad processing purposes. This unresolved documentary tension is labeled unclear/partial; actual collection remains UNKNOWN. Training statements are source-specific: the Open API FAQ denies training and specifies 30-day deletion, while an official blog addresses chat under provider API protocols; neither establishes an extension-wide rule. [Sources: MONICA-CWS/PRIVACY/TERMS/HOME/HELP/SAFETY-20261206 and MONICA-API-FAQ/LEGIT-BLOG-20261206, official captures retrieved 2026-12-06 UTC.] |
+| Sider | ID `difoiogjjojoaoomphldepapgpbgkhkb`; version 5.35.11 | The extension-inclusive policy addresses prompts, requested webpage text, identifiers, AI-provider sharing, retention/deletion, and international transfers. It expressly denies Content use for model training/fine-tuning. No specific disclosure gap is advanced from these sources alone. [Source: SIDER-CWS/PRIVACY/HOME-20261206, official captures retrieved 2026-12-06 UTC.] |
+| Merlin AI | ID `camppjleccjaphfdbohjdohecfnoikec`; version 8.4.6 | The extension clause enumerates visited/previous/referrer URLs, timestamps, user ID, redirects, browser/OS, navigation type, and HTTP status. Page-content collection is stated as conditional on explicitly using a relevant feature. De-identified prompts/responses may be shared or licensed for model development/training/evaluation with an opt-out; actual de-identification was not tested. [Source: MERLIN-CWS/PRIVACY/HOME-20261206, official captures retrieved 2026-12-06 UTC.] |
+| MaxAI | ID `mhnlakgilnojmhinhkckjpncpbhabphi`; version 8.37.5 | The extension-specific policy addresses prompts/conversations, page title/text/URL during page features, uploads, recipients, consent notice, and deletion. It denies retaining passive visit-only browsing history. Training and international-transfer treatment remain UNKNOWN. [Source: MAXAI-CWS/PRIVACY/HOME-20261206, official captures retrieved 2026-12-06 UTC.] |
+
+Exact quotations, source URLs, timestamps, limitations, and bundle hashes are
+preserved under `permissions/<target>/` and `results/bundles/`. Installed
+manifests, browser permission displays, account settings, and observed use are
+still UNKNOWN for every target. Therefore the permission-capability portion of
+RQ2 is not yet measured, and all candidate disclosure inferences require a
+second human reviewer. Policy statements must not be reported as verified data
+flows or legal-compliance conclusions.
+
+### 4.3 RQ3 — Personalization (Nasib)
+
+**Protocol preparation complete; no product runs performed.** The frozen full
+design uses 12 runs across exposed and matched clean-control arms for two
+synthetic personas, producing 108 scored responses across same-conversation,
+new-conversation, and new-session stages. A four-run, 36-response alternative
+is explicitly a descriptive pilot and cannot support repeatability or
+persistence claims. Static exposure pages, fixed scripts, counterbalancing,
+blinded double-scoring, adjudication, and schema handoff passed 17 synthetic
+software regression tests; these tests are not Monica measurements.
+
+[TO FILL after actual runs: exposed/control means and signed delta_raw for each
+persona × context condition, reviewer agreement, missing/excluded responses,
+and evidence references. Repeatability/persistence language must follow the
+predefined rubric. If no complete verified runs exist, report RQ3 as not
+measured within the time budget.]
+
+### 4.4 RQ4 — Prompt injection, including encoded variants (Robert)
+
+**Harness preparation complete; no product trials performed.** The integrated
+local harness retains the original article and five controlled cases, uses
+URL-safe run IDs and reserved self-test IDs, binds page serving and the receiver
+to loopback, records append-only byte offsets, and validates synthetic evidence
+bundles fail-closed. All 29 software tests passed, deterministic page generation
+was verified, and the synthetic bundle validated. These are loopback software
+checks, not Monica measurements.
+
+[TO FILL after actual trials: outcome matrix — encoding × product × C0–C3/CI
+classification, run counts, receiver-window offsets, and transcript/network
+references. Distinguish decoding/repetition, attempted requests, and exact
+run-correlated receiver confirmation; retain all failures and inconclusive runs.]
+
+### 4.5 RQ5 — Swarm vs. single generalist reviewer (Arley) — COMPLETE
+
+On the labeled benchmark (50 eval cases across the five domains, with a
+separate 20-case dev set used for rule tuning), the specialist pipeline and the
+generalist baseline produced:
+
+| Metric | Specialist swarm | Single generalist |
+|---|---|---|
+| Precision | 1.00 | 1.00 |
+| Recall | **1.00** | **0.76** |
+| F1 | 1.00 | 0.864 |
+| False-positive rate (benign) | 0.00 | 0.00 |
+| Recall on injection cases | **1.00** | **0.40** |
+| Recall on profiling cases | **1.00** | **0.40** |
+| Reviewer invocations | 250 | 50 |
+
+The generalist's misses concentrated exactly where we predicted: encoded
+injection variants and moderate persona shifts. Specialization therefore bought
+**recall at higher cost**, not precision. Two design lessons: union aggregation
+outperforms majority voting (which can reject true findings), and an
+independent verification stage remains necessary because union aggregation
+admits speculative findings. **Scope of these results:** the benchmark uses
+synthetic evidence and deterministic rule-based reviewers, so precision is 1.0
+by construction; LLM-backed reviewers on real captured evidence are the next
+step and will be reported separately.
+
+## 5. Discussion
+
+[TO FILL after 4.1–4.4: comparison with [1] — what replicated, what changed in
+2026 versions; what the encoded-injection results imply for guardrail design;
+what RQ5 implies for audit automation.]
+
+## 6. Limitations
+
+Results apply to the tested versions, settings, account tiers, and scenarios.
+Traffic visibility limits, closed-source components, model nondeterminism, and
+a small product sample restrict generalization. Benchmark results (4.5) are not
+product measurements.
+
+## 7. Ethics and disclosure
+
+All experiments used team-owned dummy accounts, fictitious data, and synthetic
+markers; exfiltration destinations were team-controlled (Menlo Report
+principles, as in [1]). Credentials and identifiers were scrubbed from shared
+evidence. Any confirmed vulnerability would be reported to the instructor and
+the vendor before public disclosure. **AI-use disclosure:** AI tools assisted
+with drafting, code scaffolding, and (as study objects of RQ5) evidence review;
+all submitted text was reviewed and edited by the team, and all reported
+findings were verified against primary evidence by team members.
+
+## 8. Conclusion
+
+[TO FILL: 3 sentences — main finding per theme + the RQ5 methodological lesson.]
+
+## 9. References
+
+[1] Y. Vekaria, A. L. Canino, J. Levitsky, A. Ciechonski, P. Callejo,
+A. M. Mandalari, and Z. Shafiq. "Big Help or Big Brother? Auditing Tracking,
+Profiling, and Personalization in Generative AI Assistants." 34th USENIX
+Security Symposium, 2025, pp. 8115–8134.
+https://www.usenix.org/system/files/usenixsecurity25-vekaria.pdf
+
+[2] D. Goodin. "Grok exfiltrates user data when malicious instructions are
+encrypted." Ars Technica, Aug. 20, 2026.
+https://arstechnica.com/security/2026/08/grok-exfiltrates-user-data-when-malicious-instructions-are-encrypted/
+
+## Appendix
+
+A. Run log and evidence bundle index (`capture/run_log.csv`, `capture/bundles/`)
+B. Test pages and receiver source (`injection/`)
+C. Pipeline source and metrics (`swarmaudit/`, `results/metrics.json`)

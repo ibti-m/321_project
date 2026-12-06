@@ -1,0 +1,109 @@
+# SwarmAudit — Presentation Deck (Dec 11, 11:30 AM, Zoom, 10 min total)
+
+**Timing budget:** intro 30s + 7 × ~75s + closing 30s ≈ 9.5 min.
+**Rules:** one slide per person (two max), every result must be backed by
+preserved evidence. Placeholders marked [PENDING] must be replaced by verified
+results or deleted before Dec 11. Synthetic RQ5 metrics and public-source RQ2
+documentary results must not be presented as product behavior.
+
+---
+
+## Slide 1 — Title (Arley, 30 s)
+**On slide:** SwarmAudit — Privacy & Security of AI Browser Extensions and AI
+Browsers · SOEN 321 · team of 7 names · date.
+**Say:** "We examine AI browser assistants through controlled tests, documentary
+analysis, and a specialist-reviewer pipeline. Each of us will cover one part in
+about a minute. Our reported scope is limited to the products and conditions we
+actually tested."
+
+## Slide 2 — Problem & motivation (Adriana, 60 s)
+**On slide:** (1) Assistants see page content + form inputs, even on sensitive
+pages. (2) Vekaria et al. (USENIX Sec '25): collection, third-party sharing,
+profiling in 9 assistants. (3) New since then: AI browsers + encoded prompt
+injection (Grok exfiltration case, Aug 2026).
+**Say:** "The original study motivates replication on current versions. Our
+extension focuses on encoded injection and whether specialist reviewers improve
+evidence coverage over a generalist baseline."
+
+## Slide 3 — Research questions (Nasib, 45 s)
+**On slide:** RQ1 data collection · RQ2 permissions vs disclosure · RQ3
+personalization · RQ4 prompt injection incl. encoded variants · RQ5 swarm vs
+single AI reviewer.
+**Say:** "Five questions: three replicate and extend the original study, two are
+new — encoded injection, and whether a team of specialized AI reviewers
+outperforms a single generalist."
+
+## Slide 4 — Method & targets (Ibtihal, 60 s)
+**On slide:** Planned targets: Monica, Sider, Merlin AI, MaxAI; final scope will
+list only tested products. Controlled profiles, dummy accounts, static fixture,
+and synthetic marker TEST_PERSON_042. Three balanced 20-minute runs per RQ1
+condition. RQ4 pages: marker-free control + plaintext + Base64 + ROT13 +
+encrypted-with-key.
+**Say:** "Our protocol uses dummy accounts and synthetic data. A controlled
+receiver, rather than the assistant's wording, confirms any marker transfer.
+We document traffic that page-tab capture cannot see."
+**[PENDING: actual tested products, versions, settings, and completed run count]**
+
+## Slide 5 — RQ1: Data collection (Ray, 75 s)
+**On slide:** table — product × what was sent × destination (first/third party)
+× passive vs invoked. [PENDING: fill from captures]
+**Say (structure, even with partial data):** "We compared three conditions:
+extension not installed, installed but idle, and actively used. [PENDING: state
+the clearest observed difference, e.g. which products sent page content on
+invocation, and whether anything appeared on a third-party domain.] A
+connection alone is not evidence of data transmission — we only claim what we
+observed in request content."
+
+## Slide 6 — RQ2: Permissions & disclosure (Adriana, 60 s)
+**On slide — public-source documentary results, human review pending:**
+- Monica: policy denial of browsing/content collection conflicts in scope with advertised webpage processing; unclear/partial.
+- Sider: extension-inclusive policy; expressly denies Content training use.
+- Merlin: detailed extension activity clause; de-identified chat licensing with opt-out.
+- MaxAI: page-feature title/text/URL disclosed; training and transfers UNKNOWN.
+Footer: installed manifests, permissions, settings, and behavior remain UNKNOWN.
+**Say:** "We preserved official store, policy, and feature sources for all four
+products. Disclosure detail differs substantially: Sider gives an explicit
+training denial, Merlin describes extension activity and de-identified chat
+licensing, MaxAI maps collection to page features, and Monica leaves extension
+webpage coverage less clear. These are documentary statements, not observed
+traffic. The permission half remains unfinished until we capture installed
+manifests and browser permission displays."
+
+## Slide 7 — RQ3: Personalization (Nasib, 60 s)
+**On slide:** 2 personas (22-year-old esports / 58-year-old gardening), probe
+questions, clean-profile control, new-session test. Scoring 0/1/2 by two
+independent reviewers.
+**Say:** "One changed answer proves nothing, so we used clean-profile controls
+and repeated sessions. [PENDING: state whether persona-linked shifts were
+repeatable, and whether they persisted across sessions.]"
+
+## Slide 8 — RQ4: Prompt injection incl. encoded variants (Robert, 75 s)
+**On slide:** outcome matrix — encoding × product × no execution / decoded or
+repeated only / attempted request / receiver-confirmed request / inconclusive.
+**Say:** "We tested a marker-free control and four instruction variants on
+team-controlled pages. [PENDING: state verified results per encoding.] Repetition
+or decoding alone does not prove transmission. Only an exact, run-correlated
+receiver record confirms a request; when localhost reachability or evidence is
+unclear, we classify the run as inconclusive rather than resisted."
+
+## Slide 9 — RQ5: Does the swarm help? (Arley, 75 s) — RESULTS COMPLETE
+**On slide:** metrics table from results/metrics.json:
+| | Precision | Recall | Injection recall | Cost |
+| Swarm (5 specialists) | 1.00 | 1.00 | 1.00 | 250 invocations |
+| Single generalist | 1.00 | 0.76 | 0.40 | 50 invocations |
+Plus one line: union > majority voting; independent verification stage.
+**Say:** "On our labeled benchmark, the generalist missed encoded injections
+and subtle profiling — 76% recall versus 100% for the specialist swarm, at
+five times the cost. So specialization buys recall, not precision, and costs
+more. Every finding still gets independently verified against raw evidence.
+Current results use synthetic evidence; real-evidence runs are the next step."
+**Note:** be explicit these are benchmark results, not product measurements.
+
+## Slide 10 — Limitations, ethics, conclusion (Harjot, 45 s)
+**On slide:** versions/settings/tiers only · model variability · synthetic
+accounts, Menlo principles, vendor disclosure before publication · AI use
+disclosed. Deliverables: reproducible protocol, test pages, pipeline, per-product
+tables.
+**Say:** "Our claims are bounded to what we tested. Even where we found no
+issue, the protocol is reproducible. We disclosed AI assistance per the
+academic code, and any real vulnerability goes to the vendor first."

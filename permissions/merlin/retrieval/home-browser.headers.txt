@@ -1,0 +1,45 @@
+HTTP/1.1 308 Permanent Redirect
+Date: Sun, 06 Dec 2026 05:43:02 GMT
+Content-Type: text/plain
+Transfer-Encoding: chunked
+Connection: keep-alive
+Cache-Control: public, max-age=0, must-revalidate
+location: https://www.getmerlin.in/
+refresh: 0;url=https://www.getmerlin.in/
+Server: cloudflare
+strict-transport-security: max-age=63072000
+x-vercel-id: yul1::zntj9-1796535782759-880464e794fa
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=ii2X0aXsxFaIIsLO9suUn9Ja9wLv5joNiO1ivXbr7NjB6U0iVa1mCt3M0pgLnsYh8DU5%2FJWUBoLBVYSc2kORBu870YNIot6NVZVrZriP7fRNCx2LH%2Bp0Rd8amAUGWg%3D%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+CF-RAY: a658f881da21ac8d-YYZ
+
+HTTP/1.1 200 OK
+Date: Sun, 06 Dec 2026 05:43:02 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Age: 3246
+Cache-Control: public, max-age=0, must-revalidate
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=BhbI0UMYmuV2Ibwk6d4p%2F6NNtZE%2BZJLVkRehcvQVly0o2G4cPh5Dg4Ha9TU837kOISulBa%2FXVYeqt8aoU8clOGsgZRnJAgk8n0vNBn%2FGH6r78g0h3C46C7MisC21D4zR6Jc%3D"}]}
+link: <https://www.getmerlin.in/bg>; rel="alternate"; hreflang="bg", <https://www.getmerlin.in/cs>; rel="alternate"; hreflang="cs", <https://www.getmerlin.in/da>; rel="alternate"; hreflang="da", <https://www.getmerlin.in/de>; rel="alternate"; hreflang="de", <https://www.getmerlin.in/>; rel="alternate"; hreflang="en", <https://www.getmerlin.in/es>; rel="alternate"; hreflang="es", <https://www.getmerlin.in/fi>; rel="alternate"; hreflang="fi", <https://www.getmerlin.in/fr>; rel="alternate"; hreflang="fr", <https://www.getmerlin.in/hu>; rel="alternate"; hreflang="hu", <https://www.getmerlin.in/id>; rel="alternate"; hreflang="id", <https://www.getmerlin.in/it>; rel="alternate"; hreflang="it", <https://www.getmerlin.in/ja>; rel="alternate"; hreflang="ja", <https://www.getmerlin.in/ko>; rel="alternate"; hreflang="ko", <https://www.getmerlin.in/nb>; rel="alternate"; hreflang="nb", <https://www.getmerlin.in/nl>; rel="alternate"; hreflang="nl", <https://www.getmerlin.in/pl>; rel="alternate"; hreflang="pl", <https://www.getmerlin.in/pt>; rel="alternate"; hreflang="pt", <https://www.getmerlin.in/ro>; rel="alternate"; hreflang="ro", <https://www.getmerlin.in/ru>; rel="alternate"; hreflang="ru", <https://www.getmerlin.in/sv>; rel="alternate"; hreflang="sv", <https://www.getmerlin.in/tr>; rel="alternate"; hreflang="tr", <https://www.getmerlin.in/uk>; rel="alternate"; hreflang="uk", <https://www.getmerlin.in/zh-CN>; rel="alternate"; hreflang="zh-CN", <https://www.getmerlin.in/zh-Hant>; rel="alternate"; hreflang="zh-Hant", <https://www.getmerlin.in/>; rel="alternate"; hreflang="x-default"
+Server: cloudflare
+Set-Cookie: NEXT_LOCALE=en; Path=/; Expires=Mon, 06 Dec 2027 05:43:02 GMT; Max-Age=31536000; SameSite=lax
+Set-Cookie: __Secure-next-auth.session-token=; Path=/; Expires=Thu, 01 Jan 1970 00:00:00 GMT; Secure; HttpOnly; SameSite=Lax; Priority=high
+Set-Cookie: __Secure-next-auth.csrf-token=; Path=/; Expires=Thu, 01 Jan 1970 00:00:00 GMT; Secure; HttpOnly; SameSite=Lax; Priority=high
+Set-Cookie: __Host-authjs.csrf-token=79d2d55d737f2e0418db24c6c6ad222bf415d5b1e4237ed23950a274ff9a312a%7Cab5dee3ab3575123fad50e1f871152c618b513341739120211dbdb8e0211474d; Path=/; HttpOnly; Secure; SameSite=Lax
+Set-Cookie: __Secure-authjs.callback-url=https%3A%2F%2Fwww.getmerlin.in; Domain=.getmerlin.in; Path=/; HttpOnly; Secure; SameSite=Lax
+strict-transport-security: max-age=63072000
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+vary: accept-encoding
+x-matched-path: /en
+x-nextjs-prerender: 1
+x-nextjs-stale-time: 300
+x-powered-by: Next.js
+x-vercel-cache: HIT
+x-vercel-id: yul1::iad1::9gs4s-1796535782879-6effeb3f2a6a
+cf-cache-status: DYNAMIC
+Content-Encoding: br
+CF-RAY: a658f882be1236a1-YYZ
+

@@ -1,0 +1,120 @@
+{
+  "target": "Sider",
+  "bundle_created_utc": "2026-12-06T05:46:55.465910+00:00",
+  "capture_scope": "Public web primary-source retrieval only; not a controlled installation or browser-UI capture.",
+  "store_listing_identity": {
+    "display_name": "Sider: AI Sidebar with Chat & Browser Agent - ChatGPT, Claude, Gemini",
+    "extension_id": "difoiogjjojoaoomphldepapgpbgkhkb",
+    "developer_or_publisher_display": "Vidline Inc.",
+    "displayed_version": "5.35.11",
+    "displayed_updated": "December 2, 2026",
+    "evidence_id": "SIDER-CWS-20261206",
+    "status": "FACT — store-displayed values only"
+  },
+  "installed_version": "UNKNOWN",
+  "installed_manifest": "UNKNOWN — no installed manifest supplied or captured",
+  "manifest_version": "UNKNOWN",
+  "manifest_sha256": "UNKNOWN",
+  "install_dialog": "UNKNOWN — not captured",
+  "store_permissions_display": "UNKNOWN — no dedicated permissions display captured",
+  "browser_environment": "UNKNOWN — public web retrieval only",
+  "account_tier_and_settings": "UNKNOWN",
+  "observed_collection": "UNKNOWN — no behavioral test performed",
+  "capturer": "Kimi Work agent, public web retrieval",
+  "sources": [
+    {
+      "evidence_id": "SIDER-CWS-20261206",
+      "title": "Chrome Web Store listing",
+      "requested_url": "https://chromewebstore.google.com/detail/difoiogjjojoaoomphldepapgpbgkhkb",
+      "final_url": "https://chromewebstore.google.com/detail/sider-ai-sidebar-with-cha/difoiogjjojoaoomphldepapgpbgkhkb",
+      "retrieved_utc": "2026-12-06T05:35:01.651350+00:00",
+      "capture_method": "curl -L --compressed; browser User-Agent and Accept-Language used where documented; raw HTML plus visible-text derivative",
+      "http_status": 200,
+      "artifacts": [
+        {
+          "path": "results\\bundles\\SIDER_difoiogjjojoaoomphldepapgpbgkhkb_20261206T053358Z\\rq2\\listing\\listing.html",
+          "sha256": "1a9d78744ef488d8492bfb460c72e2bbb0fdb2668ab3152f3bbd19bae45a04d7",
+          "bytes": 932870,
+          "kind": "raw_html"
+        },
+        {
+          "path": "results\\bundles\\SIDER_difoiogjjojoaoomphldepapgpbgkhkb_20261206T053358Z\\rq2\\listing\\listing.headers.txt",
+          "sha256": "811cf9130d6b308f7df2747422710e7cdb3a0d1223a20ef38a8c3c1a985bffec",
+          "bytes": 3922,
+          "kind": "http_headers"
+        },
+        {
+          "path": "results\\bundles\\SIDER_difoiogjjojoaoomphldepapgpbgkhkb_20261206T053358Z\\rq2\\listing\\listing.visible_text.txt",
+          "sha256": "d6c2bebc20b9456bd3d34794e3d7b6bdbfd4c81191c50db7b5e54754c41f50bd",
+          "bytes": 14779,
+          "kind": "derived_visible_text"
+        }
+      ]
+    },
+    {
+      "evidence_id": "SIDER-PRIVACY-20261206",
+      "title": "Official privacy policy linked by store",
+      "requested_url": "https://sider.ai/privacy.html",
+      "final_url": "https://sider.ai/policies/privacy",
+      "retrieved_utc": "2026-12-06T05:40:13.073902+00:00",
+      "capture_method": "curl -L --compressed; browser User-Agent and Accept-Language used where documented; raw HTML plus visible-text derivative",
+      "http_status": 200,
+      "artifacts": [
+        {
+          "path": "results\\bundles\\SIDER_difoiogjjojoaoomphldepapgpbgkhkb_20261206T053358Z\\rq2\\policy\\privacy.html",
+          "sha256": "03724660da4f637ae5cf14cdb81b41c4de56530cdfbdbcb6896448343922da2e",
+          "bytes": 818808,
+          "kind": "raw_html"
+        },
+        {
+          "path": "results\\bundles\\SIDER_difoiogjjojoaoomphldepapgpbgkhkb_20261206T053358Z\\rq2\\policy\\privacy.headers.txt",
+          "sha256": "315c910e44588274fa370a3fa6722d2ecfda00c1f66cafba5addbd3f2031dde4",
+          "bytes": 2411,
+          "kind": "http_headers"
+        },
+        {
+          "path": "results\\bundles\\SIDER_difoiogjjojoaoomphldepapgpbgkhkb_20261206T053358Z\\rq2\\policy\\privacy.visible_text.txt",
+          "sha256": "bc6e2bc803f9c1c78335b9eddf8d8855db805e7e9540b4eb86a8771151a9cff5",
+          "bytes": 20687,
+          "kind": "derived_visible_text"
+        }
+      ]
+    },
+    {
+      "evidence_id": "SIDER-HOME-20261206",
+      "title": "Official homepage linked by store",
+      "requested_url": "https://sider.ai",
+      "final_url": "https://sider.ai/",
+      "retrieved_utc": "2026-12-06T05:42:52.323631+00:00",
+      "capture_method": "curl -L --compressed; browser User-Agent and Accept-Language used where documented; raw HTML plus visible-text derivative",
+      "http_status": 200,
+      "artifacts": [
+        {
+          "path": "results\\bundles\\SIDER_difoiogjjojoaoomphldepapgpbgkhkb_20261206T053358Z\\rq2\\features\\home.html",
+          "sha256": "65699a946f7d4ab818b46dff3219314b8acb347e4b65d0d5096ecdd7cb2eb3d1",
+          "bytes": 1083390,
+          "kind": "raw_html"
+        },
+        {
+          "path": "results\\bundles\\SIDER_difoiogjjojoaoomphldepapgpbgkhkb_20261206T053358Z\\rq2\\features\\home.headers.txt",
+          "sha256": "9f78b33022b5a22bd343c8699ef4b0ba6dfcf56fae2039caccbc448c7e45a9ec",
+          "bytes": 1555,
+          "kind": "http_headers"
+        },
+        {
+          "path": "results\\bundles\\SIDER_difoiogjjojoaoomphldepapgpbgkhkb_20261206T053358Z\\rq2\\features\\home.visible_text.txt",
+          "sha256": "2f73a0ff17433319ce502703a2673be47f35cd448970223ceeee67c67d7bf318",
+          "bytes": 10999,
+          "kind": "derived_visible_text"
+        }
+      ]
+    }
+  ],
+  "retrieval_failures_and_limits": [
+    "Initial curl requests without browser headers returned HTTP 403 for https://sider.ai/privacy.html and https://sider.ai/. Browser-header retries returned HTTP 200 and are the evidence used.",
+    "FetchURL rendered https://sider.ai/privacy.html with older-looking text before the raw current capture; only the HTTP 200 raw capture redirected to https://sider.ai/policies/privacy is used for extraction.",
+    "No rendered-browser screenshots or install prompts were captured.",
+    "All disclosure inferences require independent human review."
+  ],
+  "independent_review": "PENDING"
+}

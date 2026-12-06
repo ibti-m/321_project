@@ -1,0 +1,32 @@
+HTTP/1.1 200 OK
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Cache-Control: no-store, no-cache, must-revalidate, proxy-revalidate, max-age=0
+Cf-Cache-Status: HIT
+Cf-Ray: a65a3ac82e6fa296-YUL
+Content-Security-Policy: worker-src 'self' blob:; object-src 'none'; base-uri 'self'; upgrade-insecure-requests; frame-ancestors 'self' https://dashboard.mintlify.com https://app.mintlify.com; form-action 'self'; default-src 'self' https:; script-src 'self' 'unsafe-inline' 'unsafe-eval' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: blob: https:; font-src 'self' data: https:; media-src 'self' data: blob: https:; frame-src 'self' blob: https:; connect-src 'self' data: https: wss:;
+Date: Sun, 06 Dec 2026 09:23:03 GMT
+Expires: 0
+Last-Modified: Sun, 06 Dec 2026 09:23:03 GMT
+Link: </docs/_mintlify/assets/index-CyB3qByN.css?dpl=dpl_2Ja9WRbxdgSB12oQLm2PJEkKFtyF>; rel=preload; as=style; crossorigin, </docs/_mintlify/assets/index-BQXivKHk.js?dpl=dpl_2Ja9WRbxdgSB12oQLm2PJEkKFtyF>; rel=modulepreload; crossorigin; fetchpriority=low, </docs/_mintlify/assets/fonts/inter/Inter-latin.woff2>; rel=preload; as=font; type=font/woff2; crossorigin, </docs/llms.txt>; rel="llms-txt", </docs/llms-full.txt>; rel="llms-full-txt", </docs/.well-known/api-catalog>; rel="api-catalog", </docs/.well-known/mcp/server-card.json>; rel="mcp-server-card", </docs/.well-known/agent-card.json>; rel="agent-card", </docs/.well-known/agent-skills/index.json>; rel="agent-skills", </docs/en/faq.md>; rel="alternate"; type="text/markdown"
+Pragma: no-cache
+Server: Vercel
+Server-Timing: data;dur=675, mdx;dur=29, render;dur=10, total;dur=718
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Vary: accept, accept-encoding, User-Agent
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+X-Llms-Txt: /docs/llms.txt
+X-Mint-Proxy-Version: 1.0.0-prod
+X-Mintlify-Client-Version: 0.0.4453
+X-Served-Version: dpl_2Ja9WRbxdgSB12oQLm2PJEkKFtyF
+X-Vercel-Cache: BYPASS
+X-Vercel-Id: yul1:iad1::iad1::zm24r-1796548983036-16faab521c9a
+X-Vercel-Project-Id: prj_qLbcBKz7xH7FMLPokJgiafgACigN
+X-Version: dpl_2Ja9WRbxdgSB12oQLm2PJEkKFtyF
+X-Cache: Miss from cloudfront
+Via: 1.1 421f55bf919c48fdb315cf78c5d6e1dc.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: YUL62-P1
+X-Amz-Cf-Id: c-z0SD58doRC9F80MqaacFxEr3FWuVuXLn_WtIo_MkWeQ9z2WugPGA==
+
