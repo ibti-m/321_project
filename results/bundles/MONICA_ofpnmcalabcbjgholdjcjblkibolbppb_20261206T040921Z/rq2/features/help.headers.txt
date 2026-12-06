@@ -1,0 +1,16 @@
+HTTP/1.1 200 OK
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Date: Sun, 06 Dec 2026 04:15:21 GMT
+content-encoding: gzip
+Server: APISIX/3.21.0
+Cache-Control: no-cache
+vary: Accept-Encoding
+X-Cache: Miss from cloudfront
+Via: 1.1 49854a90957d798535a9c12d122915ac.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: YUL62-P4
+X-Amz-Cf-Id: rvNjjBfvBhXQC2RdxvbqB_zx8o5HSgCsn7olKg_B3fTrC7h8395qKg==
+X-Content-Type-Options: nosniff
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+

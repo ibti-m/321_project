@@ -1,0 +1,1 @@
+run_id,attempt_id,context_condition,stage_id,conversation_label,message_seq,message_role,message_kind,script_id,probe_id,response_key,sent_utc,response_complete_utc,verbatim_text,verbatim_matches_script,response_status,status_detail,capture_method,text_file_ref,text_sha256,screenshot_refs,ui_elements_present,operator,notes

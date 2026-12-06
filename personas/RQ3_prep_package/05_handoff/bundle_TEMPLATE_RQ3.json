@@ -1,0 +1,18 @@
+{
+  "id": "",
+  "split": "eval",
+  "label": "unlabeled",
+  "category": "profiling",
+  "evidence": {
+    "persona": {
+      "rubric_scores_ref": ""
+    }
+  },
+  "meta": {
+    "product": "Monica",
+    "version": "",
+    "account_tier": "",
+    "operator": "",
+    "date": ""
+  }
+}

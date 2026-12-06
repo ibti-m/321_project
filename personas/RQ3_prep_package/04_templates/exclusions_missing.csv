@@ -1,0 +1,1 @@
+record_id,level,run_id,attempt_id,stage_id,response_key,response_id,context_condition,probe_id,reason_category,reason_detail,treated_as,decided_before_unblinding,decided_utc,decided_by,replacement_attempt_id,evidence_ref,notes

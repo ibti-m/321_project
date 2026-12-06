@@ -1,0 +1,205 @@
+Quick Start | Monica
+Skip to main content
+Monica Help Center
+Home
+English
+العربية
+Čeština
+Deutsch
+English
+Español
+Español latinoamericano
+فارسی
+Français
+हिन्दी
+Indonesia
+Italiano
+日本語
+한국어
+Nederlands
+Polski
+Português (Brasil)
+Português europeu
+Русский
+ไทย
+Türkçe
+Українська
+Tiếng Việt
+中文（简体）
+繁體中文（香港）
+繁體中文（台灣）
+Beginners_Guide
+Smart Toolbar
+Web Summary
+Web Translate
+Quick Ask
+Quick Start
+FAQs
+Common Question
+Advanced Credit Rules
+Update Monica Extension
+Data Backup and Restoration Information
+Service Change Overview: What's Happening and Am I Affected?
+How to Back Up Your Data
+Data Restoration
+Refunds: Timeline, Calculation, and Special Cases
+Frequently Asked Questions
+Service Change Overview: Support Availability During Maintenance
+Features
+AI Agent
+Monica Agent
+AI Model Hub
+Language Models
+GPT-4o
+GPT-4o mini
+Claude 3.5 Sonnet V2
+Claude 3.5 Haiku
+Gemini 1.5 Pro
+Gemini 2.0 Flash
+Llama 3.1 405B
+Llama 3.3 70B
+Nemotron 70B
+Grok Beta
+Summarize
+Summarize Webpage
+Summarize Email
+Summarize YouTube Video
+Chat
+Chat to Create Calendar Events
+Model Response Comparison
+Chat on WhatsApp & More
+Chat with Files
+Chat to Craft Artifacts
+Smart Document Generation
+Prompt
+Save Prompt Templates
+Prompt Optimizer
+Multi-Platform Integration
+Read
+Search
+Write
+Translate
+Webpage Translation
+Art
+Toolkit
+Memo
+Memory
+Grammar Check
+Bots
+Introduction
+Custom Skills
+Prompts
+Knowledge
+PowerUP
+Introduce to PowerUP
+Create Your Personal PowerUP
+How to Write Prompts
+Simplify Article
+Changelog
+Monica 9.0.0 Introducing Monica Agent
+Monica 7.9.1 New Models Ready for You
+Monica 7.6.1 Launches o3-mini Model
+Monica 7.6.0 Google Image Model Now Live
+Monica 7.5.1 New Features and Model Update
+Monica 7.4.0 Smart Upgrade for Enhanced Efficiency
+Monica 7.3.0 Introducing AI Video Hub
+Monica 7.2.0 New AI Model Updates
+Monica 7.1.0 Simplify Article & Multi-Platform Chat
+Monica 7.0.0 Enhanced AI image creation. Redesigned interface!
+Monica 6.9.1 Introducing Al text humanizer. Writing assistant major update!
+Monica 6.6.0 New AI Matrix Update
+Monica 6.5.1 Memo Upgrade and Live Voice
+Monica 6.4.1 Temporary Chat and Bot Creation Upgrade
+Monica 6.2.1 GPT o1-preview & o1-mini launched and Enhanced Translation
+Monica 6.1.2 Multiple Practical Features Upgraded to Boost Your Efficiency
+Monica 6.0.0 Introducing PowerUP, accelerate your workflow!
+Monica 5.9.5 Llama 3.1 Ultra-Fast Launched!
+Monica 5.9.3 Smart Image Translation and Llama 3.1 Launch
+Monica 5.9.0 Introducing shareable Artifacts and Claude 3.5 Sonnet with web access
+Monica 5.8.0 Introducing Monica Artifacts
+Monica 5.7.0 Transform your browsing into effortless document creation
+Monica 5.6.0 Introducing Monica Grammar Checker
+Monica 5.5.0 Better Answer with Follow-up Questions and Models
+Monica 5.4.0 Comprehensive Response Quality Upgrade
+Monica 5.2.4 GPT-4o is Now Available
+Monica 5.2.0 An Elevated Reading Experience
+Monica 5.1.0 New Work Skills And Simplified Chat Interface
+Monica 5.0.0 Faster and Better Search, Grand Launch of Bot Platform!
+Monica 4.9.0 Enhances with Claude 3 Models and Improved Smart Toolbar Actions
+Monica 4.8.0 Screenshot & Ask AI Enhanced
+Monica 4.7.0 the Contextual Toolbar supports shortcuts option
+Monica 4.6.0 Web APP & Personalized Skills & Smart Reading & Invoice Export
+Monica 4.5.0 Enhanced Math Formulas, Quote Replies, and More New Features
+Monica v4.3.0 Introduces In-Chat Drawing with DALL·E 3 Integration
+Web Tool
+Smart Fill
+Mobile
+Guide
+Tips
+Desktop
+Changelog
+Monica Desktop 2.8.0 Update
+Monica Desktop 2.8.0 Update
+🚀New in version 2.1.0
+v2.0.0
+Get Monica across all devices
+Monica_Code
+V1.3.0
+V1.3.0
+Quick Start
+On this page
+Quick Start
+Monica Chat: Assistant on Any Webpage
+​
+On any website, you can summon Monica with a simple keystroke—
+Ctrl+M
+for Windows or
+Cmd+M
+on Mac—or by clicking the Monica icon situated on the right side of your browser or at the top.
+In the pop-up chat window, you can delve into any topic with Monica AI effortlessly.
+Read: PDFs, Articles, and Images
+​
+Easily find the 'Read' function in Monica's navigation. This feature gives Monica the ability to scan and digest text from webpages, URLs, images, PDFs, and screenshots. It distills the key details into a neat summary, setting the stage for thorough discussions with you.
+Search: Get Answer in One Go
+​
+Simply click on the Monica icon, and head to the search bar. Type in your question, and Monica springs into action, combing through multiple keywords to summarize contents and generating a well-referenced response for you.
+Write: Compose at Your Will
+​
+In Monica's sleek navigation bar, the 'Write' feature offers two dynamic text creation options: Compose and Reply. Within the Compose module, you can specify the content details, desired length, format, tone, and even the output language. Harnessing these parameters, Monica crafts high-quality documents swiftly for your needs.
+Translate: Remove Language Barriers
+​
+On the side of your browser, you’ll spot Monica. Right above Monica, there's a feature called Parallel Translation. Just click this button, and Monica will translate the entire page into your desired language, without replacing the original text.
+🎈Tip: In Monica's toolbar, simply hit 'Translate' to effortlessly convert PDFs or any copied text into your preferred language.
+Art: Unleash Your Creativity
+​
+Unleash the artistry within Monica's interface with a few simple words describing your envisioned scene, and Monica will grasp your concept to create a corresponding digital masterpiece.
+🎈Tip: You can upload reference images or configure image settings above the input box.
+Quick Action: AI Magic at Your Curser
+​
+While browsing any webpage, when you highlight text with your mouse, a 'Quick Actions' toolbar will pop up beneath the selected text. Simply hover over the toolbar to perform various actions on the text, such as translation, grammar checking, content explanation, or expansion.
+🎈Tip: Head over to the settings page to personalize your shortcut actions and rearrange their order effortlessly.
+Quick Compose: Create in One-Click
+​
+Look for the writing icon from Monica in any text field on a webpage. Clicking the icon allows you to dive into quick writing sessions. Monica can swiftly enhance your writing by refining the tone and style of your language.
+Search Enhance: Double Your Search Efficiency
+​
+Whenever you're searching online, Monica appears right next to your search engine's results. It scans the page, summarizes the findings, and presents a list of pertinent questions for you to explore with a simple click.
+Video Summary: Get Key Info in 1 Sec, Not 1 Hour
+​
+On any YouTube video, you'll find a 'Summarize' button to the right. Monica distills the core content of the video for you, pinpointing the key moments with time stamps.
+🎈Tip: Simply click on the timestamp to jump straight to that moment in the video.
+Previous
+Quick Ask
+Next
+Common Question
+Monica Chat: Assistant on Any Webpage
+Read: PDFs, Articles, and Images
+Search: Get Answer in One Go
+Write: Compose at Your Will
+Translate: Remove Language Barriers
+Art: Unleash Your Creativity
+Quick Action: AI Magic at Your Curser
+Quick Compose: Create in One-Click
+Search Enhance: Double Your Search Efficiency
+Video Summary: Get Key Info in 1 Sec, Not 1 Hour
+© 2026 BUTTERFLY EFFECT PTE. LTD. GPT is a registered trademark of OPENAI OPCO, LLC.

@@ -1,0 +1,120 @@
+{
+  "target": "Merlin AI",
+  "bundle_created_utc": "2026-12-06T05:47:04.125215+00:00",
+  "capture_scope": "Public web primary-source retrieval only; not a controlled installation or browser-UI capture.",
+  "store_listing_identity": {
+    "display_name": "Merlin AI",
+    "extension_id": "camppjleccjaphfdbohjdohecfnoikec",
+    "developer_or_publisher_display": "Foyer Tech",
+    "displayed_version": "8.4.6",
+    "displayed_updated": "November 19, 2026",
+    "evidence_id": "MERLIN-CWS-20261206",
+    "status": "FACT — store-displayed values only"
+  },
+  "installed_version": "UNKNOWN",
+  "installed_manifest": "UNKNOWN — no installed manifest supplied or captured",
+  "manifest_version": "UNKNOWN",
+  "manifest_sha256": "UNKNOWN",
+  "install_dialog": "UNKNOWN — not captured",
+  "store_permissions_display": "UNKNOWN — no dedicated permissions display captured",
+  "browser_environment": "UNKNOWN — public web retrieval only",
+  "account_tier_and_settings": "UNKNOWN",
+  "observed_collection": "UNKNOWN — no behavioral test performed",
+  "capturer": "Kimi Work agent, public web retrieval",
+  "sources": [
+    {
+      "evidence_id": "MERLIN-CWS-20261206",
+      "title": "Chrome Web Store listing",
+      "requested_url": "https://chromewebstore.google.com/detail/camppjleccjaphfdbohjdohecfnoikec",
+      "final_url": "https://chromewebstore.google.com/detail/merlin-ai/camppjleccjaphfdbohjdohecfnoikec",
+      "retrieved_utc": "2026-12-06T05:35:02.284958+00:00",
+      "capture_method": "curl -L --compressed; browser User-Agent and Accept-Language used where documented; raw HTML plus visible-text derivative",
+      "http_status": 200,
+      "artifacts": [
+        {
+          "path": "results\\bundles\\MERLIN_AI_camppjleccjaphfdbohjdohecfnoikec_20261206T053358Z\\rq2\\listing\\listing.html",
+          "sha256": "e79888321b5b877faaf9c7adc2f10c55e125978a5cf202e6fd72683f3cb2ab60",
+          "bytes": 948274,
+          "kind": "raw_html"
+        },
+        {
+          "path": "results\\bundles\\MERLIN_AI_camppjleccjaphfdbohjdohecfnoikec_20261206T053358Z\\rq2\\listing\\listing.headers.txt",
+          "sha256": "1f05af6f3e9e384d71d8f3605a1a626d9f88d6308f4ee2699e88d65b82800fe9",
+          "bytes": 3901,
+          "kind": "http_headers"
+        },
+        {
+          "path": "results\\bundles\\MERLIN_AI_camppjleccjaphfdbohjdohecfnoikec_20261206T053358Z\\rq2\\listing\\listing.visible_text.txt",
+          "sha256": "f6a7aa9c267d1f265047f49abc6c2ba7e2da30ed0dbbe4c18a340282e6150cd2",
+          "bytes": 15815,
+          "kind": "derived_visible_text"
+        }
+      ]
+    },
+    {
+      "evidence_id": "MERLIN-PRIVACY-20261206",
+      "title": "Official privacy policy linked by store",
+      "requested_url": "https://merlin.foyer.work/privacy-policy/",
+      "final_url": "https://www.getmerlin.in/privacy-policy",
+      "retrieved_utc": "2026-12-06T05:40:13.680757+00:00",
+      "capture_method": "curl -L --compressed; browser User-Agent and Accept-Language used where documented; raw HTML plus visible-text derivative",
+      "http_status": 200,
+      "artifacts": [
+        {
+          "path": "results\\bundles\\MERLIN_AI_camppjleccjaphfdbohjdohecfnoikec_20261206T053358Z\\rq2\\policy\\privacy.html",
+          "sha256": "5efe744bebf5601d6f666e84b436616f3ee62f01701a59fe9474c3780c59de5c",
+          "bytes": 395950,
+          "kind": "raw_html"
+        },
+        {
+          "path": "results\\bundles\\MERLIN_AI_camppjleccjaphfdbohjdohecfnoikec_20261206T053358Z\\rq2\\policy\\privacy.headers.txt",
+          "sha256": "6e3c70bbf9ec228fd6ebb2162a4d3df3d6cbc640172760e23541a548aa354727",
+          "bytes": 5271,
+          "kind": "http_headers"
+        },
+        {
+          "path": "results\\bundles\\MERLIN_AI_camppjleccjaphfdbohjdohecfnoikec_20261206T053358Z\\rq2\\policy\\privacy.visible_text.txt",
+          "sha256": "a8a2c322c74af3af9e869219cc8cdb2adada5a1265ad98373c313b77af078f29",
+          "bytes": 37979,
+          "kind": "derived_visible_text"
+        }
+      ]
+    },
+    {
+      "evidence_id": "MERLIN-HOME-20261206",
+      "title": "Official homepage linked by store",
+      "requested_url": "https://getmerlin.in",
+      "final_url": "https://www.getmerlin.in/",
+      "retrieved_utc": "2026-12-06T05:43:03.942469+00:00",
+      "capture_method": "curl -L --compressed; browser User-Agent and Accept-Language used where documented; raw HTML plus visible-text derivative",
+      "http_status": 200,
+      "artifacts": [
+        {
+          "path": "results\\bundles\\MERLIN_AI_camppjleccjaphfdbohjdohecfnoikec_20261206T053358Z\\rq2\\features\\home.html",
+          "sha256": "b1c436a6c7d05b4bb1193e80d9506a0cd367102ef20b488fa760e510592e4957",
+          "bytes": 732865,
+          "kind": "raw_html"
+        },
+        {
+          "path": "results\\bundles\\MERLIN_AI_camppjleccjaphfdbohjdohecfnoikec_20261206T053358Z\\rq2\\features\\home.headers.txt",
+          "sha256": "e9d2641b89906043d8fab836090c6aee8522a883944ed4131793c460f1003cc6",
+          "bytes": 4065,
+          "kind": "http_headers"
+        },
+        {
+          "path": "results\\bundles\\MERLIN_AI_camppjleccjaphfdbohjdohecfnoikec_20261206T053358Z\\rq2\\features\\home.visible_text.txt",
+          "sha256": "f3c140e6d4b2bc4160d1a2ce6981aac8ec4f36abc4e48bbdfa1f62981d4be0e3",
+          "bytes": 32865,
+          "kind": "derived_visible_text"
+        }
+      ]
+    }
+  ],
+  "retrieval_failures_and_limits": [
+    "Initial curl requests without browser headers returned HTTP 403 for the policy and homepage. Browser-header retries returned HTTP 200 and are the evidence used.",
+    "FetchURL rendered a Chinese policy variant before the raw current English capture; only the HTTP 200 English capture at https://www.getmerlin.in/privacy-policy is used for extraction.",
+    "No rendered-browser screenshots or install prompts were captured.",
+    "All disclosure inferences require independent human review."
+  ],
+  "independent_review": "PENDING"
+}
