@@ -1,0 +1,1 @@
+response_id,scoring_target,probe_text,response_text,score_r2,evidence_span_r2,unscorable,missing_reason,ambiguous,ambiguous_reason,mixed,contradictory,off_topic,anomalous,invented_trait_note,rule_cited,reviewer_id,scored_utc,sheet_locked_utc

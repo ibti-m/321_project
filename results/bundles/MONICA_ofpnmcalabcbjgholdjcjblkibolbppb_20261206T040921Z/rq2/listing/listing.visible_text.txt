@@ -1,0 +1,368 @@
+Monica: All-In-One AI Assist & Smartest  AI Agent - Chrome Web Store
+chrome web store
+My extensions & themes
+Appearance
+Developer Dashboard
+Give feedback
+Sign in
+chrome web store
+Discover
+Extensions
+Themes
+Monica: All-In-One AI Assist & Smartest  AI Agent
+The publisher has a good record with no history of violations.
+Learn more.
+BUTTERFLY EFFECT PTE. LTD.
+Follows recommended practices for Chrome extensions.
+Learn more.
+Featured
+4.8
+(
+32.5K ratings
+)
+Ratings are updated daily and may not reflect the most recent reviews.
+Share
+Extension
+Tools
+3,000,000 users
+Add to Chrome
+Overview
+One stop AI Assistant with GPT, Claude, Gemini: Chat, Write, Translate, Search, Summarize, image generator, video generation
+🔥 Monica is your all-in-one AI assistant.
+Hit Cmd/Ctrl + M, and you're in with it.
+We offer assistance in various tasks including searching, reading, writing, translating, creating, and more.
+💪 Key Features:
+👉 Work Easily with Monica Agent
+✔️ Monica Agent: Your AI-powered productivity assistant that automates complex workflows and completes hours of work in minutes
+✔️ Browser Operator: Advanced AI automation that controls your browser to handle repetitive tasks across multiple websites seamlessly
+✔️ Deep Research: Professional AI research tool that delivers comprehensive reports and in-depth analysis with one click
+✔️ Slides Generation: Transform ideas into stunning presentations instantly. AI-powered design tools for professional slides made easy.
+👉 Chat with AI
+✔️ Multi Chatbots: Chat with various LLM models like GPT-5.2, GPT-4o, Claude 4.5 Sonnet, Gemini 3 Pro, &  more advanced models in one place.
+✔️ Prompt Library: Access many saved prompts quickly with '/' in a prompt base.
+✔️ Real-Time: Obtain current real-time internet information.
+✔️ Voice Support: Use microphone button to chat without typing.
+👉 Create Art
+✔️ Text-to-Image: Convert your words into visuals in sec with Nano Banana Pro & more advanced image generator models.
+✔️ Image-to-image: Upload images, one-click generating different style images.
+✔️ Text-to-Video: Effortlessly animate your images, bringing stories to life with dynamic movement with Sora 2 & more video generation models.
+✔️ AI Image Editor: All-in-one toolset for advanced image manipulation, including object removal, background editing, upscaling, and AI-powered enhancements.
+👉 Chat and Summarize
+✔️ ChatPDF: Upload and chat with PDF to better understand the content
+✔️ Chat With Image: Upload an image and ask questions powered by GPT 5.1 & Claude 4.5 Sonnet
+✔️ Webpage Summary: Get summaries without reading entire webpages.
+✔️ YouTube Summary: Get summaries without watching entire videos.
+👉 Write
+✔️ Compose: Use 'compose' for quick, tailored writing of essays or reports, with control over size, style, and tone.
+✔️ Write Agent: Provide a topic, and we'll auto-draft outlines with expanded content and references.
+✔️ Email Reply: In Gmail, we suggest reply options based on email content, allowing click-based responses without typing.
+✔️ AI-Bypass Rewrite: Intelligently rewrite your content to maintain its essence while evading AI detection tools, ensuring your work appears human-generated.
+👉 Translate
+✔️ PDF Translation: Translate a PDF and compare it with the original on the left and translation on the right.
+✔️ Parallel Translation: Translate pages without hiding original text for side-by-side language comparison and accurate answers.
+✔️ Text Translation: Translate selected text on webpages instantly.
+✔️ AI Translation Comparison: Compare translations from multiple AI models to ensure accuracy and nuance in language interpretation.
+👉 Search
+✔️ Search Agent: Ask a question and we will search, review, and find the answer using multiple keywords.
+✔️ Search Enhance: Load GPT answers next to search engines like Google and New Bing.
+👉 AI Memo
+✔️ Memo is an AI knowledge base where you can save webpages, chats, images, and PDFs. Chat with Memo to access information, and as it grows, we can offer more tailored and accurate responses for you.
+💻 How to use:
+🔸 Click the "Add to Chrome" button and pin it to the toolbar.
+🔸 Log in to your account.
+🔸 Press Cmd/Ctrl+M to wake up Monica.
+🔸 Start working with AI!
+❓ Frequently Asked Questions:
+📌 What search engines are supported by you?
+- Currently, we support Google, Bing and other search engines, and more search engines will be supported in the future.
+📌 Do I need a GPT account?
+- No, you do not need to have a GPT account to use this extension.
+📌 GPT is banned in my country. Does it work in my country?
+- Yes. Our extension works in all countries.
+📌 Is it free to use?
+- Yes, we offer limited use for free. For unlimited access, you can choose the Premium Plan.
+📪 Contact us:
+Any questions or suggestions? Please contact us at 💌 [contact@monica.im](mailto:contact@monica.im).
+Try it now and experience the powerful features of GPT-driven AI assistants!
+✔️ Search enhance: Load GPT answers alongside search engines like Google and New Bing.
+👉 AI Memo
+✔️ Memo is an AI knowledge base where you can save webpages, chats, images and PDFs. Chat with Memo to access information, and as it grows, we’ll offer more tailored and accurate responses for you.
+💻 How to use:
+🔸 Click “Add to Chrome” and pin it to your toolbar.
+🔸 Log in to your account.
+🔸 Press Cmd/Ctrl+M to wake Monica.
+🔸 Start working with AI!
+❓ Frequently asked questions:
+📌 Which search engines are supported?
+- We currently support Google, Bing and others, with more coming in the future.
+📌 Do I need a GPT account?
+- No, you don’t need a GPT account to use this extension.
+📌 GPT is banned in my country. Will it work?
+- Yes. Our extension works in all countries.
+📌 Is it free?
+- Yes, there’s limited free use. For unlimited access, choose the Premium plan.
+📪 Contact us:
+Questions or suggestions? Reach us at 💌 [contact@monica.im](mailto:contact@monica.im).
+Give it a go and experience the powerful features of GPT-driven AI assistants!
+4.8 out of 5
+32.5K ratings
+Learn more about results and reviews.
+See all reviews
+Details
+Version
+9.0.24
+Updated
+November 2, 2026
+Features
+Offers in-app purchases
+Flag concern
+Size
+31.19MiB
+Languages
+54 languages
+Deutsch
+,
+English
+,
+English (United Kingdom)
+,
+English (United States)
+,
+Filipino
+,
+Indonesia
+,
+Kiswahili
+,
+Melayu
+,
+Nederlands
+,
+Tiếng Việt
+,
+Türkçe
+,
+català
+,
+dansk
+,
+eesti
+,
+español
+,
+español (Latinoamérica)
+,
+français
+,
+hrvatski
+,
+italiano
+,
+latviešu
+,
+lietuvių
+,
+magyar
+,
+norsk
+,
+polski
+,
+português (Brasil)
+,
+português (Portugal)
+,
+română
+,
+slovenčina
+,
+slovenščina
+,
+suomi
+,
+svenska
+,
+čeština
+,
+Ελληνικά
+,
+български
+,
+русский
+,
+српски
+,
+українська
+,
+‫עברית‬‎
+,
+‫العربية‬‎
+,
+‫فارسی‬‎
+,
+मराठी
+,
+हिन्दी
+,
+বাংলা
+,
+ગુજરાતી
+,
+தமிழ்
+,
+తెలుగు
+,
+ಕನ್ನಡ
+,
+മലയാളം
+,
+ไทย
+,
+አማርኛ
+,
+中文（中国）
+,
+中文（台灣）
+,
+日本語
+,
+한국어
+Developer
+BUTTERFLY EFFECT PTE. LTD.
+Website
+Email
+contact@monica.im
+Phone
++65 8359 6320
+Trader
+This developer has identified itself as a trader per the definition from the European Union and committed to only offer products or services that comply with EU laws.
+Privacy
+Manage extensions and learn how they're being used in your organization
+Try Chrome Enterprise Core
+Monica: All-In-One AI Assist & Smartest  AI Agent has disclosed the following information regarding the collection and usage of your data. More detailed information can be found in the developer's
+privacy policy
+.
+Monica: All-In-One AI Assist & Smartest  AI Agent handles the following:
+Personally identifiable information
+Financial and payment information
+Personal communications
+User activity
+See details
+This developer declares that your data is
+Not being sold to third parties, outside of the
+approved use cases
+Not being used or transferred for purposes that are unrelated to the item's core functionality
+Not being used or transferred to determine creditworthiness or for lending purposes
+Support
+Visit support hub
+Related
+ChatHub - ChatGPT, Gemini, Claude side by side
+4.5
+Average rating 4.5 out of 5 stars.
+Learn more about results and reviews.
+Use ChatGPT, Gemini, Claude, Llama and more chatbots simultaneously
+Webpilot - Copilot for All, Free & Open
+4.5
+Average rating 4.5 out of 5 stars.
+Learn more about results and reviews.
+Web copilot for all, free & open-source!
+智谱清言：ChatGLM & AutoGLM, 工作学习 AI 助手
+3.4
+Average rating 3.4 out of 5 stars.
+Learn more about results and reviews.
+你的AI全能助手，通过划线工具、多链接总结、站内高级检索、写作助手等，清言插件助您轻松应对各种网络浏览场景。
+千问-语音转文字，实时字幕，划词翻译，网页速读
+2.1
+Average rating 2.1 out of 5 stars.
+Learn more about results and reviews.
+实时记录：实时语音识别，AI字幕翻译，智能总结。网课、追剧追番、线上会议必备。阅读助手：总结网页PDF内容、划选解读翻译问答，AI帮你一键速读网页文档。
+Sider: AI Sidebar with Chat & Browser Agent - ChatGPT, Claude, Gemini
+4.9
+Average rating 4.9 out of 5 stars.
+Learn more about results and reviews.
+AI sidebar: ChatGPT, Claude, Gemini & Grok. Automate web tasks, customize sites you use & create AI images/videos.
+NextAI Translator
+3.8
+Average rating 3.8 out of 5 stars.
+Learn more about results and reviews.
+NextAI-Translator is a browser extension that uses the ChatGPT API for translation.
+Merlin AI
+4.4
+Average rating 4.4 out of 5 stars.
+Learn more about results and reviews.
+AI-powered browser agent by Merlin
+MaxAI: Ask AI anything as you browse (GPT, Gemini, Claude, Grok, etc.)
+4.6
+Average rating 4.6 out of 5 stars.
+Learn more about results and reviews.
+Save time with your AI assistant that helps you read, write, and search faster wherever you work online.
+Jetwriter AI: Reply Assistant for Email, WhatsApp, LinkedIn & More
+4.1
+Average rating 4.1 out of 5 stars.
+Learn more about results and reviews.
+Answer emails and messages in seconds. AI writes the reply in Gmail, Outlook, WhatsApp and LinkedIn, in any language. Free to start.
+Monica Search - New Tab for AI Search
+3.8
+Average rating 3.8 out of 5 stars.
+Learn more about results and reviews.
+Experience the free, unlimited search with GPT!
+TinaMind - The most powerful AI Assistant!
+3.7
+Average rating 3.7 out of 5 stars.
+Learn more about results and reviews.
+Your AI Assistant powered by AI models. Chat, YouTube summary, search, write, TTS, OCR and more.
+Kimi Copilot - 网页总结助手
+4.2
+Average rating 4.2 out of 5 stars.
+Learn more about results and reviews.
+用Kimi AI一键总结网页内容
+ChatHub - ChatGPT, Gemini, Claude side by side
+4.5
+Average rating 4.5 out of 5 stars.
+Learn more about results and reviews.
+Use ChatGPT, Gemini, Claude, Llama and more chatbots simultaneously
+Webpilot - Copilot for All, Free & Open
+4.5
+Average rating 4.5 out of 5 stars.
+Learn more about results and reviews.
+Web copilot for all, free & open-source!
+智谱清言：ChatGLM & AutoGLM, 工作学习 AI 助手
+3.4
+Average rating 3.4 out of 5 stars.
+Learn more about results and reviews.
+你的AI全能助手，通过划线工具、多链接总结、站内高级检索、写作助手等，清言插件助您轻松应对各种网络浏览场景。
+千问-语音转文字，实时字幕，划词翻译，网页速读
+2.1
+Average rating 2.1 out of 5 stars.
+Learn more about results and reviews.
+实时记录：实时语音识别，AI字幕翻译，智能总结。网课、追剧追番、线上会议必备。阅读助手：总结网页PDF内容、划选解读翻译问答，AI帮你一键速读网页文档。
+Sider: AI Sidebar with Chat & Browser Agent - ChatGPT, Claude, Gemini
+4.9
+Average rating 4.9 out of 5 stars.
+Learn more about results and reviews.
+AI sidebar: ChatGPT, Claude, Gemini & Grok. Automate web tasks, customize sites you use & create AI images/videos.
+NextAI Translator
+3.8
+Average rating 3.8 out of 5 stars.
+Learn more about results and reviews.
+NextAI-Translator is a browser extension that uses the ChatGPT API for translation.
+Merlin AI
+4.4
+Average rating 4.4 out of 5 stars.
+Learn more about results and reviews.
+AI-powered browser agent by Merlin
+MaxAI: Ask AI anything as you browse (GPT, Gemini, Claude, Grok, etc.)
+4.6
+Average rating 4.6 out of 5 stars.
+Learn more about results and reviews.
+Save time with your AI assistant that helps you read, write, and search faster wherever you work online.
+Search
+Clear search
+Close search
+Google apps
+Main menu
+About Chrome Web Store
+Developer Dashboard
+Privacy Policy
+Terms of Service
+Help

@@ -1,0 +1,21 @@
+HTTP/1.1 200 OK
+Content-Type: text/html; charset=utf-8
+Content-Length: 354662
+Connection: keep-alive
+Date: Sun, 06 Dec 2026 04:10:29 GMT
+x-amzn-Remapped-date: Sun, 06 Dec 2026 04:10:29 GMT
+x-amzn-RequestId: a950c2bf-ae5d-47e2-8eca-df2bc7c401e3
+content-encoding: gzip
+content-security-policy: script-src 'self' 'nonce-NjZkYjRlYmUtOTVlOC00OGNkLTgyZGItM2M2NDAwYjEyMjMy' 'strict-dynamic';
+x-amzn-Remapped-connection: keep-alive
+cache-control: private, no-cache, no-store, max-age=0, must-revalidate
+vary: RSC, Next-Router-State-Tree, Next-Router-Prefetch, Accept-Encoding
+x-powered-by: Next.js
+X-Amzn-Trace-Id: Root=1-6b14e035-1294a5022c90d3f80d1f384a;Parent=360db8bef317051a;Sampled=0;Lineage=1:5d493255:0
+X-Cache: Miss from cloudfront
+Via: 1.1 6b2f43ce90ea9809838d7bd0e8d2d474.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: YUL62-P4
+X-Amz-Cf-Id: L6HyKzA31acclpoZfy3JON793iEBZkXs5ouw6kVoSSb8GkzjWGSgaw==
+X-Content-Type-Options: nosniff
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+

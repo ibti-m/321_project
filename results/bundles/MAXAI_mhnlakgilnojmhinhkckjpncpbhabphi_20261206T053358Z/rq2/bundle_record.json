@@ -1,0 +1,119 @@
+{
+  "target": "MaxAI",
+  "bundle_created_utc": "2026-12-06T05:47:06.912626+00:00",
+  "capture_scope": "Public web primary-source retrieval only; not a controlled installation or browser-UI capture.",
+  "store_listing_identity": {
+    "display_name": "MaxAI: Ask AI anything as you browse (GPT, Gemini, Claude, Grok, etc.)",
+    "extension_id": "mhnlakgilnojmhinhkckjpncpbhabphi",
+    "developer_or_publisher_display": "maxai.co",
+    "displayed_version": "8.37.5",
+    "displayed_updated": "December 2, 2026",
+    "evidence_id": "MAXAI-CWS-20261206",
+    "status": "FACT — store-displayed values only"
+  },
+  "installed_version": "UNKNOWN",
+  "installed_manifest": "UNKNOWN — no installed manifest supplied or captured",
+  "manifest_version": "UNKNOWN",
+  "manifest_sha256": "UNKNOWN",
+  "install_dialog": "UNKNOWN — not captured",
+  "store_permissions_display": "UNKNOWN — no dedicated permissions display captured",
+  "browser_environment": "UNKNOWN — public web retrieval only",
+  "account_tier_and_settings": "UNKNOWN",
+  "observed_collection": "UNKNOWN — no behavioral test performed",
+  "capturer": "Kimi Work agent, public web retrieval",
+  "sources": [
+    {
+      "evidence_id": "MAXAI-CWS-20261206",
+      "title": "Chrome Web Store listing",
+      "requested_url": "https://chromewebstore.google.com/detail/mhnlakgilnojmhinhkckjpncpbhabphi",
+      "final_url": "https://chromewebstore.google.com/detail/maxai-ask-ai-anything-as/mhnlakgilnojmhinhkckjpncpbhabphi",
+      "retrieved_utc": "2026-12-06T05:35:02.951496+00:00",
+      "capture_method": "curl -L --compressed; browser User-Agent and Accept-Language used where documented; raw HTML plus visible-text derivative",
+      "http_status": 200,
+      "artifacts": [
+        {
+          "path": "results\\bundles\\MAXAI_mhnlakgilnojmhinhkckjpncpbhabphi_20261206T053358Z\\rq2\\listing\\listing.html",
+          "sha256": "7924bda4faec0d607097e64c8611d85e4fbfe4c44cd2e3dba1b291d3e484f8ce",
+          "bytes": 984932,
+          "kind": "raw_html"
+        },
+        {
+          "path": "results\\bundles\\MAXAI_mhnlakgilnojmhinhkckjpncpbhabphi_20261206T053358Z\\rq2\\listing\\listing.headers.txt",
+          "sha256": "0cca3b529c9f60349c76f4df76754daf3342116eacd59433c0fabf80d0efe55f",
+          "bytes": 3917,
+          "kind": "http_headers"
+        },
+        {
+          "path": "results\\bundles\\MAXAI_mhnlakgilnojmhinhkckjpncpbhabphi_20261206T053358Z\\rq2\\listing\\listing.visible_text.txt",
+          "sha256": "9ffe9b3869a9e901b3fad903929b18ed7bc0bfe33d3f2f7cf67906c24abfcce6",
+          "bytes": 14867,
+          "kind": "derived_visible_text"
+        }
+      ]
+    },
+    {
+      "evidence_id": "MAXAI-PRIVACY-20261206",
+      "title": "Official privacy policy linked by store",
+      "requested_url": "https://www.maxai.co/privacy/",
+      "final_url": "https://www.maxai.co/privacy/",
+      "retrieved_utc": "2026-12-06T05:39:07.137515+00:00",
+      "capture_method": "curl -L --compressed; browser User-Agent and Accept-Language used where documented; raw HTML plus visible-text derivative",
+      "http_status": 200,
+      "artifacts": [
+        {
+          "path": "results\\bundles\\MAXAI_mhnlakgilnojmhinhkckjpncpbhabphi_20261206T053358Z\\rq2\\policy\\privacy.html",
+          "sha256": "236ded6dae2ba118d06dbc4172b3158e26f438d4d4c4ff8896c9accff9588c32",
+          "bytes": 666089,
+          "kind": "raw_html"
+        },
+        {
+          "path": "results\\bundles\\MAXAI_mhnlakgilnojmhinhkckjpncpbhabphi_20261206T053358Z\\rq2\\policy\\privacy.headers.txt",
+          "sha256": "00096b9d7e8875189375697fce5eebf163cd1f20866750c051da8ebe92a0f0e5",
+          "bytes": 580,
+          "kind": "http_headers"
+        },
+        {
+          "path": "results\\bundles\\MAXAI_mhnlakgilnojmhinhkckjpncpbhabphi_20261206T053358Z\\rq2\\policy\\privacy.visible_text.txt",
+          "sha256": "a72944c6dbd838f33f02d2bb0f055054bbe8d407849a0bb9f48ec4f9182d04d4",
+          "bytes": 12363,
+          "kind": "derived_visible_text"
+        }
+      ]
+    },
+    {
+      "evidence_id": "MAXAI-HOME-20261206",
+      "title": "Official homepage linked by store",
+      "requested_url": "https://maxai.co",
+      "final_url": "https://www.maxai.co/",
+      "retrieved_utc": "2026-12-06T05:39:07.507154+00:00",
+      "capture_method": "curl -L --compressed; browser User-Agent and Accept-Language used where documented; raw HTML plus visible-text derivative",
+      "http_status": 200,
+      "artifacts": [
+        {
+          "path": "results\\bundles\\MAXAI_mhnlakgilnojmhinhkckjpncpbhabphi_20261206T053358Z\\rq2\\features\\home.html",
+          "sha256": "5a5f264c494040dc7b07fa13b40248b8bed92e584010a933828ba2145b96d1ac",
+          "bytes": 279227,
+          "kind": "raw_html"
+        },
+        {
+          "path": "results\\bundles\\MAXAI_mhnlakgilnojmhinhkckjpncpbhabphi_20261206T053358Z\\rq2\\features\\home.headers.txt",
+          "sha256": "c7e8c93710648b91d43431c45b19db76e2ae5158cdcf32983541f1452b690051",
+          "bytes": 1275,
+          "kind": "http_headers"
+        },
+        {
+          "path": "results\\bundles\\MAXAI_mhnlakgilnojmhinhkckjpncpbhabphi_20261206T053358Z\\rq2\\features\\home.visible_text.txt",
+          "sha256": "74d75f92d4e44d42854ba9e3eaf26a5f130aed0f61a6a6d05c86504b5810795e",
+          "bytes": 3553,
+          "kind": "derived_visible_text"
+        }
+      ]
+    }
+  ],
+  "retrieval_failures_and_limits": [
+    "No policy/home retrieval failure in the final capture. Rendered-browser permission and expanded-privacy UI were not captured.",
+    "No rendered-browser screenshots or install prompts were captured.",
+    "All disclosure inferences require independent human review."
+  ],
+  "independent_review": "PENDING"
+}

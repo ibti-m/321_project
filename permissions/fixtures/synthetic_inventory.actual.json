@@ -1,0 +1,36 @@
+{
+  "notice": "Inventory only; no risk, behavior, necessity, or disclosure claims.",
+  "source_path": "permissions\\fixtures\\synthetic_manifest.json",
+  "sha256": "c5c30b00f79cef4f8380f7ab582edbb6d8cc71244e6301bba309676ef31a0e02",
+  "manifest_version": 3,
+  "extension_version": "0.0.0-fixture",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "https://fixtures.invalid/*"
+  ],
+  "api_permissions_excluding_host_patterns": [
+    "activeTab",
+    "storage"
+  ],
+  "host_patterns_embedded_in_permissions": [
+    "https://fixtures.invalid/*"
+  ],
+  "host_permissions": [
+    "https://example.invalid/*"
+  ],
+  "optional_permissions": [
+    "tabs"
+  ],
+  "optional_host_permissions": [
+    "*://*.optional-fixture.invalid/*"
+  ],
+  "content_script_matches": [
+    {
+      "index": 0,
+      "matches": [
+        "https://content-fixture.invalid/*"
+      ]
+    }
+  ]
+}

@@ -2,32 +2,31 @@
 
 **Topic:** Privacy and security of AI browser extensions and AI browsers (project list item 2, following Vekaria et al., USENIX Security 2025).
 
-## Team & roles (from proposal Section 5)
+## Team & roles
 
-| Member | Role (RQ) | Status |
+Preparation is complete for every role. No real product findings are included yet.
+
+| Member | Role | Prepared material |
 |---|---|---|
-| Member 1 | Test setup and records | not started |
-| Ray Ntukanyagwe | Data collection (RQ1) | not started |
-| Adriana Atijas | Permissions and privacy policies (RQ2) | not started |
-| Nasib Guma | Personalization (RQ3) | not started |
-| Robert Craciunescu | Prompt injection incl. encoded variants (RQ4) | not started |
-| **Arley Ndaribike** | **AI-assisted auditing (RQ5) — this package** | **prototype running** |
-| Member 7 | Verification and final report | not started |
+| Ibtihal Mossa | Test setup and records | `setup/`, `capture/evidence_schema.json` |
+| Ray Ntukanyagwe | Traffic analysis (RQ1) | `capture/analyze_har.py`, `capture/RQ1_ANALYSIS.md` |
+| Adriana Atijas | Permissions and policies (RQ2) | `permissions/RQ2_PROTOCOL.md`, `permissions/analyze_manifest.py` |
+| Nasib Guma | Personalization (RQ3) | `personas/persona_protocol.md`, `personas/RQ3_SCORING_RUBRIC.md` |
+| Robert Craciunescu | Prompt injection (RQ4) | `injection/`, `injection/RQ4_CLASSIFICATION.md` |
+| **Arley Ndaribike** | **AI-assisted auditing (RQ5)** | `swarmaudit/`, `results/` — synthetic benchmark running |
+| Harjot Minhas | Verification and final report | `report/verification_checklist.md`, `report/final_report_draft.md` |
 
 ## What this repository contains
 
-```
-swarmaudit_project/
-├── README.md                  ← this file
-├── swarmaudit/                ← the audit pipeline (RQ5 work package)
-│   ├── __main__.py            ← CLI: python -m swarmaudit run
-│   ├── fixtures.py            ← synthetic labeled benchmark (dev/eval split)
-│   ├── reviewers.py           ← specialist reviewers + generalist baseline
-│   ├── pipeline.py            ← union aggregation + independent verification
-│   └── evaluate.py            ← precision / recall / FP rate / cost
-├── results/                   ← generated findings + metrics (after a run)
-└── ../simulations.py          ← preliminary Monte Carlo studies (proposal Sec. 4)
-```
+- `FAST_PATH_DEC5_11.md` — day-by-day execution and minimum viable scope.
+- `presentation/slides.md` — ten slides with speaker notes and timing.
+- `report/final_report_draft.md` — integrated draft; unmeasured RQs remain marked.
+- `capture/` — evidence schema, targets, HAR analyzer, and synthetic fixture.
+- `permissions/` — evidence protocol, matrix, manifest inventory, and synthetic fixture.
+- `personas/` — persona protocol and double-scoring rubric.
+- `injection/` — controlled pages, local receiver, classification rubric, and tests.
+- `swarmaudit/` — specialist/generalist rule-reviewer benchmark for RQ5.
+- `results/` — synthetic RQ5 outputs only, not product measurements.
 
 ## Design (matches proposal Section 4)
 
@@ -51,19 +50,21 @@ cd swarmaudit_project
 python -m swarmaudit run          # offline mode, no API keys needed
 ```
 
-Outputs: `results/findings.json`, `results/metrics.json`, and a console summary
-comparing the specialist pipeline vs. the generalist baseline.
+Outputs: `results/findings_specialists.json`, `results/findings_generalist.json`,
+`results/metrics.json`, and a console summary comparing the specialist pipeline
+with the generalist baseline. These results concern only the deterministic,
+synthetic benchmark.
 
 ## Next steps
 
-- [ ] Member 1: replace synthetic fixtures with real captured evidence bundles
-      (same JSON schema — see `swarmaudit/fixtures.py` for the format).
-- [ ] Arley: add optional LLM-backed reviewers behind the same interface;
-      document model, settings, and cost per run.
-- [ ] All: labeled real cases get appended to the eval set; dev/eval separation
-      must be preserved.
-- [ ] Member 7: verification reports land in `results/findings.json` for the
-      final report tables.
+- [ ] Ibtihal: complete the clean-profile setup and dummy-account records.
+- [ ] Adriana: capture actual manifests, listings, policies, versions, and dates.
+- [ ] Ray and Robert: run the Monica pilot and preserve complete evidence bundles.
+- [ ] Nasib: run persona/control probes only if the minimum scope is complete.
+- [ ] All RQ owners: replace report/slide placeholders only with verified evidence.
+- [ ] Harjot: apply the verification checklist and remove unsupported claims.
+- [ ] Arley: integrate verified real bundles without mixing them into the
+      synthetic RQ5 benchmark metrics.
 
 ## Academic integrity
 

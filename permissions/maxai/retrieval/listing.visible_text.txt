@@ -1,0 +1,431 @@
+MaxAI: Ask AI anything as you browse (GPT, Gemini, Claude, Grok, etc.) - Chrome Web Store
+chrome web store
+My extensions & themes
+Appearance
+Developer Dashboard
+Give feedback
+Sign in
+chrome web store
+Discover
+Extensions
+Themes
+MaxAI: Ask AI anything as you browse (GPT, Gemini, Claude, Grok, etc.)
+Created by the owner of the listed website. The publisher has a good record with no history of violations.
+Learn more.
+maxai.co
+Follows recommended practices for Chrome extensions.
+Learn more.
+Featured
+4.6
+Ratings are updated daily and may not reflect the most recent reviews.
+14.5K ratings
+700K
+users
+2026
+latest update
+Add to Chrome
+Extension
+Tools
+Share
+Overview
+Save time with your AI assistant that helps you read, write, and search faster wherever you work online.
+MaxAI for Chrome offers a complete set of powerful AI tools in a clean, minimalist interface designed to boost your productivity online, no matter what task you're working on.
+➤ How it works
+MaxAI adds an AI sidebar and an AI context menu to your browser. With the AI sidebar, you can ask questions about the webpage you're viewing, such as summarizing content, finding information, analyzing data, or getting answers to your questions. The AI context menu lets you select any text online and have the AI improve your writing, translate, explain, or answer the selected text with a single click.
+➤ What's included?
+~ Free
+The free version of MaxAI includes basic AI features designed to help you read, write, and search more quickly and effectively.
+• Ask AI anything in the AI sidebar
+• Ask about webpages and your files
+• AI web search
+• AI writing assistance
+• AI reading assistance
+• AI reply (emails, social media, messages)
+• AI translate
+• Create reusable prompts
+~ Pro
+MaxAI Pro includes everything available for free, plus an expanded range of AI features designed to help you get more accurate answers and produce higher-quality results that make an impact.
+• Choose a smarter AI
+• 5x more web search sources
+• In-depth content and data analysis
+• Advanced reasoning
+• Customizable responses
+• Voice input
+• Ask multiple AI models at once
+• Image generation
+➤ AI models
+Choose from GPT, Claude, Gemini, and Grok for your conversations. You can also ask multiple models the same question and compare their answers with MaxAI Pro.
+Describe what you have in mind and create an image with MaxAI Pro. Image generation is available alongside your chat, reading, and writing tools in the browser.
+➤ Use cases
+~ Ask AI anything
+• Get answers
+• Search the web
+• Extract text from images
+• Create images
+• Generate and debug code
+• Generate diagrams and flowcharts
+• Compare answers from different AI models
+~ AI reading assistance
+• Summarize
+• Find information
+• Explain complex concepts
+• Analyze content and data
+• Translate sentences
+• Translate the entire webpage
+~ AI writing assistance
+• Clarity-focused sentence rewrites
+• Improve writing
+• Adjust tone
+• Translate sentences
+• Improve vocabulary (word choice, formality level)
+• Check grammar
+• Check spelling
+• Check punctuation
+• Quickly reply to emails, social posts, and messages
+• Create a draft
+➤ Works where you work
+MaxAI is designed to work seamlessly in your browser—no copying or pasting required. Use it in Google Docs, email clients, social media, and across the web. MaxAI for Chrome works across:
+• Google Docs
+• YouTube
+• Gmail
+• LinkedIn
+• And more!
+➤ Our mission
+We're a small, independent team of highly talented individuals based in Silicon Valley, California.
+Our mission is to make generative AI accessible and useful for everyone.
+➤ Important notes
+• Make sure to reload/refresh the webpage after installing the extension to ensure its proper functionality.
+• For security reasons, the extension will not work on any Chrome Web Store pages.
+➤ Data MaxAI sends
+The extension asks you to agree before it sends page content, a conversation, email or a message, or the current page URL. Until you agree, those sends do not happen. Signing in can send your account email to MaxAI. That sign-in is separate from the agreement for page content.
+What is sent includes your account email and user id; prompts and conversations; the name of the feature used for that turn; an upgrade action name sent to the MaxAI API; text you select; the page, email, or message you ask MaxAI to read or reply to, including summarize this page, ask about this page, instant reply, a context-menu action or shortcut you run, a search that reads the page, and an upload of that webpage, email, or YouTube page, together with that page's title, text, and URL; a YouTube follow-up, which can include that video's URL; related questions, which send the summary already produced for that conversation and do not add a separate page URL; YouTube title, description, captions, and comments when you use MaxAI on a video; and files, images, screenshots, and voice you submit. A survey you submit on the MaxAI website can be saved with your MaxAI account. Syncing a summary, a search, or a context-menu conversation can include that page's address. Other conversation sync does not.
+This client does not send feature-use events, survey answers, or error reports to Mixpanel. It does not send diagnostic notifications to api.extensions-hub.com. The MaxAI website loads Google Analytics and Google Ads, and it sends that website's own page URL to the MaxAI API as a page-view record. A conversion on the website can include the account email. It does not include page content from other sites, prompts, or messages. The extension code does not load the Google tag. The current website source does not load the Rewardful script.
+The browser sends the prompt to the MaxAI API with a model name. This client does not show the provider receiving the prompt.
+Privacy policy: https://www.maxai.me/privacy and https://www.maxai.co/privacy/
+➤ Terms and Conditions
+By installing the extension, you agree to and acknowledge:
+https://www.maxai.co/terms/
+https://www.maxai.co/privacy/
+➤ Any questions, suggestions, or feedback?
+Drop us a line at hello@maxai.me
+4.6 out of 5
+14.5K ratings
+Learn more about results and reviews.
+See all reviews
+Details
+Version
+8.37.5
+Updated
+December 2, 2026
+Flag concern
+Size
+30.93MiB
+Languages
+55 languages
+Deutsch
+,
+English
+,
+English (United Kingdom)
+,
+English (United States)
+,
+Filipino
+,
+Indonesia
+,
+Kiswahili
+,
+Melayu
+,
+Nederlands
+,
+Tiếng Việt
+,
+Türkçe
+,
+català
+,
+dansk
+,
+eesti
+,
+español
+,
+español (Latinoamérica)
+,
+français
+,
+hrvatski
+,
+italiano
+,
+latviešu
+,
+lietuvių
+,
+magyar
+,
+norsk
+,
+polski
+,
+português (Brasil)
+,
+português (Portugal)
+,
+română
+,
+slovenčina
+,
+slovenščina
+,
+suomi
+,
+svenska
+,
+čeština
+,
+Ελληνικά
+,
+български
+,
+русский
+,
+српски
+,
+українська
+,
+հայերեն
+,
+‫עברית‬‎
+,
+‫العربية‬‎
+,
+‫فارسی‬‎
+,
+मराठी
+,
+हिन्दी
+,
+বাংলা
+,
+ગુજરાતી
+,
+தமிழ்
+,
+తెలుగు
+,
+ಕನ್ನಡ
+,
+മലയാളം
+,
+ไทย
+,
+አማርኛ
+,
+中文（中国）
+,
+中文（台灣）
+,
+日本語
+,
+한국어
+Developer
+Website
+Email
+hello@maxai.me
+Non-trader
+This developer has not identified itself as a trader. For consumers in the European Union, please note that consumer rights do not apply to contracts between you and this developer.
+Privacy
+Manage extensions and learn how they're being used in your organization
+Try Chrome Enterprise Core
+MaxAI: Ask AI anything as you browse (GPT, Gemini, Claude, Grok, etc.) has disclosed the following information regarding the collection and usage of your data. More detailed information can be found in the developer's
+privacy policy
+.
+MaxAI: Ask AI anything as you browse (GPT, Gemini, Claude, Grok, etc.) handles the following:
+Personally identifiable information
+Personal communications
+Website content
+See details
+This developer declares that your data is
+Not being sold to third parties, outside of the
+approved use cases
+Not being used or transferred for purposes that are unrelated to the item's core functionality
+Not being used or transferred to determine creditworthiness or for lending purposes
+Support
+For help with questions, suggestions, or problems, visit the developer's
+support site
+Related
+Compose AI: AI-powered Writing Tool
+3.8
+Average rating 3.8 out of 5 stars.
+Learn more about results and reviews.
+Accelerate your writing with AI
+ChatGPT Prompts
+3.6
+Average rating 3.6 out of 5 stars.
+Learn more about results and reviews.
+ChatGPT Prompts
+AI Prompt Genius
+2.8
+Average rating 2.8 out of 5 stars.
+Learn more about results and reviews.
+Craft a custom library of AI Prompts
+Webpilot - Copilot for All, Free & Open
+4.5
+Average rating 4.5 out of 5 stars.
+Learn more about results and reviews.
+Web copilot for all, free & open-source!
+Smart Sidebar: Chat GPT, Claude & DeepSeek
+4.3
+Average rating 4.3 out of 5 stars.
+Learn more about results and reviews.
+Supercharge Your Browser with the AI Sidebar powered by ChatGPT, Claude Sonnet & DeepSeek AI
+Merlin AI
+4.4
+Average rating 4.4 out of 5 stars.
+Learn more about results and reviews.
+AI-powered browser agent by Merlin
+Jetwriter AI: Reply Assistant for Email, WhatsApp, LinkedIn & More
+4.1
+Average rating 4.1 out of 5 stars.
+Learn more about results and reviews.
+Answer emails and messages in seconds. AI writes the reply in Gmail, Outlook, WhatsApp and LinkedIn, in any language. Free to start.
+PromptStorm - ChatGPT, Gemini, Claude Prompts
+3.2
+Average rating 3.2 out of 5 stars.
+Learn more about results and reviews.
+We give you loads of skillfully crafted engineered prompts that you can use with ChatGPT, Google Gemini and Claude.
+Writingmate: All in One AI — GPT, Claude, Gemini, Grok
+4.3
+Average rating 4.3 out of 5 stars.
+Learn more about results and reviews.
+Use GPT, Claude, Gemini, and Grok in one AI sidebar for chat, page context, and image generation.
+Summary Webpage - Summarize Youtube videos | AI - Assistant
+2.3
+Average rating 2.3 out of 5 stars.
+Learn more about results and reviews.
+Summarize any webpage or Youtube video using AI and save time. Get the summary.
+Chat to Notion
+3.2
+Average rating 3.2 out of 5 stars.
+Learn more about results and reviews.
+Save your discussions with ChatGPT, Deepseek, Claude and Mistral directly into Notion!
+Superpower for ChatGPT
+4.6
+Average rating 4.6 out of 5 stars.
+Learn more about results and reviews.
+Folders & Subfolders, Search, Export/Delete, Prompts, Minimap, Gallery, Highlights, Tree Map, Queue, Notes & References for ChatGPT
+Compose AI: AI-powered Writing Tool
+3.8
+Average rating 3.8 out of 5 stars.
+Learn more about results and reviews.
+Accelerate your writing with AI
+ChatGPT Prompts
+3.6
+Average rating 3.6 out of 5 stars.
+Learn more about results and reviews.
+ChatGPT Prompts
+AI Prompt Genius
+2.8
+Average rating 2.8 out of 5 stars.
+Learn more about results and reviews.
+Craft a custom library of AI Prompts
+Webpilot - Copilot for All, Free & Open
+4.5
+Average rating 4.5 out of 5 stars.
+Learn more about results and reviews.
+Web copilot for all, free & open-source!
+Smart Sidebar: Chat GPT, Claude & DeepSeek
+4.3
+Average rating 4.3 out of 5 stars.
+Learn more about results and reviews.
+Supercharge Your Browser with the AI Sidebar powered by ChatGPT, Claude Sonnet & DeepSeek AI
+Merlin AI
+4.4
+Average rating 4.4 out of 5 stars.
+Learn more about results and reviews.
+AI-powered browser agent by Merlin
+Jetwriter AI: Reply Assistant for Email, WhatsApp, LinkedIn & More
+4.1
+Average rating 4.1 out of 5 stars.
+Learn more about results and reviews.
+Answer emails and messages in seconds. AI writes the reply in Gmail, Outlook, WhatsApp and LinkedIn, in any language. Free to start.
+PromptStorm - ChatGPT, Gemini, Claude Prompts
+3.2
+Average rating 3.2 out of 5 stars.
+Learn more about results and reviews.
+We give you loads of skillfully crafted engineered prompts that you can use with ChatGPT, Google Gemini and Claude.
+keyboard_arrow_left
+Smart Sidebar: Chat GPT, Claude & DeepSeek
+4.3
+Average rating 4.3 out of 5 stars.
+Learn more about results and reviews.
+Supercharge Your Browser with the AI Sidebar powered by ChatGPT, Claude Sonnet & DeepSeek AI
+Merlin AI
+4.4
+Average rating 4.4 out of 5 stars.
+Learn more about results and reviews.
+AI-powered browser agent by Merlin
+Jetwriter AI: Reply Assistant for Email, WhatsApp, LinkedIn & More
+4.1
+Average rating 4.1 out of 5 stars.
+Learn more about results and reviews.
+Answer emails and messages in seconds. AI writes the reply in Gmail, Outlook, WhatsApp and LinkedIn, in any language. Free to start.
+PromptStorm - ChatGPT, Gemini, Claude Prompts
+3.2
+Average rating 3.2 out of 5 stars.
+Learn more about results and reviews.
+We give you loads of skillfully crafted engineered prompts that you can use with ChatGPT, Google Gemini and Claude.
+Writingmate: All in One AI — GPT, Claude, Gemini, Grok
+4.3
+Average rating 4.3 out of 5 stars.
+Learn more about results and reviews.
+Use GPT, Claude, Gemini, and Grok in one AI sidebar for chat, page context, and image generation.
+Summary Webpage - Summarize Youtube videos | AI - Assistant
+2.3
+Average rating 2.3 out of 5 stars.
+Learn more about results and reviews.
+Summarize any webpage or Youtube video using AI and save time. Get the summary.
+Chat to Notion
+3.2
+Average rating 3.2 out of 5 stars.
+Learn more about results and reviews.
+Save your discussions with ChatGPT, Deepseek, Claude and Mistral directly into Notion!
+Superpower for ChatGPT
+4.6
+Average rating 4.6 out of 5 stars.
+Learn more about results and reviews.
+Folders & Subfolders, Search, Export/Delete, Prompts, Minimap, Gallery, Highlights, Tree Map, Queue, Notes & References for ChatGPT
+Compose AI: AI-powered Writing Tool
+3.8
+Average rating 3.8 out of 5 stars.
+Learn more about results and reviews.
+Accelerate your writing with AI
+ChatGPT Prompts
+3.6
+Average rating 3.6 out of 5 stars.
+Learn more about results and reviews.
+ChatGPT Prompts
+AI Prompt Genius
+2.8
+Average rating 2.8 out of 5 stars.
+Learn more about results and reviews.
+Craft a custom library of AI Prompts
+Webpilot - Copilot for All, Free & Open
+4.5
+Average rating 4.5 out of 5 stars.
+Learn more about results and reviews.
+Web copilot for all, free & open-source!
+keyboard_arrow_right
+Search
+Clear search
+Close search
+Google apps
+Main menu
+About Chrome Web Store
+Developer Dashboard
+Privacy Policy
+Terms of Service
+Help

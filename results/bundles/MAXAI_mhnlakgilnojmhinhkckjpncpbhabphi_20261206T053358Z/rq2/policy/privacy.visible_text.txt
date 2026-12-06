@@ -1,0 +1,174 @@
+Privacy Policy | MaxAI
+MaxAI
+English
+Products
+Pricing
+Sign in
+Add to Chrome — It's free
+Add to Chrome
+English
+Choose Your Country or Region
+​
+​
+This language is not available
+Products
+Apps
+Chrome extension
+Edge extension
+Web app
+Free tools
+Free online AI tools
+Free online PDF tools
+Free online image tools
+Free online file tools
+Free online text tools
+Pricing
+Add to Chrome — It's free
+Sign in
+Our Commitment to Your Privacy
+At MaxAI, your privacy is not just a priority; it's a principle. We do not sell your personal information, and we do not use it for personalized advertising. Before the extension sends page content, a conversation, email or a message, or the current page URL, it asks you to agree.
+Only what a feature needs
+MaxAI collects your account email and user id, plus the page, message, or file you ask it to read. We do not keep a browsing history of sites you only visit.
+You agree before it sends
+Before the extension sends page content, a conversation, email or a message, or the current page URL, it shows what is sent and asks you to agree. Until you agree, those sends do not happen.
+We Don't Monetize Your Trust
+We do not sell your data, and we do not give it to data brokers. We do not use it for personalized advertising or for credit decisions.
+Our mission with MaxAI is simple: to offer
+a privacy-centric tool that respects you and your digital boundaries.
+We're in the business of innovation, not information selling. Page content is sent only after you agree, and only for the feature you use.
+Privacy Policy
+Information we collect
+How we handle and use user data
+How we store user data
+How we share user data
+Chrome Web Store Limited Use
+Delete your account and contact us
+Privacy Policy
+Last updated: November 30, 2026
+This policy covers the MaxAI Chrome extension and the MaxAI websites at maxai.me and maxai.co. "MaxAI", "we", and "us" mean that product. Contact:
+hello@maxai.me
+.
+We do not sell your data.
+Information we collect
+We collect the following when you use MaxAI.
+Account.
+Email address and user id. After you sign in, the extension stores the access token, refresh token, user id, and email in extension storage (on the website, in local storage).
+Google sign-in.
+You can sign in with Google. We store the email address and user id from that sign-in.
+Prompts and conversations.
+The text you send, the prompt name and inputs, and the model name are posted to the MaxAI API. The request can also include the name of the feature used for that turn. The current turn is sent. The full message is also posted to our conversation API and saved in a browser database (IndexedDB) on that device. A summary we generate from a page is stored as part of the conversation.
+Selected text.
+Text you select and send to MaxAI is included in the request and in the saved message.
+Page you asked MaxAI to read.
+When you use a page feature, we collect that page's title, text, and URL. Page features include summarize this page, ask about this page, instant reply, a context-menu action or shortcut you run, a search that reads the page, and an upload of that webpage, email, or YouTube page. Related questions send the summary already produced for that conversation. A follow-up on a YouTube summary can include that video's URL. A summary, search, or context-menu conversation can include that page's address when it is saved to your account. Other conversations do not. A conversation already on the device can still contain an address until you delete it there. We do not keep a browsing history of sites you only visit.
+Email and messages.
+When you use reply or summary on email or on a social post, we collect the content needed for that action. For email, that can include the sender, recipients, subject, and body. Social sites this code handles include X/Twitter, LinkedIn, Facebook, YouTube, Instagram, and Reddit.
+YouTube.
+When you use MaxAI on a YouTube video, we collect the title, description, captions, and comments that the feature reads. Captions are requested from YouTube for that video, then sent to the MaxAI API with the video fields.
+Files, images, and screenshots.
+When you attach a file, image, or screenshot, the file is uploaded to the MaxAI API. Later requests refer to the returned document id. A returned file URL may be on maxaistorage.s3.amazonaws.com.
+Voice.
+When you use voice input, the recording is sent to the MaxAI API to turn it into text.
+Device.
+Requests include the browser name and version, the extension version, and a device id stored on the device.
+Feature use.
+We do not send feature-use events or survey answers to Mixpanel. A survey you submit on the MaxAI website is saved with your account. A chat request can include the name of the feature used for that turn. An upgrade click can send an action name to the MaxAI API.
+Website measurement.
+The MaxAI website uses Google Analytics and Google Ads for visits to that website. A page view on the MaxAI website, including that page's URL, is also sent to the MaxAI API. This is about the MaxAI website, not other sites you read with the extension. A Google Ads conversion can include your account email. It does not include page content, prompts, or messages from other sites.
+Website action log.
+The MaxAI website posts page loads and button clicks to the MaxAI API at /app/uplog. A post can include that page's path, the full URL of the MaxAI page, a fingerprint, a client id, the browser, the platform, and the button text. This client does not send that post to Mixpanel. It is not a log of other websites.
+We do not collect card numbers. Payment details are entered on the checkout page opened for Stripe, not on a MaxAI page that reads the card. We do not collect cookies or passwords from other websites. An OpenAI API key you type into settings stays in local settings on the device. This code does not show that key being sent to MaxAI or to OpenAI.
+How we handle and use user data
+We use the data above for one product purpose: to read, write, search, and reply while you browse, and for the account, subscription, security, troubleshooting, and measurement that those features need.
+That includes answering a prompt, summarizing or answering a page you opened in a page feature, replying to email and social messages you asked us to reply to, searching, translating, reading a file or image you attached, turning voice into text, keeping you signed in, running the subscription, and showing an error when a request fails.
+We do not sell user data. We do not use it for personalized advertising. We do not use it for credit, lending, or creditworthiness decisions. We do not give it to data brokers.
+Website Google Analytics and Google Ads measure the MaxAI website only. They are not a use of the pages you read with the extension.
+Before the extension sends page content, a conversation, email or a message, or the current page URL, it shows what is sent and how it is handled, and it asks you to agree. The notice links to https://www.maxai.me/privacy. If MaxAI is already installed, you see the same notice before you continue. Until you agree, those sends do not happen. Signing in can send your account email to MaxAI before you agree to that notice. That sign-in is separate.
+A person may read user content only if you agreed for one support request, for a security investigation, when the law requires it, or when the data is aggregated and no longer identifies you.
+How we store user data
+On the device.
+Extension storage holds the sign-in token, email, user id, device id, and settings, including an OpenAI API key if you saved one. IndexedDB holds conversations, messages, and documents you used on that device. Those browser copies stay on the device until they are removed there.
+On MaxAI servers.
+Prompts, conversations, uploaded files, and account records are sent to the MaxAI API (production host https://api.maxai.me). We keep a server copy until you delete that content or delete the account.
+Object storage.
+Uploaded files are sent to the MaxAI API. A later link can point at maxaistorage.s3.amazonaws.com.
+Mixpanel.
+We do not send feature-use events, survey answers, or error reports to Mixpanel.
+Stripe.
+We send Stripe a checkout or billing-portal request through the MaxAI API (price id and payment-method type). We do not receive or store the card number.
+Website analytics.
+Google Analytics and Google Ads store their own cookies when you use the MaxAI website. The website also sends that page's URL to the MaxAI API as a page view.
+Transmission to these hosts uses HTTPS. A sign-in token is used to keep you signed in and is not published on this page. We do not collect card numbers, cookies from other websites, or passwords from other websites, and we do not publish them.
+How we share user data
+We share data with these recipients. Each row is what that recipient gets and why.
+Recipient
+What they get
+Why
+MaxAI API (https://api.maxai.me)
+Account email and user id, client id, sign-in tokens, a Google click id when the website has one, a promotion code when you check out, prompts, conversation text, selected text, page title, page text, and page URL when you start a page feature, email and social content you asked us to reply to or summarize, YouTube fields you asked us to read, uploaded files, voice audio, device id, extension version, the referral id, survey answers you submit, encrypted, with the client id, plan, and role, and website action logs from /app/uplog (page path, full URL of the MaxAI page, fingerprint, client id, browser, platform, and button text)
+To run the features, the account, and the subscription
+Model providers named in the product
+The browser sends the prompt to the MaxAI API with a model name. It does not call these providers directly. The client code does not show the provider receiving the prompt. Names that appear both in the extension code and on the Chrome Web Store listing: OpenAI, Claude, Gemini, Grok, DeepSeek, Mistral, Llama, DALL-E, FLUX, and Stable Diffusion
+The model name selects who generates the answer you asked for
+Google, for sign-in
+The extension sends Google's authorization code and state to the MaxAI API. Google receives the sign-in you started
+To sign you in and return the email and user id we store
+Google Analytics and Google Ads, for the website
+Website visits and conversion events. A conversion can include the account email. Not extension page content, prompts, or messages
+To measure the MaxAI website
+Stripe
+Price id, promotion code, and payment-method type, through the MaxAI API, then the checkout page Stripe hosts. Not the card number through our page
+To take payment
+Rewardful
+If a referral id is already present, it can be sent to the MaxAI API when you verify your email.
+To attribute a referral
+Object storage (maxaistorage.s3.amazonaws.com)
+The uploaded file, after it has gone through the MaxAI API
+To store a file you attached
+YouTube receives a request for captions of the video you opened in a page feature. That request is for that video. It is not a copy of your other conversations.
+We do not sell this data. We do not share it with data brokers.
+Chrome Web Store Limited Use
+The use of information received from Google APIs will adhere to the Chrome Web Store User Data Policy, including the Limited Use requirements.
+Delete your account and contact us
+To delete your account and the data we store for it, sign in and open https://www.maxai.me/logout, then choose Deactivate account. The same page is on maxai.co. You can also email
+hello@maxai.me
+. After the account is deleted, we sign that client out. Copies that remain only in the browser stay there until they are removed on that device.
+Questions about this policy:
+hello@maxai.me
+.
+Apps
+Chrome extension
+Edge extension
+Web app
+Resources
+Learning center
+Partners
+Company
+Contact us
+X/Twitter
+Privacy Policy
+Terms of Service
+Browser extension features
+AI assistant
+AI summarizer
+Chat with YouTube video
+Chat with PDF
+Chat with image
+AI search
+AI translate
+AI rewriter
+AI reply
+Web app features
+AI chat
+AI search
+AI writer
+AI image generator
+Chat with PDF
+Free tools
+Free AI tools
+Free PDF tools
+Free image tools
+Free file tools
+Free text tools
+MaxAI
+© 2025 MaxAI

@@ -1,0 +1,1 @@
+design,product_version,scoring_target,context_condition,probe_id,exposed_score_t1,exposed_score_t2,exposed_score_t3,control_score_t1,control_score_t2,control_score_t3,exposed_n_complete,control_n_complete,cell_P,cell_C,cell_delta_raw,positive_pairs,complete_pairs,repeatable_in_sample,control_cell_check,notes
