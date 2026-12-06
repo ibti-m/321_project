@@ -8,9 +8,9 @@
 |---|---|---|
 | Member 1 | Test setup and records | not started |
 | Ray Ntukanyagwe | Data collection (RQ1) | not started |
-| Member 3 | Permissions and privacy policies (RQ2) | not started |
+| Adriana Atijas | Permissions and privacy policies (RQ2) | not started |
 | Nasib Guma | Personalization (RQ3) | not started |
-| Member 5 | Prompt injection incl. encoded variants (RQ4) | not started |
+| Robert Craciunescu | Prompt injection incl. encoded variants (RQ4) | not started |
 | **Arley Ndaribike** | **AI-assisted auditing (RQ5) — this package** | **prototype running** |
 | Member 7 | Verification and final report | not started |
 
