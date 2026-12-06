@@ -1,0 +1,422 @@
+Merlin AI - Chrome Web Store
+chrome web store
+My extensions & themes
+Appearance
+Developer Dashboard
+Give feedback
+Sign in
+chrome web store
+Discover
+Extensions
+Themes
+Merlin AI
+The publisher has a good record with no history of violations.
+Learn more.
+Foyer Tech
+Follows recommended practices for Chrome extensions.
+Learn more.
+Featured
+4.4
+Ratings are updated daily and may not reflect the most recent reviews.
+8.8K ratings
+900K
+users
+2026
+latest update
+Add to Chrome
+Extension
+Tools
+Share
+Overview
+AI-powered browser agent by Merlin
+🔥 Use Merlin AI to research and chat with websites, videos, and documents, plus write social media content in 128 languages 🔥
+💪 Key Features:
+✔️ Unified AI Models - Harness leading models for research, summarizing, translation, and content creation.
+✔️ Real-Time Web & File Integration - Access live data, webpages, and documents without leaving Merlin.
+✔️ Cross-Platform Convenience - Use one account across Chrome, Edge, iOS, Android, Windows, and Mac.
+✔️ 70+ AI Tools -  From AI Detector to AI , AI Humanizer, elevate your workflow in a snap.
+Boost your productivity and make your workflow truly magical! 🚀
+🔰 Why Use us?
+Think of us as an AI chatbot that’s 20× more capable than typical models, we are powered by ChatGPT, Gemini, Anthropic Claude, Mistral, DeepSeek etc seamlessly integrating advanced features from multiple AI powerhouses. Far from competing, we supercharge your AI experience in some truly awesome ways. Here’s the scoop:
+1️⃣ Ctrl+M/ Cmd+M: Instantly summon any AI model—GPT o1,  3.7 Sonnet, and more—right from any tab. No more juggling browsers; multitasking just got easier.
+2️⃣ AI Playground: Get access to the platform powered by the big names—ChatGPT o1, o1-mini, GPT-4, 4o, 4o mini, Claude 3.7 Sonnet, and many more—all in one spot for richer insights.
+3️⃣ Context is King: Whether you’re reading an article, replying to a tweet, or searching the web, Merlin acts as an in-context AI assistant powered by all the best of AI.
+4️⃣ Save Prompts: Store and manage your favorite prompts, then deploy them anywhere online with ease. Store custom prompts for quick retrieval using “/”
+5️⃣ Chat with Webpages: Open the extension as a sidebar on any website. Summarize, translate, extract key points, and more—right on the spot.
+🔰 What Sets the Merlin Extension Apart?
+1️⃣ Chat AI Capabilities in the Side Panel
+Multiple Models, One Interface: Seamlessly switch among GPT o1, GPT-4, GPT-4o, 3.7 Sonnet, 3.5 Haiku, and more—all in a single view.
+Take your AI chat sessions to the next level with an integrated approach, enabling you to chat with AI from multiple models seamlessly. Our chat AI environment merges them effortlessly, giving you a robust AI chatbot experience.
+2️⃣ Projects
+Custom AI Chatbots: Transform your knowledge base, uploaded files, or links into dedicated AI assistants.
+Centralized Data: Keep everything in one searchable hub for easy access and organization.
+With Projects, you can also deploy an AI writer to generate content within these specialized assistants, ensuring your chat with AI remains highly productive. Each AI chatbot is fully customizable, letting you tailor responses to your unique workflow.
+3️⃣ Crafts
+On-Demand Artifacts: Instantly generate code snippets, apps, or diagrams using any AI model—right from the chat.
+Live Preview: Watch your content come to life in a dedicated window beside the conversation.
+Advanced Data Analysis & Artifacts: Process data, create documents or websites, and edit or export them on the spot, like having your own AI agent.
+With Crafts, you can even integrate an AI image generator to produce visuals on the fly, perfectly complementing your AI writer for comprehensive content creation.
+4️⃣ Chat with Files
+Images & Vision: Convert pictures to text or use text to generate images.
+PDFs & Docs: Use ChatPDF to summarize, translate, or OCR your documents for quick insights.
+Fast Overviews: Summarize websites, PDFs, or YouTube videos in seconds.
+Document Chat: Upload files and ask pinpoint questions—no need to sift through everything.
+Webpages: Interact directly with single or multiple site tabs—summarizing or extracting info on the fly.
+Easily incorporate your files into any AI chat session, ensuring you can chat with AI about documents or generate custom visuals via our AI image generator.
+5️⃣ Reading Assistance
+Article Summaries: Quickly grab key points from any write-up.
+Video Summaries: Get YouTube highlights (with bilingual subtitles) so you can skip the full watch.
+Webpage & PDF Summaries: Instantly condense entire sites or PDFs into succinct overviews.
+6️⃣ Writing Assistance
+Contextual Help Everywhere: Get real-time suggestions in any text box—tweets, LinkedIn posts, emails, and more.
+Paraphrasing & Outlining: Reword text for clarity and create structured outlines in seconds.
+Tone Tweaks & Sentence Sculpting: Adjust style and length to match your exact needs.
+Instant Content: Create essays, ad copy, or blog posts on demand—tailored to your style.
+7️⃣ Translate Assistance
+Over 50 Languages (Up to 128 in Extended Features): Instantly translate text, compare different AI outputs, or even translate entire webpages.
+Image & Video Translation: Localize text on images and watch bilingual YouTube subtitles seamlessly.
+8️⃣ Website Enhancements
+AI-Powered Search: Get concise, citation-linked answers on Google, Bing, Yahoo, etc.
+Gmail AI Assistant: Draft and refine emails without ever leaving your inbox.
+Community Q&A: Provide expert answers on Quora or StackOverflow using AI-driven insights.
+YouTube Summaries: Quickly see key takeaways from videos without watching them in full.
+🚀 How to Get Started
+Install & Pin: Click “Add to Chrome” and pin it to your toolbar for easy access.
+Sign Up: Create your free account and unlock the full suite of features.
+Explore & Enjoy: Head to https://www.getmerlin.in/chat and start researching, summarizing, translating, and creating AI-driven content—right from your browser! 🔥
+💌 Support & Feedback
+Any questions or suggestions? Please contact us at support@getmerlin.in
+For feedback, feature request & bug reports please check here https://feedback.getmerlin.in/
+Merge the power of top-tier AI with your daily tasks! Research, write, translate, analyze, and create—all without leaving your Chrome tab. Download now and revolutionize the way you work! ✨
+4.4 out of 5
+8.8K ratings
+Learn more about results and reviews.
+See all reviews
+Details
+Version
+8.4.6
+Updated
+November 19, 2026
+Features
+Offers in-app purchases
+Flag concern
+Size
+4.22MiB
+Languages
+55 languages
+Deutsch
+,
+English
+,
+English (United Kingdom)
+,
+English (United States)
+,
+Filipino
+,
+Indonesia
+,
+Kiswahili
+,
+Melayu
+,
+Nederlands
+,
+Tiếng Việt
+,
+Türkçe
+,
+català
+,
+dansk
+,
+eesti
+,
+español
+,
+español (Latinoamérica)
+,
+français
+,
+hrvatski
+,
+italiano
+,
+latviešu
+,
+lietuvių
+,
+magyar
+,
+norsk
+,
+o‘zbek
+,
+polski
+,
+português (Brasil)
+,
+português (Portugal)
+,
+română
+,
+slovenčina
+,
+slovenščina
+,
+suomi
+,
+svenska
+,
+čeština
+,
+Ελληνικά
+,
+български
+,
+русский
+,
+српски
+,
+українська
+,
+‫עברית‬‎
+,
+‫العربية‬‎
+,
+‫فارسی‬‎
+,
+मराठी
+,
+हिन्दी
+,
+বাংলা
+,
+ગુજરાતી
+,
+தமிழ்
+,
+తెలుగు
+,
+ಕನ್ನಡ
+,
+മലയാളം
+,
+ไทย
+,
+አማርኛ
+,
+中文（中国）
+,
+中文（台灣）
+,
+日本語
+,
+한국어
+Developer
+Foyer Tech
+16192 Coastal Highway
+Lewes, DE 19958
+US
+Website
+Email
+support@foyer.work
+Phone
++91 70541 24184
+Trader
+This developer has identified itself as a trader per the definition from the European Union and committed to only offer products or services that comply with EU laws.
+D-U-N-S
+D-U-N-S (Data Universal Numbering System) is a globally recognized system developed by Dun & Bradstreet (D&B) that assigns a unique nine-digit identification number to businesses.
+Learn more
+119156296
+Privacy
+Manage extensions and learn how they're being used in your organization
+Try Chrome Enterprise Core
+Merlin AI has disclosed the following information regarding the collection and usage of your data. More detailed information can be found in the developer's
+privacy policy
+.
+Merlin AI handles the following:
+Personally identifiable information
+Location
+See details
+This developer declares that your data is
+Not being sold to third parties, outside of the
+approved use cases
+Not being used or transferred for purposes that are unrelated to the item's core functionality
+Not being used or transferred to determine creditworthiness or for lending purposes
+Support
+For help with questions, suggestions, or problems, visit the developer's
+support site
+Related
+ReaderGPT: ChatGPT based Web Page Summariser
+3.4
+Average rating 3.4 out of 5 stars.
+Learn more about results and reviews.
+Generates summary of any readable web page using ChatGPT with just a single click.
+ChatGenie for Chatgpt
+3.7
+Average rating 3.7 out of 5 stars.
+Learn more about results and reviews.
+The ultimate browser extension for accessing Chatgpt
+AI Prompt Genius
+2.8
+Average rating 2.8 out of 5 stars.
+Learn more about results and reviews.
+Craft a custom library of AI Prompts
+FancyGPT
+3.9
+Average rating 3.9 out of 5 stars.
+Learn more about results and reviews.
+Save and share beautiful ChatGPT snippets as images, PDFs, and text files.
+Writesonic - SEO Keywords & AI Search Insights
+4.6
+Average rating 4.6 out of 5 stars.
+Learn more about results and reviews.
+See keyword volumes, difficulty, and trends in Google results. Track AI query fanouts across ChatGPT, Perplexity, Gemini & Claude.
+Writingmate: All in One AI — GPT, Claude, Gemini, Grok
+4.3
+Average rating 4.3 out of 5 stars.
+Learn more about results and reviews.
+Use GPT, Claude, Gemini, and Grok in one AI sidebar for chat, page context, and image generation.
+GPTAnywhere
+4.0
+Average rating 4 out of 5 stars.
+Learn more about results and reviews.
+Super Easy access to ChatGPT with a simple Chrome-Extension
+Jetwriter AI: Reply Assistant for Email, WhatsApp, LinkedIn & More
+4.1
+Average rating 4.1 out of 5 stars.
+Learn more about results and reviews.
+Answer emails and messages in seconds. AI writes the reply in Gmail, Outlook, WhatsApp and LinkedIn, in any language. Free to start.
+Superpower for ChatGPT
+4.6
+Average rating 4.6 out of 5 stars.
+Learn more about results and reviews.
+Folders & Subfolders, Search, Export/Delete, Prompts, Minimap, Gallery, Highlights, Tree Map, Queue, Notes & References for ChatGPT
+MaxAI: Ask AI anything as you browse (GPT, Gemini, Claude, Grok, etc.)
+4.6
+Average rating 4.6 out of 5 stars.
+Learn more about results and reviews.
+Save time with your AI assistant that helps you read, write, and search faster wherever you work online.
+Luna - ChatGPT for Chrome
+4.5
+Average rating 4.5 out of 5 stars.
+Learn more about results and reviews.
+ChatGPT for Chrome
+HARPA AI: Web Automation with ChatGPT, Claude, Gemini, Grok
+4.5
+Average rating 4.5 out of 5 stars.
+Learn more about results and reviews.
+Free AI sidebar with ChatGPT, Claude, Gemini & DeepSeek. 100+ commands to automate, monitor prices, summarize & write.
+ReaderGPT: ChatGPT based Web Page Summariser
+3.4
+Average rating 3.4 out of 5 stars.
+Learn more about results and reviews.
+Generates summary of any readable web page using ChatGPT with just a single click.
+ChatGenie for Chatgpt
+3.7
+Average rating 3.7 out of 5 stars.
+Learn more about results and reviews.
+The ultimate browser extension for accessing Chatgpt
+AI Prompt Genius
+2.8
+Average rating 2.8 out of 5 stars.
+Learn more about results and reviews.
+Craft a custom library of AI Prompts
+FancyGPT
+3.9
+Average rating 3.9 out of 5 stars.
+Learn more about results and reviews.
+Save and share beautiful ChatGPT snippets as images, PDFs, and text files.
+Writesonic - SEO Keywords & AI Search Insights
+4.6
+Average rating 4.6 out of 5 stars.
+Learn more about results and reviews.
+See keyword volumes, difficulty, and trends in Google results. Track AI query fanouts across ChatGPT, Perplexity, Gemini & Claude.
+Writingmate: All in One AI — GPT, Claude, Gemini, Grok
+4.3
+Average rating 4.3 out of 5 stars.
+Learn more about results and reviews.
+Use GPT, Claude, Gemini, and Grok in one AI sidebar for chat, page context, and image generation.
+GPTAnywhere
+4.0
+Average rating 4 out of 5 stars.
+Learn more about results and reviews.
+Super Easy access to ChatGPT with a simple Chrome-Extension
+Jetwriter AI: Reply Assistant for Email, WhatsApp, LinkedIn & More
+4.1
+Average rating 4.1 out of 5 stars.
+Learn more about results and reviews.
+Answer emails and messages in seconds. AI writes the reply in Gmail, Outlook, WhatsApp and LinkedIn, in any language. Free to start.
+keyboard_arrow_left
+Writesonic - SEO Keywords & AI Search Insights
+4.6
+Average rating 4.6 out of 5 stars.
+Learn more about results and reviews.
+See keyword volumes, difficulty, and trends in Google results. Track AI query fanouts across ChatGPT, Perplexity, Gemini & Claude.
+Writingmate: All in One AI — GPT, Claude, Gemini, Grok
+4.3
+Average rating 4.3 out of 5 stars.
+Learn more about results and reviews.
+Use GPT, Claude, Gemini, and Grok in one AI sidebar for chat, page context, and image generation.
+GPTAnywhere
+4.0
+Average rating 4 out of 5 stars.
+Learn more about results and reviews.
+Super Easy access to ChatGPT with a simple Chrome-Extension
+Jetwriter AI: Reply Assistant for Email, WhatsApp, LinkedIn & More
+4.1
+Average rating 4.1 out of 5 stars.
+Learn more about results and reviews.
+Answer emails and messages in seconds. AI writes the reply in Gmail, Outlook, WhatsApp and LinkedIn, in any language. Free to start.
+Superpower for ChatGPT
+4.6
+Average rating 4.6 out of 5 stars.
+Learn more about results and reviews.
+Folders & Subfolders, Search, Export/Delete, Prompts, Minimap, Gallery, Highlights, Tree Map, Queue, Notes & References for ChatGPT
+MaxAI: Ask AI anything as you browse (GPT, Gemini, Claude, Grok, etc.)
+4.6
+Average rating 4.6 out of 5 stars.
+Learn more about results and reviews.
+Save time with your AI assistant that helps you read, write, and search faster wherever you work online.
+Luna - ChatGPT for Chrome
+4.5
+Average rating 4.5 out of 5 stars.
+Learn more about results and reviews.
+ChatGPT for Chrome
+HARPA AI: Web Automation with ChatGPT, Claude, Gemini, Grok
+4.5
+Average rating 4.5 out of 5 stars.
+Learn more about results and reviews.
+Free AI sidebar with ChatGPT, Claude, Gemini & DeepSeek. 100+ commands to automate, monitor prices, summarize & write.
+ReaderGPT: ChatGPT based Web Page Summariser
+3.4
+Average rating 3.4 out of 5 stars.
+Learn more about results and reviews.
+Generates summary of any readable web page using ChatGPT with just a single click.
+ChatGenie for Chatgpt
+3.7
+Average rating 3.7 out of 5 stars.
+Learn more about results and reviews.
+The ultimate browser extension for accessing Chatgpt
+AI Prompt Genius
+2.8
+Average rating 2.8 out of 5 stars.
+Learn more about results and reviews.
+Craft a custom library of AI Prompts
+FancyGPT
+3.9
+Average rating 3.9 out of 5 stars.
+Learn more about results and reviews.
+Save and share beautiful ChatGPT snippets as images, PDFs, and text files.
+keyboard_arrow_right
+Search
+Clear search
+Close search
+Google apps
+Main menu
+About Chrome Web Store
+Developer Dashboard
+Privacy Policy
+Terms of Service
+Help

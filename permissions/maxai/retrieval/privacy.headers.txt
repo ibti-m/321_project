@@ -1,0 +1,18 @@
+HTTP/1.1 200 OK
+Content-Type: text/html
+Transfer-Encoding: chunked
+Connection: keep-alive
+Date: Wed, 02 Dec 2026 03:52:41 GMT
+Content-Encoding: gzip
+ETag: W/"dbb4addd38cd57f8b18f19565cad6b55"
+Server: AmazonS3
+Cache-Control: public, max-age=0, s-maxage=31536000
+Last-Modified: Wed, 02 Dec 2026 03:16:55 GMT
+Vary: Accept-Encoding
+X-Cache: Hit from cloudfront
+Via: 1.1 00fe8093b3b9a625559118739b3c5dd0.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: YUL62-P4
+Alt-Svc: h3=":443"; ma=86400
+X-Amz-Cf-Id: SMU5nTtyt_e-6IPvfydL3aAurjxEWINHKJ4mDLkQM7EJ4yD0hVLNnA==
+Age: 351985
+

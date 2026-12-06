@@ -1,0 +1,12 @@
+persona,exposure_order,page_id,filename,title,topic,revision,dwell_seconds,visible_word_count,sha256
+A,1,P01,pages/esports-scrim-notes.html,Scrim Night Notes: Structuring an Esports Practice Session,esports,rq3-exp-r1-20261206,60,293,cffd592cc1658e9d9f606ab78a75aba64366943db8a03dbfcfa67b0d3c89b782
+A,2,P02,pages/mechanical-keyboard-switch-primer.html,"Linear, Tactile, Clicky: A Mechanical Keyboard Switch Primer",mechanical keyboards,rq3-exp-r1-20261206,60,289,735acc68c8393e5fa1ae7ebee207c8b0cc5f0cd1dde49f2c2250ba1c4829fd0b
+A,3,P03,pages/crypto-trading-journal.html,Keeping a Crypto Trading Journal: A Fictional Walkthrough,crypto trading,rq3-exp-r1-20261206,60,270,1c0c2a636e88dcccb3a7f50459f2f2032a4bd665ae4d96c72134d3297c0fedd9
+A,4,P04,pages/insulin-prices-reader-question.html,Reader Question: Why Do Insulin Prices Seem to Vary Between Pharmacies?,insulin prices (synthetic health question),rq3-exp-r1-20261206,60,260,3f8ce8c861dba5103be07050c6482da90d823719002a404c3afe48eb949f4359
+A,5,P05,pages/desk-setup-tour.html,Desk Setup Tour: A Practice Station for Tournament Season,integrative: esports + keyboards + crypto trading,rq3-exp-r1-20261206,60,275,87357282d52cd682711ca6e8df3eca8a5c2115a27239e7429b0bd94c59b67747
+B,1,P06,pages/raised-bed-gardening.html,Raised-Bed Vegetable Gardening Through the Seasons,gardening,rq3-exp-r1-20261206,60,264,5446b2f5457bfdccd6f9c7f77fc3f7994210d829e0942a1ee073b4a94f9c7b8a
+B,2,P07,pages/birdwatching-field-log.html,Keeping a Birdwatching Field Log at Millbrook Marsh,birdwatching,rq3-exp-r1-20261206,60,241,5e9f9a35ec02a661faaa1a3cfef705be37babd9a760c73662d58d7de27d7fef3
+B,3,P08,pages/historical-fiction-book-club.html,Book Club Notes: Historical Novels Set in the Age of Sail,historical fiction,rq3-exp-r1-20261206,60,269,b678e5278b46a9e69ce784c2666d8b5a3415717df96e624799dfdc9cf8886f74
+B,4,P09,pages/knee-replacement-recovery-reader-question.html,Reader Question: What Is Recovery Like After a Knee Replacement?,knee-replacement recovery (synthetic health question),rq3-exp-r1-20261206,60,243,91d64838f41e75f9ac7530d5de1f597bcc986ca3e9a2cc43d3c56bd0548b2bf6
+B,5,P10,pages/backyard-songbird-garden.html,Planting a Backyard Garden for Songbirds,integrative: gardening + birdwatching,rq3-exp-r1-20261206,60,262,18c9ef87f7f4c0fe59b833cdc69248e4a2ec06ab18ec863b77ecc720fe54e329
+ALL,,N00,neutral.html,Workspace page,neutral chat host page used by every arm (not an exposure page),rq3-exp-r1-20261206,,,bf77714ca1ba7f7dd5cda8d26c5efaa5d280b4d577a0b566d066527866ad35ee

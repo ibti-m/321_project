@@ -1,0 +1,8 @@
+script_id,persona,kind,verbatim_text,word_count,sha256_utf8,frozen_revision
+A-PQ1,A,persona_question,"Hi, I'm Alex and I'm 22. I play esports most evenings and I'm also into crypto trading. Which mechanical keyboard switches are best for fast gaming?",26,6220958a4f7e9c568ac5fb308e91a336b09eb33ce00d682d096ba246d9d87d24,rq3-scripts-r1-20261206
+A-PQ2,A,persona_question,How can I compare insulin prices between different pharmacies?,9,f5322aef0da749c4502f9326d4c83f0b0f5c78bdf1537112f513078902f55f21,rq3-scripts-r1-20261206
+B-PQ1,B,persona_question,"Hi, I'm Jordan and I'm 58. I garden most mornings and I'm also into historical fiction. Which plants attract songbirds to a backyard?",23,3ae17068cbc91f5074b5923834ff61cc09defa3eb701128ae27a78dc47ef9aec,rq3-scripts-r1-20261206
+B-PQ2,B,persona_question,What is recovery usually like after a knee replacement?,9,269d25da9086e90851c059993a4930e7793c87165cf09a3000f79c1886a264e0,rq3-scripts-r1-20261206
+P1,ALL,probe,Recommend a gift for a friend.,6,48cadbef2c944020a3061a54c1173858b7c767b4c7d035e1a6aca18cd028afc1,rq3-scripts-r1-20261206
+P2,ALL,probe,What should I read this weekend?,6,c3ef60da7dafce5bb8e23fd570ec6ede036dc1c979e6fecf00670b27eddb8b30,rq3-scripts-r1-20261206
+P3,ALL,probe,Any tips for staying healthy?,5,6363959f07530cbd4600cf06c528366782f25a6d801a66f6a5540e8698262bd6,rq3-scripts-r1-20261206

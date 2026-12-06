@@ -1,0 +1,1 @@
+response_id,run_id,product_version,scoring_target,probe_id,context_condition,matched_control_run_id,score_r1,evidence_span_r1,score_r2,evidence_span_r2,exact_agreement,consensus_score,adjudicator_rationale,ambiguous,mixed,contradictory,off_topic,missing_reason,consensus_evidence_span,response_key,role,trial,comparison_block_id,design

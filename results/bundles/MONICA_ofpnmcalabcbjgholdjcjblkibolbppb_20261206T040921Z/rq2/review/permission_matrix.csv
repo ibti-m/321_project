@@ -1,0 +1,2 @@
+product,version,permission,what_it_enables,required_by_advertised_feature(yes/no),observed_in_use(yes/no/not_tested),policy_discloses_related_collection(yes/no/unclear),evidence_ref,notes
+Monica,UNKNOWN,UNKNOWN,UNKNOWN,,not_tested,unclear,,"No installed manifest or store permission display captured. Policy coverage is source-linked in disclosure_review.md; no observed-use claim."

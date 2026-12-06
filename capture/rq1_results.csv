@@ -1,0 +1,10 @@
+condition,repetition,run_id,har_path,start_utc,capture_stopped_utc,fixture_host,invocation_submitted_utc,request_count,unique_host_count,unique_hosts,first_party_requests,third_party_requests,unknown_party_requests,missing_host_requests,other_scheme_entries,unidentified_scheme_entries,method_counts,paired_delta_hosts,verification_notes
+absent,1,,,,,,,,,,,,,,,,,,
+idle,1,,,,,,,,,,,,,,,,,,
+invoked,1,,,,,,,,,,,,,,,,,,
+idle,2,,,,,,,,,,,,,,,,,,
+invoked,2,,,,,,,,,,,,,,,,,,
+absent,2,,,,,,,,,,,,,,,,,,
+invoked,3,,,,,,,,,,,,,,,,,,
+absent,3,,,,,,,,,,,,,,,,,,
+idle,3,,,,,,,,,,,,,,,,,,

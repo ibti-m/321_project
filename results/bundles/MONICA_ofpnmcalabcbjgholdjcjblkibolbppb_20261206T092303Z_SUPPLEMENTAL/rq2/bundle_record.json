@@ -1,0 +1,82 @@
+{
+  "target": "Monica",
+  "bundle_type": "Supplemental official-source capture for DeepSeek comparison",
+  "bundle_created_utc": "2026-12-06T09:25:04.083727+00:00",
+  "related_original_bundle": "results/bundles/MONICA_ofpnmcalabcbjgholdjcjblkibolbppb_20261206T040921Z/rq2/",
+  "extension_id": "ofpnmcalabcbjgholdjcjblkibolbppb",
+  "capture_scope": "Public web primary-source retrieval only; no controlled installation or behavioral testing. Existing Monica raw evidence was not modified.",
+  "installed_version": "UNKNOWN",
+  "installed_manifest": "UNKNOWN",
+  "browser_environment": "UNKNOWN — public web retrieval only",
+  "account_tier_and_settings": "UNKNOWN",
+  "observed_collection": "UNKNOWN — no behavioral test performed",
+  "capturer": "Kimi Work agent, public web retrieval",
+  "sources": [
+    {
+      "evidence_id": "MONICA-API-FAQ-20261206",
+      "title": "Monica API Platform FAQ",
+      "requested_url": "https://platform.monica.im/docs/en/faq",
+      "final_url": "https://platform.monica.im/docs/en/faq",
+      "retrieved_utc": "2026-12-06T09:23:04.452521+00:00",
+      "capture_method": "curl -L --compressed with browser User-Agent and Accept-Language; raw HTML preserved; BeautifulSoup visible-text derivative",
+      "http_status": 200,
+      "displayed_date": "No effective/update date displayed",
+      "artifacts": [
+        {
+          "path": "results/bundles/MONICA_ofpnmcalabcbjgholdjcjblkibolbppb_20261206T092303Z_SUPPLEMENTAL/rq2/policy/api_faq.html",
+          "sha256": "3802d4fd29bd56d100eca4af207d4d957d2f6b1cb0854c8fc615af935a3d939d",
+          "bytes": 113200,
+          "kind": "raw_html"
+        },
+        {
+          "path": "results/bundles/MONICA_ofpnmcalabcbjgholdjcjblkibolbppb_20261206T092303Z_SUPPLEMENTAL/rq2/policy/api_faq.headers.txt",
+          "sha256": "d87fe0d43de13ee6cd11e2b81e8111af1b32fe2525c66c80866ffe2c6ff65be8",
+          "bytes": 2389,
+          "kind": "http_headers"
+        },
+        {
+          "path": "results/bundles/MONICA_ofpnmcalabcbjgholdjcjblkibolbppb_20261206T092303Z_SUPPLEMENTAL/rq2/policy/api_faq.visible_text.txt",
+          "sha256": "58f61ce524b95159787b8837a35eb4dc3e12829e40b4261569906293b2ff345b",
+          "bytes": 3695,
+          "kind": "derived_visible_text"
+        }
+      ]
+    },
+    {
+      "evidence_id": "MONICA-LEGIT-BLOG-20261206",
+      "title": "Is Monica Legit? Understanding Our AI Assistant Platform",
+      "requested_url": "https://monica.im/blog/is-monica-legit-understanding-our-ai-assistant-platform/",
+      "final_url": "https://monica.im/blog/is-monica-legit-understanding-our-ai-assistant-platform/",
+      "retrieved_utc": "2026-12-06T09:23:04.819240+00:00",
+      "capture_method": "curl -L --compressed with browser User-Agent and Accept-Language; raw HTML preserved; BeautifulSoup visible-text derivative",
+      "http_status": 200,
+      "displayed_date": "Sep 10, 2024 (article date)",
+      "artifacts": [
+        {
+          "path": "results/bundles/MONICA_ofpnmcalabcbjgholdjcjblkibolbppb_20261206T092303Z_SUPPLEMENTAL/rq2/policy/legit_blog.html",
+          "sha256": "df2135cc07d886343f546319e6a854fe4c41bb3426535fc77700992d5421a4f1",
+          "bytes": 21877,
+          "kind": "raw_html"
+        },
+        {
+          "path": "results/bundles/MONICA_ofpnmcalabcbjgholdjcjblkibolbppb_20261206T092303Z_SUPPLEMENTAL/rq2/policy/legit_blog.headers.txt",
+          "sha256": "a624e295675282b7efed8429632c313ffeb4fd30349abcc8105e555c46f7c58b",
+          "bytes": 611,
+          "kind": "http_headers"
+        },
+        {
+          "path": "results/bundles/MONICA_ofpnmcalabcbjgholdjcjblkibolbppb_20261206T092303Z_SUPPLEMENTAL/rq2/policy/legit_blog.visible_text.txt",
+          "sha256": "fb9c7164cebe67ed953f79ed99b46b941c74a429bcf0985d0a80a5e21d6bde1e",
+          "bytes": 3644,
+          "kind": "derived_visible_text"
+        }
+      ]
+    }
+  ],
+  "scope_limits": [
+    "FAQ answers expressly concern Monica Open API and must not be generalized to extension-originated prompts, webpage content, or extension retention.",
+    "The blog is an official developer article, not a formal policy clause. Its chat-training statement is expressly framed in terms of LLM providers' API protocols.",
+    "No rendered-browser screenshots were captured; dynamic UI not represented in the HTML remains uncaptured."
+  ],
+  "independent_review": "PENDING"
+}

@@ -1,0 +1,209 @@
+{
+  "target": "Monica",
+  "bundle_created_utc": "2026-12-06T04:27:33.024733+00:00",
+  "capture_scope": "Public web primary-source retrieval only; not a controlled installation or browser-UI capture.",
+  "store_listing_identity": {
+    "display_name": "Monica: All-In-One AI Assist & Smartest  AI Agent",
+    "extension_id": "ofpnmcalabcbjgholdjcjblkibolbppb",
+    "developer": "BUTTERFLY EFFECT PTE. LTD.",
+    "displayed_version": "9.0.24",
+    "displayed_updated": "November 2, 2026",
+    "evidence_id": "MONICA-CWS-20261206",
+    "status": "FACT — store-displayed values; installed version remains UNKNOWN"
+  },
+  "installed_version": "UNKNOWN",
+  "installed_manifest": "UNKNOWN — no installed manifest supplied or captured",
+  "manifest_version": "UNKNOWN",
+  "manifest_sha256": "UNKNOWN",
+  "install_dialog": "UNKNOWN — not captured",
+  "store_permissions_display": "UNKNOWN — no dedicated permissions display captured",
+  "browser_environment": "UNKNOWN — public web retrieval only",
+  "account_tier_and_settings": "UNKNOWN",
+  "observed_collection": "UNKNOWN — no behavioral test performed",
+  "capturer": "Kimi Work agent, public web retrieval",
+  "sources": [
+    {
+      "evidence_id": "MONICA-CWS-20261206",
+      "title": "Chrome Web Store listing",
+      "requested_url": "https://chromewebstore.google.com/detail/ofpnmcalabcbjgholdjcjblkibolbppb",
+      "final_url": "https://chromewebstore.google.com/detail/monica-all-in-one-ai-assi/ofpnmcalabcbjgholdjcjblkibolbppb",
+      "retrieved_utc": "2026-12-06T04:13:47.730991+00:00",
+      "capture_method": "curl -L --compressed; HTML preserved; BeautifulSoup visible-text derivative",
+      "http_status": 200,
+      "artifacts": [
+        {
+          "path": "results\\bundles\\MONICA_ofpnmcalabcbjgholdjcjblkibolbppb_20261206T040921Z\\rq2\\listing\\listing.html",
+          "sha256": "bc123ab2bdd54f3c319fcbe7a77df2dc64fc4ca06205169274455486350c4115",
+          "bytes": 865988,
+          "kind": "raw_html"
+        },
+        {
+          "path": "results\\bundles\\MONICA_ofpnmcalabcbjgholdjcjblkibolbppb_20261206T040921Z\\rq2\\listing\\listing.headers.txt",
+          "sha256": "274703134741e3c487c18ab07b409b4b0f1c418a45dd6d2e63e4df3223a5d1f5",
+          "bytes": 3918,
+          "kind": "http_headers"
+        },
+        {
+          "path": "results\\bundles\\MONICA_ofpnmcalabcbjgholdjcjblkibolbppb_20261206T040921Z\\rq2\\listing\\listing.visible_text.txt",
+          "sha256": "5f80b6a7b88eca4d3c22450f9b5bdfbf00288f8a01a2b32300d627a8c8580c53",
+          "bytes": 13257,
+          "kind": "derived_visible_text"
+        }
+      ]
+    },
+    {
+      "evidence_id": "MONICA-PRIVACY-20261206",
+      "title": "Official privacy policy",
+      "requested_url": "https://monica.im/privacy",
+      "final_url": "https://monica.im/privacy",
+      "retrieved_utc": "2026-12-06T04:10:30.810576+00:00",
+      "capture_method": "curl -L --compressed; HTML preserved; BeautifulSoup visible-text derivative",
+      "http_status": 200,
+      "artifacts": [
+        {
+          "path": "results\\bundles\\MONICA_ofpnmcalabcbjgholdjcjblkibolbppb_20261206T040921Z\\rq2\\policy\\privacy.html",
+          "sha256": "9ad72b0e232411098bb5af7d5729427ad34f29ec609c20158948fdbdc287fa35",
+          "bytes": 1217505,
+          "kind": "raw_html"
+        },
+        {
+          "path": "results\\bundles\\MONICA_ofpnmcalabcbjgholdjcjblkibolbppb_20261206T040921Z\\rq2\\policy\\privacy.headers.txt",
+          "sha256": "9b3c839bd458c29e41bb2fde8f07c677904e093d4c0b2557734bddd337e61b87",
+          "bytes": 1013,
+          "kind": "http_headers"
+        },
+        {
+          "path": "results\\bundles\\MONICA_ofpnmcalabcbjgholdjcjblkibolbppb_20261206T040921Z\\rq2\\policy\\privacy.visible_text.txt",
+          "sha256": "e1bd04a9a13a855d987e4e756f085fbb1aed45f13fa143e68e6df8c738b7f7fc",
+          "bytes": 27339,
+          "kind": "derived_visible_text"
+        }
+      ]
+    },
+    {
+      "evidence_id": "MONICA-TERMS-20261206",
+      "title": "Official Terms of Use, linked from Monica site",
+      "requested_url": "https://monica.im/terms",
+      "final_url": "https://monica.im/terms",
+      "retrieved_utc": "2026-12-06T04:15:20.865667+00:00",
+      "capture_method": "curl -L --compressed; HTML preserved; BeautifulSoup visible-text derivative",
+      "http_status": 200,
+      "artifacts": [
+        {
+          "path": "results\\bundles\\MONICA_ofpnmcalabcbjgholdjcjblkibolbppb_20261206T040921Z\\rq2\\policy\\terms.html",
+          "sha256": "cdde7496223868f71fed87caadccdf4735c73bd9879721afafb60d83969a9519",
+          "bytes": 1164040,
+          "kind": "raw_html"
+        },
+        {
+          "path": "results\\bundles\\MONICA_ofpnmcalabcbjgholdjcjblkibolbppb_20261206T040921Z\\rq2\\policy\\terms.headers.txt",
+          "sha256": "93d79626cb4dbff2354ff5650364f0ef67f278eed2e47d5f20f8b11ed1f2b43c",
+          "bytes": 1013,
+          "kind": "http_headers"
+        },
+        {
+          "path": "results\\bundles\\MONICA_ofpnmcalabcbjgholdjcjblkibolbppb_20261206T040921Z\\rq2\\policy\\terms.visible_text.txt",
+          "sha256": "33ef96086d71a9c6a2aff6fa253ac488e8f12aa16379435b7ca1cabe99d0aefa",
+          "bytes": 55847,
+          "kind": "derived_visible_text"
+        }
+      ]
+    },
+    {
+      "evidence_id": "MONICA-HOME-20261206",
+      "title": "Official homepage",
+      "requested_url": "https://monica.im/",
+      "final_url": "https://monica.im/",
+      "retrieved_utc": "2026-12-06T04:10:32.236351+00:00",
+      "capture_method": "curl -L --compressed; HTML preserved; BeautifulSoup visible-text derivative",
+      "http_status": 200,
+      "artifacts": [
+        {
+          "path": "results\\bundles\\MONICA_ofpnmcalabcbjgholdjcjblkibolbppb_20261206T040921Z\\rq2\\features\\home.html",
+          "sha256": "b08abed6b6b5fb5713a5665c91d6d6ac67e0574a8b7b93f8e1ef3949be0f88e1",
+          "bytes": 1321340,
+          "kind": "raw_html"
+        },
+        {
+          "path": "results\\bundles\\MONICA_ofpnmcalabcbjgholdjcjblkibolbppb_20261206T040921Z\\rq2\\features\\home.headers.txt",
+          "sha256": "34608d4fd49a67c49e802f408c972e3e20606cb2f6921d0c43a67a190828ae88",
+          "bytes": 1013,
+          "kind": "http_headers"
+        },
+        {
+          "path": "results\\bundles\\MONICA_ofpnmcalabcbjgholdjcjblkibolbppb_20261206T040921Z\\rq2\\features\\home.visible_text.txt",
+          "sha256": "40befbf0b6e6160ee7bc7484510fc7b0fe39e189c30f1485197c0f22f2c66086",
+          "bytes": 8007,
+          "kind": "derived_visible_text"
+        }
+      ]
+    },
+    {
+      "evidence_id": "MONICA-HELP-20261206",
+      "title": "Official Quick Start help page",
+      "requested_url": "https://monica.im/help",
+      "final_url": "https://monica.im/help",
+      "retrieved_utc": "2026-12-06T04:15:22.439304+00:00",
+      "capture_method": "curl -L --compressed; HTML preserved; BeautifulSoup visible-text derivative",
+      "http_status": 200,
+      "artifacts": [
+        {
+          "path": "results\\bundles\\MONICA_ofpnmcalabcbjgholdjcjblkibolbppb_20261206T040921Z\\rq2\\features\\help.html",
+          "sha256": "52c8776bda3e45929122e46f71da321aab27fbcbd73c126934cda7c08ce6cb50",
+          "bytes": 56387,
+          "kind": "raw_html"
+        },
+        {
+          "path": "results\\bundles\\MONICA_ofpnmcalabcbjgholdjcjblkibolbppb_20261206T040921Z\\rq2\\features\\help.headers.txt",
+          "sha256": "29efdd56be386b4007e330e95d3eeefbd0ac59294ed3e211c9d5506e6205845b",
+          "bytes": 537,
+          "kind": "http_headers"
+        },
+        {
+          "path": "results\\bundles\\MONICA_ofpnmcalabcbjgholdjcjblkibolbppb_20261206T040921Z\\rq2\\features\\help.visible_text.txt",
+          "sha256": "7064c677a58028eb4fe67fe2c7dbf4587d2cffa54a868d7bd332ed7ee037058c",
+          "bytes": 7687,
+          "kind": "derived_visible_text"
+        }
+      ]
+    },
+    {
+      "evidence_id": "MONICA-SAFETY-20261206",
+      "title": "Official User Safety & Content Policy",
+      "requested_url": "https://monica.im/user-safety-content-policy",
+      "final_url": "https://monica.im/user-safety-content-policy",
+      "retrieved_utc": "2026-12-06T04:15:22.090503+00:00",
+      "capture_method": "curl -L --compressed; HTML preserved; BeautifulSoup visible-text derivative",
+      "http_status": 200,
+      "artifacts": [
+        {
+          "path": "results\\bundles\\MONICA_ofpnmcalabcbjgholdjcjblkibolbppb_20261206T040921Z\\rq2\\policy\\safety.html",
+          "sha256": "01068dd25fcdf8516352ea787db64bd712493eccb98449d84a70e7ab7292c07c",
+          "bytes": 1112474,
+          "kind": "raw_html"
+        },
+        {
+          "path": "results\\bundles\\MONICA_ofpnmcalabcbjgholdjcjblkibolbppb_20261206T040921Z\\rq2\\policy\\safety.headers.txt",
+          "sha256": "e09bcf91e93bc6985b7d471efd1d0a427133a0fc92e9c7283810d124349a9e6c",
+          "bytes": 1013,
+          "kind": "http_headers"
+        },
+        {
+          "path": "results\\bundles\\MONICA_ofpnmcalabcbjgholdjcjblkibolbppb_20261206T040921Z\\rq2\\policy\\safety.visible_text.txt",
+          "sha256": "5e5b6bb80d71c0e9df22cfda6d3b0b72409d05e8b34f47880bcc05c07bcdfcaf",
+          "bytes": 7365,
+          "kind": "derived_visible_text"
+        }
+      ]
+    }
+  ],
+  "retrieval_failures_and_limits": [
+    "The slug URL https://chromewebstore.google.com/detail/monica-your-ai-copilot/ofpnmcalabcbjgholdjcjblkibolbppb failed via curl with HTTP 000 / TLS close; the extension-ID URL subsequently returned HTTP 200 and redirected to the current slug.",
+    "https://monica.im/privacy/policy and https://monica.im/features could not be retrieved through FetchURL; no evidence was taken from them.",
+    "https://monica.im/en/help returned 404 through FetchURL; the canonical https://monica.im/help returned HTTP 200.",
+    "https://monica.im/help/FAQs/common_question was readable through FetchURL, but a separate curl preservation attempt timed out; it is not used as preserved evidence here.",
+    "No rendered-browser screenshots were captured; dynamic UI elements, install prompts, detailed store privacy-practice controls, and permission warnings require human browser capture.",
+    "The public policy states that it applies to the mobile application or website developed by Monica; extension-specific coverage is therefore an interpretive limitation, not assumed."
+  ],
+  "independent_review": "PENDING — a second human reviewer must verify all final facts and gap inferences."
+}

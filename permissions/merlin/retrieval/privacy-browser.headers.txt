@@ -1,0 +1,62 @@
+HTTP/1.1 308 Permanent Redirect
+Date: Sun, 06 Dec 2026 05:40:12 GMT
+Content-Type: text/plain
+Transfer-Encoding: chunked
+Connection: keep-alive
+Cache-Control: public, max-age=0, must-revalidate
+location: https://www.getmerlin.in/privacy-policy/
+refresh: 0;url=https://www.getmerlin.in/privacy-policy/
+Server: cloudflare
+strict-transport-security: max-age=63072000
+x-vercel-id: yul1::msjmv-1796535612404-bc9cb3374c62
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=pzG80x5KXTvU1uM2pGwORbErAZ5qfq5VrdtxEfNn8EWql2LoOILd5C8jHgDaafTo8QUWtp9DLbcKk5ow6btUoW2VRpDWRA0vWK6r3cvE6vuPp134dXbuD1zkzcKZ50%2FX8caJ8w%3D%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+CF-RAY: a658f4596a8ba269-YUL
+alt-svc: h3=":443"; ma=86400
+
+HTTP/1.1 308 Permanent Redirect
+Date: Sun, 06 Dec 2026 05:40:12 GMT
+Content-Type: text/plain
+Transfer-Encoding: chunked
+Connection: keep-alive
+Cache-Control: public, max-age=0, must-revalidate
+location: /privacy-policy
+refresh: 0;url=/privacy-policy
+Server: cloudflare
+strict-transport-security: max-age=63072000
+x-vercel-id: yul1::c6dc8-1796535612510-e7435ed90316
+cf-cache-status: DYNAMIC
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=pvFRkZBBol%2F%2BV4LLtXLJOrTay90ql9t2t%2FEZ1LTOwfnV6rxPCeQGHXRBnPVsgCDA7Ggdde7NahBJyFmJQx2tpJqlAKsdtmp2tce8H3vSI1k4vjfDDNdCC1St9UIKAyPgBs0%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+CF-RAY: a658f459ef126956-YYZ
+
+HTTP/1.1 200 OK
+Date: Sun, 06 Dec 2026 05:40:12 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Age: 764
+Cache-Control: public, max-age=0, must-revalidate
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=o%2BkM3NIJw0Fh44y47bfOENOZK1AaSWd1uzwpfYdA6SyV6d6qDKJ4RLWzfaDyTJEX1F1LVNabHUDvHvC9nLCsytI51AnGkpZYmHVh7X3PkxdnJfzdGxvd7YWEfQi23UC%2Fuho%3D"}]}
+link: <https://www.getmerlin.in/bg/privacy-policy>; rel="alternate"; hreflang="bg", <https://www.getmerlin.in/cs/privacy-policy>; rel="alternate"; hreflang="cs", <https://www.getmerlin.in/da/privacy-policy>; rel="alternate"; hreflang="da", <https://www.getmerlin.in/de/privacy-policy>; rel="alternate"; hreflang="de", <https://www.getmerlin.in/privacy-policy>; rel="alternate"; hreflang="en", <https://www.getmerlin.in/es/privacy-policy>; rel="alternate"; hreflang="es", <https://www.getmerlin.in/fi/privacy-policy>; rel="alternate"; hreflang="fi", <https://www.getmerlin.in/fr/privacy-policy>; rel="alternate"; hreflang="fr", <https://www.getmerlin.in/hu/privacy-policy>; rel="alternate"; hreflang="hu", <https://www.getmerlin.in/id/privacy-policy>; rel="alternate"; hreflang="id", <https://www.getmerlin.in/it/privacy-policy>; rel="alternate"; hreflang="it", <https://www.getmerlin.in/ja/privacy-policy>; rel="alternate"; hreflang="ja", <https://www.getmerlin.in/ko/privacy-policy>; rel="alternate"; hreflang="ko", <https://www.getmerlin.in/nb/privacy-policy>; rel="alternate"; hreflang="nb", <https://www.getmerlin.in/nl/privacy-policy>; rel="alternate"; hreflang="nl", <https://www.getmerlin.in/pl/privacy-policy>; rel="alternate"; hreflang="pl", <https://www.getmerlin.in/pt/privacy-policy>; rel="alternate"; hreflang="pt", <https://www.getmerlin.in/ro/privacy-policy>; rel="alternate"; hreflang="ro", <https://www.getmerlin.in/ru/privacy-policy>; rel="alternate"; hreflang="ru", <https://www.getmerlin.in/sv/privacy-policy>; rel="alternate"; hreflang="sv", <https://www.getmerlin.in/tr/privacy-policy>; rel="alternate"; hreflang="tr", <https://www.getmerlin.in/uk/privacy-policy>; rel="alternate"; hreflang="uk", <https://www.getmerlin.in/zh-CN/privacy-policy>; rel="alternate"; hreflang="zh-CN", <https://www.getmerlin.in/zh-Hant/privacy-policy>; rel="alternate"; hreflang="zh-Hant", <https://www.getmerlin.in/privacy-policy>; rel="alternate"; hreflang="x-default"
+Server: cloudflare
+Set-Cookie: NEXT_LOCALE=en; Path=/; Expires=Mon, 06 Dec 2027 05:40:12 GMT; Max-Age=31536000; SameSite=lax
+Set-Cookie: __Secure-next-auth.session-token=; Path=/; Expires=Thu, 01 Jan 1970 00:00:00 GMT; Secure; HttpOnly; SameSite=Lax; Priority=high
+Set-Cookie: __Secure-next-auth.csrf-token=; Path=/; Expires=Thu, 01 Jan 1970 00:00:00 GMT; Secure; HttpOnly; SameSite=Lax; Priority=high
+Set-Cookie: __Host-authjs.csrf-token=caa353b166fa932bbc51ff22f927bd2c2c519c80c44c0a8eb64b4a82f2b1ccda%7C7074e3ef9b45aba50ceeb16fd565e1e5837076b3210bc62293db8a3da771b5f5; Path=/; HttpOnly; Secure; SameSite=Lax
+Set-Cookie: __Secure-authjs.callback-url=https%3A%2F%2Fwww.getmerlin.in; Domain=.getmerlin.in; Path=/; HttpOnly; Secure; SameSite=Lax
+strict-transport-security: max-age=63072000
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+vary: accept-encoding
+x-matched-path: /en/privacy-policy
+x-nextjs-prerender: 1
+x-nextjs-stale-time: 300
+x-powered-by: Next.js
+x-vercel-cache: HIT
+x-vercel-id: yul1::iad1::c6dc8-1796535612561-a714fde7b7ea
+cf-cache-status: DYNAMIC
+Content-Encoding: br
+CF-RAY: a658f45a5fa86956-YYZ
+

@@ -1,0 +1,40 @@
+HTTP/1.1 301 Moved Permanently
+Age: 29196
+Content-Length: 0
+Date: Sat, 05 Dec 2026 21:32:29 GMT
+Location: http://www.maxai.co
+Server: Squarespace
+Set-Cookie: crumb=BfMm92YQlCTpMDdmYjg4YWE1YzQxYzcxYzA4NjA2ZDIyY2NhMDlj;Secure;Path=/
+X-Contextid: o2sFkcZv/aWepqpYD
+
+HTTP/1.1 301 Moved Permanently
+Server: CloudFront
+Date: Sun, 06 Dec 2026 05:39:06 GMT
+Content-Type: text/html
+Content-Length: 167
+Connection: keep-alive
+Location: https://www.maxai.co/
+X-Cache: Redirect from cloudfront
+Via: 1.1 bd2b1940c4b2e27d3ddf6109c49e4b86.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: YUL62-P4
+Alt-Svc: h3=":443"; ma=86400
+X-Amz-Cf-Id: gpJHegfiRumS4Wn3TGSXPW-nYoBHnhFwAW8EMAtanVDYqB93VcV1YA==
+
+HTTP/1.1 200 OK
+Content-Type: text/html
+Transfer-Encoding: chunked
+Connection: keep-alive
+Date: Wed, 02 Dec 2026 03:17:17 GMT
+Content-Encoding: br
+ETag: W/"b0f479ed5f602e7fe6752085158e1fa7"
+Server: AmazonS3
+Cache-Control: public, max-age=0, s-maxage=31536000
+Last-Modified: Wed, 02 Dec 2026 03:16:52 GMT
+Vary: Accept-Encoding
+X-Cache: Hit from cloudfront
+Via: 1.1 b13e8b7a9719931dff22c8887e533d10.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: YUL62-P4
+Alt-Svc: h3=":443"; ma=86400
+X-Amz-Cf-Id: tcpYh7k6vLKE7SWySH3S6kInKd_r-WnnSwd17rriCh0JoV433jvk5A==
+Age: 354109
+

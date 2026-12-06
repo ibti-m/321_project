@@ -1,0 +1,46 @@
+HTTP/1.1 308 Permanent Redirect
+Date: Sun, 06 Dec 2026 05:40:11 GMT
+Transfer-Encoding: chunked
+Connection: keep-alive
+Server: cloudflare
+location: /policies/privacy
+Refresh: 0;url=/policies/privacy
+X-XSS-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Referrer-Policy: no-referrer-when-downgrade
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: GET, POST, PUT, DELETE, PATCH, OPTIONS, HEAD
+Access-Control-Allow-Headers: DNT,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Range,X-App-Name,X-App-Version,X-TZ-Name,Authorization,X-Trace-ID,X-Time-Zone
+Access-Control-Expose-Headers: Content-Length,Content-Range
+Access-Control-Max-Age: 86400
+cf-cache-status: DYNAMIC
+CF-RAY: a658f455dd79aae2-YYZ
+
+HTTP/1.1 200 OK
+Date: Sun, 06 Dec 2026 05:40:12 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Server: cloudflare
+set-cookie: NEXT_LOCALE=en; Path=/
+x-full-pathname: /policies/privacy
+x-next-intl-locale: en
+x-middleware-rewrite: /en/policies/privacy
+Vary: RSC, Next-Router-State-Tree, Next-Router-Prefetch, Accept-Encoding
+link: <https://pub-cdn.sider.ai/static/resources/main/_next/static/media/9cc5b37ab1350db7-s.p.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", <https://pub-cdn.sider.ai/static/resources/main/_next/static/media/e4af272ccee01ff0-s.p.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", <https://pub-cdn.sider.ai/static/resources/main/_next/static/media/e6099e249fd938cc-s.p.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2"
+X-Powered-By: Next.js
+Cache-Control: private, no-cache, no-store, max-age=0, must-revalidate
+X-XSS-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Referrer-Policy: no-referrer-when-downgrade
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: GET, POST, PUT, DELETE, PATCH, OPTIONS, HEAD
+Access-Control-Allow-Headers: DNT,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Range,X-App-Name,X-App-Version,X-TZ-Name,Authorization,X-Trace-ID,X-Time-Zone
+Access-Control-Expose-Headers: Content-Length,Content-Range
+Access-Control-Max-Age: 86400
+cf-cache-status: DYNAMIC
+Content-Encoding: br
+CF-RAY: a658f4563db0aae2-YYZ
+

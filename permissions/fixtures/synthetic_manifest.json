@@ -1,0 +1,30 @@
+{
+  "_fixture_notice": "SYNTHETIC TEST FIXTURE ONLY — not a real product manifest and not evidence for SwarmAudit findings.",
+  "manifest_version": 3,
+  "name": "Synthetic Inventory Fixture",
+  "version": "0.0.0-fixture",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "https://fixtures.invalid/*"
+  ],
+  "host_permissions": [
+    "https://example.invalid/*"
+  ],
+  "optional_permissions": [
+    "tabs"
+  ],
+  "optional_host_permissions": [
+    "*://*.optional-fixture.invalid/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://content-fixture.invalid/*"
+      ],
+      "js": [
+        "fixture.js"
+      ]
+    }
+  ]
+}
