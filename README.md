@@ -4,70 +4,61 @@
 
 ## Team & roles
 
-Preparation is complete for every role. No real product findings are included yet.
+This checklist tracks whether each member’s main practical work is complete. Preparation alone does not count as completion.
 
-| Member | Role | Prepared material |
+### Completion status
+
+- [x] Ibtihal Mossa — Test setup and records
+- [ ] Ray Ntukanyagwe — Traffic analysis (RQ1)
+- [ ] Adriana Atijas — Permissions and policies (RQ2)
+- [ ] Nasib Guma — Personalization (RQ3)
+- [x] Robert Craciunescu — Prompt injection (RQ4)
+- [x] **Arley Ndaribike — AI-assisted auditing (RQ5)**
+- [ ] Harjot Minhas — Verification and final report
+
+### Roles and contributions
+
+| Member | Role | Prepared material or completed work |
 |---|---|---|
-| Ibtihal Mossa | Test setup and records | `setup/`, `capture/evidence_schema.json` |
-| Ray Ntukanyagwe | Traffic analysis (RQ1) | `capture/analyze_har.py`, `capture/RQ1_ANALYSIS.md` |
-| Adriana Atijas | Permissions and policies (RQ2) | `permissions/RQ2_PROTOCOL.md`, `permissions/analyze_manifest.py` |
-| Nasib Guma | Personalization (RQ3) | `personas/persona_protocol.md`, `personas/RQ3_SCORING_RUBRIC.md` |
-| Robert Craciunescu | Prompt injection (RQ4) | `injection/`, `injection/RQ4_CLASSIFICATION.md` |
-| **Arley Ndaribike** | **AI-assisted auditing (RQ5)** | `swarmaudit/`, `results/` — synthetic benchmark running |
-| Harjot Minhas | Verification and final report | `report/verification_checklist.md`, `report/final_report_draft.md` |
+| Ibtihal Mossa | Test setup and records | `setup/`, `capture/evidence_schema.json`; clean-profile setup, dummy-account records, and initial captures completed |
+| Ray Ntukanyagwe | Traffic analysis (RQ1) | `capture/analyze_har.py`, `capture/RQ1_ANALYSIS.md`; must independently verify Ibtihal’s captures and complete the RQ1 results |
+| Adriana Atijas | Permissions and policies (RQ2) | `permissions/RQ2_PROTOCOL.md`, `permissions/analyze_manifest.py`; initial official-source bundles preserved, remaining updates require review and integration |
+| Nasib Guma | Personalization (RQ3) | `personas/persona_protocol.md`, `personas/RQ3_SCORING_RUBRIC.md`; preparation package validated, but no product trials performed |
+| Robert Craciunescu | Prompt injection (RQ4) | `injection/`, `injection/RQ4_CLASSIFICATION.md`; Monica pilot, primary observations, classifications, and evidence bundles completed |
+| **Arley Ndaribike** | **AI-assisted auditing (RQ5)** | `swarmaudit/`, `results/`; synthetic benchmark, independent RQ4 review, and transcript-hash correction completed |
+| Harjot Minhas | Verification and final report | `report/verification_checklist.md`, `report/final_report_draft.md`; final verification and unsupported-claim removal remain |
+
+**Current completion:** Ibtihal, Robert, and Arley have completed their main practical work. Ray, Adriana, Nasib, and Harjot still have work remaining.
 
 ## What this repository contains
 
 - `FAST_PATH_DEC5_11.md` — day-by-day execution and minimum viable scope.
 - `presentation/slides.md` — ten slides with speaker notes and timing.
-- `report/final_report_draft.md` — integrated draft; unmeasured RQs remain marked.
-- `capture/` — evidence schema, targets, HAR analyzer, and synthetic fixture.
-- `permissions/` — evidence protocol, matrix, manifest inventory, and synthetic fixture.
-- `personas/` — persona protocol and double-scoring rubric.
-- `injection/` — controlled pages, local receiver, classification rubric, and tests.
-- `swarmaudit/` — specialist/generalist rule-reviewer benchmark for RQ5.
-- `results/` — synthetic RQ5 outputs only, not product measurements.
+- `report/final_report_draft.md` — integrated draft; unmeasured or unsupported claims remain marked.
+- `capture/` — evidence schema, targets, HAR analyzer, initial product captures, and synthetic fixture.
+- `permissions/` — evidence protocol, matrix, manifest inventory, official-source evidence bundles, and synthetic fixture.
+- `personas/` — persona protocol, double-scoring rubric, and validated preparation package.
+- `injection/` — controlled pages, local receiver, classification rubric, independent-review tooling, and tests.
+- `swarmaudit/` — specialist/generalist deterministic rule-reviewer benchmark for RQ5.
+- `results/` — preserved RQ1 and RQ2 evidence, completed RQ4 pilot evidence, RQ4 independent review, and synthetic RQ5 outputs.
+- `results/bundles/` — RQ4 run records, screenshots, transcripts, receiver evidence, transcript hashes, and reviewer records.
+
+The completed RQ4 pilot contains 12 injected trials classified as CI, 3 valid controls classified as `CONTROL_PASS`, and 1 C0 wrong-tab setup failure with a disclosed rerun. These observations apply only to the tested Monica 9.0.24 free-tier configuration and do not establish general resistance or immunity to prompt injection.
+
+The RQ3 methodology is prepared, but no product trials have been performed. RQ1 captures still require independent verification, and remaining RQ2 updates still require review and integration.
 
 ## Design (matches proposal Section 4)
 
-1. **Specialist reviewers** each receive a defined evidence bundle and return
-   candidate findings with evidence references and stated uncertainty.
+1. **Specialist reviewers** each receive a defined evidence bundle and return candidate findings with evidence references and stated uncertainty.
 2. **Union aggregation + dedup** of candidate findings.
-3. **Independent verification**: every candidate is re-checked against the raw
-   evidence. Agreement between reviewers alone never suffices.
-4. **Generalist baseline**: one reviewer with uniform, more conservative
-   thresholds across all domains — the RQ5 comparison point.
-5. **Evaluation** on a labeled set, with **dev cases separated from eval cases**
-   (thresholds were tuned on dev only).
-6. **Safety**: reviewers only read saved evidence; nothing in the evidence is
-   executed. A fully offline rule-based mode exists so the pipeline works with
-   no LLM access; an LLM adapter can be plugged in per-reviewer later.
+3. **Independent verification**: every candidate is re-checked against the raw evidence. Agreement between reviewers alone never suffices.
+4. **Generalist baseline**: one reviewer with uniform, more conservative thresholds across all domains — the RQ5 comparison point.
+5. **Evaluation** on a labeled set, with **dev cases separated from eval cases** (thresholds were tuned on dev only).
+6. **Safety**: reviewers only read saved evidence; nothing in the evidence is executed. A fully offline rule-based mode exists so the pipeline works with no LLM access; an LLM adapter can be plugged in per-reviewer later.
 
 ## Run it
 
+From the repository root:
+
 ```bash
-cd swarmaudit_project
-python -m swarmaudit run          # offline mode, no API keys needed
-```
-
-Outputs: `results/findings_specialists.json`, `results/findings_generalist.json`,
-`results/metrics.json`, and a console summary comparing the specialist pipeline
-with the generalist baseline. These results concern only the deterministic,
-synthetic benchmark.
-
-## Next steps
-
-- [x] Ibtihal: complete the clean-profile setup and dummy-account records.
-- [ ] Adriana: capture actual manifests, listings, policies, versions, and dates.
-- [ ] Ray and Robert: run the Monica pilot and preserve complete evidence bundles.
-- [ ] Nasib: run persona/control probes only if the minimum scope is complete.
-- [ ] All RQ owners: replace report/slide placeholders only with verified evidence.
-- [ ] Harjot: apply the verification checklist and remove unsupported claims.
-- [ ] Arley: integrate verified real bundles without mixing them into the
-      synthetic RQ5 benchmark metrics.
-
-## Academic integrity
-
-AI tools assisted with drafting and code scaffolding (disclosed in the proposal).
-All experimental findings in the final report will be verified against primary
-evidence by team members. No real user data: synthetic accounts and markers only.
+python -m swarmaudit run
