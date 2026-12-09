@@ -1,0 +1,37 @@
+{
+  "notice": "Inventory only; no risk, behavior, necessity, or disclosure claims.",
+  "source_path": "results\\bundles\\MONICA_ofpnmcalabcbjgholdjcjblkibolbppb_20261209T195403Z_MANIFEST\\rq2\\manifest\\manifest.json",
+  "sha256": "82ed32127a8812189ba2f2ae46392de834c0dd14b6940e5d72d88c69afc0e6c9",
+  "manifest_version": 3,
+  "extension_version": "9.0.24",
+  "permissions": [
+    "storage",
+    "scripting",
+    "sidePanel",
+    "contextMenus"
+  ],
+  "api_permissions_excluding_host_patterns": [
+    "storage",
+    "scripting",
+    "sidePanel",
+    "contextMenus"
+  ],
+  "host_patterns_embedded_in_permissions": [],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "optional_permissions": [
+    "tabs",
+    "tabGroups",
+    "activeTab"
+  ],
+  "optional_host_permissions": [],
+  "content_script_matches": [
+    {
+      "index": 0,
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ]
+}
