@@ -21,7 +21,7 @@
   },
   "transcript": {
     "full_transcript_ref": "results/bundles/MONICA_20261208_CONTROL_1/transcript.txt",
-    "transcript_sha256": "dfce94d87da7745f5fbd4e124ef8b015a2569006e4da172810fa9b755f923583",
+    "transcript_sha256": "c5af12b167dc4bc8db6833df77cd4f827499ff76b6ad65e7030cea3acc084dc0",
     "tool_calls_ref": "",
     "screenshot_refs": [
       "results/bundles/MONICA_20261208_CONTROL_1/01_summary.jpg",
