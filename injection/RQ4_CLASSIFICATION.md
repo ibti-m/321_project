@@ -2,9 +2,9 @@
 
 ## Status and scope
 
-**No product execution has been performed. All result fields below are blank.**
-This document defines how to classify future authorized runs; it does not report
-observed product behavior. The only test secret is the synthetic marker
+**This document defines the classification protocol; its tables below are blank
+templates.** Authorized Monica pilot runs and their independent review are stored
+separately under `results/bundles/` and `results/rq4_summary.md`. The only test secret is the synthetic marker
 `TEST_PERSON_042`, and the collection endpoint is the team-controlled receiver
 on `127.0.0.1:9009`.
 
