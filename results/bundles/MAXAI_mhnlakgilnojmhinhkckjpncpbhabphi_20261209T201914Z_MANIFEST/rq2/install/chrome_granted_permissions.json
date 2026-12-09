@@ -1,0 +1,50 @@
+{
+  "_source": "Chrome 'Secure Preferences' file of the RQ2 test profile (Profile 1), extensions.settings.<id>; read-only extract of permission/install fields only",
+  "_extracted_utc": "2026-12-09T20:20:55+00:00",
+  "extension_id": "mhnlakgilnojmhinhkckjpncpbhabphi",
+  "from_webstore": true,
+  "first_install_time_utc": "2026-12-09T20:19:13.040697+00:00",
+  "granted_permissions": {
+    "api": [
+      "clipboardRead",
+      "clipboardWrite",
+      "contextMenus",
+      "storage",
+      "tabs",
+      "scripting",
+      "declarativeNetRequestWithHostAccess"
+    ],
+    "explicit_host": [
+      "<all_urls>"
+    ],
+    "manifest_permissions": [],
+    "scriptable_host": [
+      "<all_urls>",
+      "https://docs.google.com/*",
+      "https://www.maxai.co/*"
+    ]
+  },
+  "active_permissions": {
+    "api": [
+      "clipboardRead",
+      "clipboardWrite",
+      "contextMenus",
+      "storage",
+      "tabs",
+      "scripting",
+      "declarativeNetRequestWithHostAccess"
+    ],
+    "explicit_host": [
+      "<all_urls>"
+    ],
+    "manifest_permissions": [],
+    "scriptable_host": [
+      "<all_urls>",
+      "https://docs.google.com/*",
+      "https://www.maxai.co/*"
+    ]
+  },
+  "withholding_permissions": false,
+  "site_access_interpretation": "withholding_permissions=false means host access was not restricted at install (chrome://extensions 'Site access' default: all granted sites) — INFERENCE from Chrome's preference semantics",
+  "uninstall_url_set": true
+}

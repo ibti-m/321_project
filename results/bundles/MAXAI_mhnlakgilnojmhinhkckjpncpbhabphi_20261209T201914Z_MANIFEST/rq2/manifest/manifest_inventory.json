@@ -1,0 +1,63 @@
+{
+  "notice": "Inventory only; no risk, behavior, necessity, or disclosure claims.",
+  "source_path": "results\\bundles\\MAXAI_mhnlakgilnojmhinhkckjpncpbhabphi_20261209T201914Z_MANIFEST\\rq2\\manifest\\manifest.json",
+  "sha256": "2736b508068044d85dfaf334f0c37c672cf541a130db017c910d93e675e3cd81",
+  "manifest_version": 3,
+  "extension_version": "8.37.5",
+  "permissions": [
+    "tabs",
+    "scripting",
+    "storage",
+    "contextMenus",
+    "clipboardRead",
+    "clipboardWrite",
+    "declarativeNetRequestWithHostAccess"
+  ],
+  "api_permissions_excluding_host_patterns": [
+    "tabs",
+    "scripting",
+    "storage",
+    "contextMenus",
+    "clipboardRead",
+    "clipboardWrite",
+    "declarativeNetRequestWithHostAccess"
+  ],
+  "host_patterns_embedded_in_permissions": [],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "optional_permissions": [],
+  "optional_host_permissions": [],
+  "content_script_matches": [
+    {
+      "index": 0,
+      "matches": [
+        "<all_urls>"
+      ]
+    },
+    {
+      "index": 1,
+      "matches": [
+        "https://www.maxai.co/*"
+      ]
+    },
+    {
+      "index": 2,
+      "matches": [
+        "<all_urls>"
+      ]
+    },
+    {
+      "index": 3,
+      "matches": [
+        "https://docs.google.com/*"
+      ]
+    },
+    {
+      "index": 4,
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ]
+}
