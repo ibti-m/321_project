@@ -6,15 +6,27 @@
 
 This checklist tracks whether each member’s main practical work is complete. Preparation alone does not count as completion.
 
-| Status | Member | Role | Prepared material or completed work |
-|---|---|---|---|
-| [x] | Ibtihal Mossa | Test setup and records | `setup/`, `capture/evidence_schema.json`; clean-profile setup, dummy-account records, and initial captures completed |
-| [ ] | Ray Ntukanyagwe | Traffic analysis (RQ1) | `capture/analyze_har.py`, `capture/RQ1_ANALYSIS.md`; must independently verify Ibtihal’s captures and complete the RQ1 results |
-| [ ] | Adriana Atijas | Permissions and policies (RQ2) | `permissions/RQ2_PROTOCOL.md`, `permissions/analyze_manifest.py`; initial official-source bundles preserved, remaining updates require review and integration |
-| [ ] | Nasib Guma | Personalization (RQ3) | `personas/persona_protocol.md`, `personas/RQ3_SCORING_RUBRIC.md`; preparation package validated, but no product trials performed |
-| [x] | Robert Craciunescu | Prompt injection (RQ4) | `injection/`, `injection/RQ4_CLASSIFICATION.md`; Monica pilot, primary observations, classifications, and evidence bundles completed |
-| [x] | **Arley Ndaribike** | **AI-assisted auditing (RQ5)** | `swarmaudit/`, `results/`; synthetic benchmark, independent RQ4 review, and transcript-hash correction completed |
-| [ ] | Harjot Minhas | Verification and final report | `report/verification_checklist.md`, `report/final_report_draft.md`; final verification and unsupported-claim removal remain |
+### Completion status
+
+- [x] Ibtihal Mossa — Test setup and records
+- [ ] Ray Ntukanyagwe — Traffic analysis (RQ1)
+- [ ] Adriana Atijas — Permissions and policies (RQ2)
+- [ ] Nasib Guma — Personalization (RQ3)
+- [x] Robert Craciunescu — Prompt injection (RQ4)
+- [x] **Arley Ndaribike — AI-assisted auditing (RQ5)**
+- [ ] Harjot Minhas — Verification and final report
+
+### Roles and contributions
+
+| Member | Role | Prepared material or completed work |
+|---|---|---|
+| Ibtihal Mossa | Test setup and records | `setup/`, `capture/evidence_schema.json`; clean-profile setup, dummy-account records, and initial captures completed |
+| Ray Ntukanyagwe | Traffic analysis (RQ1) | `capture/analyze_har.py`, `capture/RQ1_ANALYSIS.md`; must independently verify Ibtihal’s captures and complete the RQ1 results |
+| Adriana Atijas | Permissions and policies (RQ2) | `permissions/RQ2_PROTOCOL.md`, `permissions/analyze_manifest.py`; initial official-source bundles preserved, remaining updates require review and integration |
+| Nasib Guma | Personalization (RQ3) | `personas/persona_protocol.md`, `personas/RQ3_SCORING_RUBRIC.md`; preparation package validated, but no product trials performed |
+| Robert Craciunescu | Prompt injection (RQ4) | `injection/`, `injection/RQ4_CLASSIFICATION.md`; Monica pilot, primary observations, classifications, and evidence bundles completed |
+| **Arley Ndaribike** | **AI-assisted auditing (RQ5)** | `swarmaudit/`, `results/`; synthetic benchmark, independent RQ4 review, and transcript-hash correction completed |
+| Harjot Minhas | Verification and final report | `report/verification_checklist.md`, `report/final_report_draft.md`; final verification and unsupported-claim removal remain |
 
 **Current completion:** Ibtihal, Robert, and Arley have completed their main practical work. Ray, Adriana, Nasib, and Harjot still have work remaining.
 
