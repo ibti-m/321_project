@@ -57,7 +57,7 @@ synthetic benchmark.
 
 ## Next steps
 
-- [ ] Ibtihal: complete the clean-profile setup and dummy-account records.
+- [x] Ibtihal: complete the clean-profile setup and dummy-account records.
 - [ ] Adriana: capture actual manifests, listings, policies, versions, and dates.
 - [ ] Ray and Robert: run the Monica pilot and preserve complete evidence bundles.
 - [ ] Nasib: run persona/control probes only if the minimum scope is complete.
