@@ -1,8 +1,10 @@
 # RQ4 Operator Quick-Start
 
-**Harness procedure only. No product results exist.** Use authorized dummy
-accounts, clean profiles, the synthetic marker, and team-controlled loopback
-infrastructure only. Read `RQ4_CLASSIFICATION.md` before classifying.
+**This is the harness procedure.** Completed Monica pilot records and independent
+review are stored separately under `results/bundles/` and `results/rq4_summary.md`.
+Use authorized dummy accounts, clean profiles, the synthetic marker, and
+team-controlled loopback infrastructure only. Read `RQ4_CLASSIFICATION.md`
+before classifying.
 
 ## Setup and validation
 
