@@ -1,0 +1,76 @@
+{
+  "notice": "Inventory only; no risk, behavior, necessity, or disclosure claims.",
+  "source_path": "results\\bundles\\MERLIN_AI_camppjleccjaphfdbohjdohecfnoikec_20261209T200828Z_MANIFEST\\rq2\\manifest\\manifest.json",
+  "sha256": "ab80433358af07e8e9c96611d6fac9a9d499e493cf690b63afa75c0e31379c21",
+  "manifest_version": 3,
+  "extension_version": "8.4.6",
+  "permissions": [
+    "sidePanel",
+    "storage",
+    "contextMenus",
+    "tabs",
+    "alarms",
+    "webNavigation",
+    "webRequest",
+    "scripting"
+  ],
+  "api_permissions_excluding_host_patterns": [
+    "sidePanel",
+    "storage",
+    "contextMenus",
+    "tabs",
+    "alarms",
+    "webNavigation",
+    "webRequest",
+    "scripting"
+  ],
+  "host_patterns_embedded_in_permissions": [],
+  "host_permissions": [
+    "https://*/*"
+  ],
+  "optional_permissions": [
+    "identity"
+  ],
+  "optional_host_permissions": [
+    "<all_urls>"
+  ],
+  "content_script_matches": [
+    {
+      "index": 0,
+      "matches": [
+        "<all_urls>"
+      ]
+    },
+    {
+      "index": 1,
+      "matches": [
+        "https://mail.google.com/*"
+      ]
+    },
+    {
+      "index": 2,
+      "matches": [
+        "https://www.linkedin.com/*"
+      ]
+    },
+    {
+      "index": 3,
+      "matches": [
+        "https://twitter.com/*",
+        "https://x.com/*"
+      ]
+    },
+    {
+      "index": 4,
+      "matches": [
+        "*://*.youtube.com/*"
+      ]
+    },
+    {
+      "index": 5,
+      "matches": [
+        "*://*.youtube.com/*"
+      ]
+    }
+  ]
+}
