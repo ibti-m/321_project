@@ -1,0 +1,39 @@
+{
+  "target": "Monica",
+  "bundle_type": "Installed manifest and install-UI capture (RQ2 permissions half)",
+  "related_original_bundle": "results/bundles/MONICA_ofpnmcalabcbjgholdjcjblkibolbppb_20261206T040921Z/rq2/",
+  "extension_id": "ofpnmcalabcbjgholdjcjblkibolbppb",
+  "installed_version": "9.0.24",
+  "manifest_version": 3,
+  "manifest_original_path": "C:/Users/<user>/AppData/Local/Google/Chrome/User Data/Profile 1/Extensions/ofpnmcalabcbjgholdjcjblkibolbppb/9.0.24_0/manifest.json",
+  "manifest_sha256": "82ed32127a8812189ba2f2ae46392de834c0dd14b6940e5d72d88c69afc0e6c9",
+  "install_utc": "2026-12-09T19:59:45.580142+00:00",
+  "browser_environment": "Google Chrome 157.0.8103.80, Windows 11 Home 10.0.26200, dedicated profile 'RQ2_Test' (Profile 1), not signed in to Google, sync off",
+  "account_tier_and_settings": "No extension account created or used; default settings; host access not withheld at install (see install/chrome_granted_permissions.json)",
+  "capture_method": "Adriana Atijas performed all Chrome Web Store clicks and the install confirmation by hand. Claude Code (Claude Opus 5.5) recorded the Chrome window every ~1.5 s with a local PowerShell screen-capture script, then selected frames; copied manifest.json byte-for-byte from the profile's Extensions folder; ran permissions/analyze_manifest.py; extracted permission fields from the profile's Secure Preferences; and drafted the review files.",
+  "screenshot_frames": "listing_identity=frame 0001 19:57:52Z; listing_details_and_privacy=0009 19:58:18Z; listing_privacy_see_details=0013 19:58:24Z; install_dialog=0019 19:58:55Z; installed_confirmation=0044 19:59:46Z; details_page_top=0011 20:15:36Z; details_page_site_access=0013 20:15:45Z",
+  "observed_collection": "UNKNOWN — no behavioural test performed in RQ2",
+  "capturer": "Adriana Atijas, assisted by Claude Code (AI); AI assistance disclosed",
+  "files": [
+    "install/chrome_granted_permissions.json",
+    "install/details_page_permissions_crop.png",
+    "install/details_page_site_access.png",
+    "install/details_page_top.png",
+    "install/install_dialog.png",
+    "install/install_dialog_crop.png",
+    "install/installed_confirmation.png",
+    "install/listing_details_and_privacy.png",
+    "install/listing_identity.png",
+    "install/listing_privacy_see_details.png",
+    "manifest/manifest.json",
+    "manifest/manifest_inventory.json",
+    "review/disclosure_review.md",
+    "review/permission_matrix.csv"
+  ],
+  "problems": [
+    "The Chrome Web Store and chrome:// pages cannot be scripted by browser extensions, so screenshots are whole-window screen captures taken during manual navigation, not element captures.",
+    "A second extension, Claude in Chrome (fcoeoabgfenejglbffodgkkbkcdhcgfn), was installed in the same profile to assist; it does not alter the audited extension's manifest.",
+    "Expanded store See details page captured only partly (one frame)."
+  ],
+  "independent_review": "PENDING"
+}

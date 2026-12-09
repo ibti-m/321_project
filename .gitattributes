@@ -1,3 +1,9 @@
 # RQ4 test pages and transcripts are hashed byte-for-byte; keep LF on every OS.
 injection/pages/*.html text eol=lf
+
+# Keep RQ4 transcript hashes stable on every OS.
 results/bundles/**/*.txt text eol=lf
+
+# Preserve Adriana’s installed-manifest bundles byte-for-byte.
+# Keep this rule last so it also covers .txt files inside these bundles.
+results/bundles/*_MANIFEST/** -text

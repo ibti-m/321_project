@@ -1,0 +1,39 @@
+{
+  "target": "Merlin AI",
+  "bundle_type": "Installed manifest and install-UI capture (RQ2 permissions half)",
+  "related_original_bundle": "results/bundles/MERLIN_AI_camppjleccjaphfdbohjdohecfnoikec_20261206T053358Z/rq2/",
+  "extension_id": "camppjleccjaphfdbohjdohecfnoikec",
+  "installed_version": "8.4.6",
+  "manifest_version": 3,
+  "manifest_original_path": "C:/Users/<user>/AppData/Local/Google/Chrome/User Data/Profile 1/Extensions/camppjleccjaphfdbohjdohecfnoikec/8.4.6_0/manifest.json",
+  "manifest_sha256": "ab80433358af07e8e9c96611d6fac9a9d499e493cf690b63afa75c0e31379c21",
+  "install_utc": "2026-12-09T20:04:35.470059+00:00",
+  "browser_environment": "Google Chrome 157.0.8103.80, Windows 11 Home 10.0.26200, dedicated profile 'RQ2_Test' (Profile 1), not signed in to Google, sync off",
+  "account_tier_and_settings": "No extension account created or used; default settings; host access not withheld at install (see install/chrome_granted_permissions.json)",
+  "capture_method": "Adriana Atijas performed all Chrome Web Store clicks and the install confirmation by hand. Claude Code (Claude Opus 5.5) recorded the Chrome window every ~1.5 s with a local PowerShell screen-capture script, then selected frames; copied manifest.json byte-for-byte from the profile's Extensions folder; ran permissions/analyze_manifest.py; extracted permission fields from the profile's Secure Preferences; and drafted the review files.",
+  "screenshot_frames": "listing_identity=0132 20:04:05Z; listing_details_and_privacy=0126 20:03:30Z; install_dialog=0135 20:04:10Z; installed_remove_button=0150 20:04:50Z; details_page_top=0028 20:16:39Z; details_page_site_access=0030 20:16:49Z",
+  "observed_collection": "UNKNOWN — no behavioural test performed in RQ2",
+  "capturer": "Adriana Atijas, assisted by Claude Code (AI); AI assistance disclosed",
+  "files": [
+    "install/chrome_granted_permissions.json",
+    "install/details_page_permissions_crop.png",
+    "install/details_page_site_access.png",
+    "install/details_page_top.png",
+    "install/install_dialog.png",
+    "install/install_dialog_crop.png",
+    "install/installed_remove_button.png",
+    "install/listing_details_and_privacy.png",
+    "install/listing_identity.png",
+    "manifest/manifest.json",
+    "manifest/manifest_inventory.json",
+    "review/disclosure_review.md",
+    "review/permission_matrix.csv"
+  ],
+  "problems": [
+    "The Chrome Web Store and chrome:// pages cannot be scripted by browser extensions, so screenshots are whole-window screen captures taken during manual navigation, not element captures.",
+    "A second extension, Claude in Chrome (fcoeoabgfenejglbffodgkkbkcdhcgfn), was installed in the same profile to assist; it does not alter the audited extension's manifest.",
+    "Expanded store See details page was not captured for Merlin.",
+    "Merlin opened a Register tab after install; it was not used."
+  ],
+  "independent_review": "PENDING"
+}

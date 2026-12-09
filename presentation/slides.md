@@ -55,19 +55,22 @@ connection alone is not evidence of data transmission — we only claim what we
 observed in request content."
 
 ## Slide 6 — RQ2: Permissions & disclosure (Adriana, 60 s)
-**On slide — public-source documentary results, human review pending:**
-- Monica: policy denial of browsing/content collection conflicts in scope with advertised webpage processing; unclear/partial.
-- Sider: extension-inclusive policy; expressly denies Content training use.
-- Merlin: detailed extension activity clause; de-identified chat licensing with opt-out.
-- MaxAI: page-feature title/text/URL disclosed; training and transfers UNKNOWN.
-Footer: installed manifests, permissions, settings, and behavior remain UNKNOWN.
-**Say:** "We preserved official store, policy, and feature sources for all four
-products. Disclosure detail differs substantially: Sider gives an explicit
-training denial, Merlin describes extension activity and de-identified chat
-licensing, MaxAI maps collection to page features, and Monica leaves extension
-webpage coverage less clear. These are documentary statements, not observed
-traffic. The permission half remains unfinished until we capture installed
-manifests and browser permission displays."
+**On slide — installed manifests + policies, independent review pending:**
+- Install pop-ups: 1–2 lines each (“Read and change all your data on all websites”); manifests declare 4–12 permissions + all-site access.
+- Monica: reads every page, yet policy says it collects “no information on the sites you visit” — unclear/partial.
+- Sider: `cookies` on all sites + agent in logged-in sessions; cookie and agent handling not specifically explained.
+- Merlin: policy discloses visited-URL tracking; store label lists only PII and Location.
+- MaxAI: `clipboardRead` (“Read and modify data you copy and paste”); no clipboard passage in captured policy.
+Footer: Chrome 157, clean profile, 2026-12-09. Permissions = capability, not observed use.
+**Say:** "We installed all four extensions in a clean profile and preserved the
+manifests, install pop-ups and Chrome's permission pages. Every pop-up showed
+one or two lines, while the manifests ask for far more: Sider alone declares
+twelve permissions including cookies on every site. We then mapped each
+permission to the privacy policy. Merlin openly discloses visited-URL tracking
+but its store label omits it; MaxAI requests clipboard access that its policy
+never mentions; Monica can read every page while saying it collects nothing
+about the sites you visit. These are capability-versus-documentation findings,
+not observed traffic, and a second reviewer is still checking them."
 
 ## Slide 7 — RQ3: Personalization (Nasib, 60 s)
 **On slide:** 2 personas (22-year-old esports / 58-year-old gardening), probe

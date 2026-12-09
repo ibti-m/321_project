@@ -1,0 +1,40 @@
+{
+  "target": "Sider",
+  "bundle_type": "Installed manifest and install-UI capture (RQ2 permissions half)",
+  "related_original_bundle": "results/bundles/SIDER_difoiogjjojoaoomphldepapgpbgkhkb_20261206T053358Z/rq2/",
+  "extension_id": "difoiogjjojoaoomphldepapgpbgkhkb",
+  "installed_version": "5.35.11",
+  "manifest_version": 3,
+  "manifest_original_path": "C:/Users/<user>/AppData/Local/Google/Chrome/User Data/Profile 1/Extensions/difoiogjjojoaoomphldepapgpbgkhkb/5.35.11_0/manifest.json",
+  "manifest_sha256": "3b50bb2b20e18962773caa45341163e1e5587014e2275910d2c05450509fc21d",
+  "install_utc": "2026-12-09T20:02:36.664502+00:00",
+  "browser_environment": "Google Chrome 157.0.8103.80, Windows 11 Home 10.0.26200, dedicated profile 'RQ2_Test' (Profile 1), not signed in to Google, sync off",
+  "account_tier_and_settings": "No extension account created or used; default settings; host access not withheld at install (see install/chrome_granted_permissions.json)",
+  "capture_method": "Adriana Atijas performed all Chrome Web Store clicks and the install confirmation by hand. Claude Code (Claude Opus 5.5) recorded the Chrome window every ~1.5 s with a local PowerShell screen-capture script, then selected frames; copied manifest.json byte-for-byte from the profile's Extensions folder; ran permissions/analyze_manifest.py; extracted permission fields from the profile's Secure Preferences; and drafted the review files.",
+  "screenshot_frames": "listing_identity=0048 20:00:12Z; listing_details_and_privacy=0053 20:00:22Z; listing_privacy_see_details=0057 20:00:31Z; install_dialog=0061 20:00:59Z; installed_confirmation=0114 20:02:38Z; details_page_top=0019 20:16:05Z; details_page_site_access_user_scripts=0023 20:16:17Z",
+  "observed_collection": "UNKNOWN — no behavioural test performed in RQ2",
+  "capturer": "Adriana Atijas, assisted by Claude Code (AI); AI assistance disclosed",
+  "files": [
+    "install/chrome_granted_permissions.json",
+    "install/details_page_permissions_crop.png",
+    "install/details_page_site_access_user_scripts.png",
+    "install/details_page_top.png",
+    "install/details_page_user_scripts_crop.png",
+    "install/install_dialog.png",
+    "install/install_dialog_crop.png",
+    "install/installed_confirmation.png",
+    "install/listing_details_and_privacy.png",
+    "install/listing_identity.png",
+    "install/listing_privacy_see_details.png",
+    "manifest/manifest.json",
+    "manifest/manifest_inventory.json",
+    "review/disclosure_review.md",
+    "review/permission_matrix.csv"
+  ],
+  "problems": [
+    "The Chrome Web Store and chrome:// pages cannot be scripted by browser extensions, so screenshots are whole-window screen captures taken during manual navigation, not element captures.",
+    "A second extension, Claude in Chrome (fcoeoabgfenejglbffodgkkbkcdhcgfn), was installed in the same profile to assist; it does not alter the audited extension's manifest.",
+    "Sider opened its own onboarding tab after install; it was closed without signing in."
+  ],
+  "independent_review": "PENDING"
+}
