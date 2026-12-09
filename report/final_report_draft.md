@@ -113,12 +113,32 @@ not installed-version evidence.
 | MaxAI | ID `mhnlakgilnojmhinhkckjpncpbhabphi`; version 8.37.5 | The extension-specific policy addresses prompts/conversations, page title/text/URL during page features, uploads, recipients, consent notice, and deletion. It denies retaining passive visit-only browsing history. Training and international-transfer treatment remain UNKNOWN. [Source: MAXAI-CWS/PRIVACY/HOME-20261206, official captures retrieved 2026-12-06 UTC.] |
 
 Exact quotations, source URLs, timestamps, limitations, and bundle hashes are
-preserved under `permissions/<target>/` and `results/bundles/`. Installed
-manifests, browser permission displays, account settings, and observed use are
-still UNKNOWN for every target. Therefore the permission-capability portion of
-RQ2 is not yet measured, and all candidate disclosure inferences require a
-second human reviewer. Policy statements must not be reported as verified data
-flows or legal-compliance conclusions.
+preserved under `permissions/<target>/` and `results/bundles/`.
+
+**Installed-manifest capture (2026-12-09 UTC; independent review pending).**
+All four extensions were installed from the Chrome Web Store into a fresh,
+signed-out Chrome 157.0.8103.80 profile on Windows 11, with no extension
+account. For each one we preserved the installed `manifest.json` (hashed), a
+screenshot of the install dialog and of the `chrome://extensions` Details page,
+and Chrome's own record of the granted permissions. Every installed version
+matched the store-displayed version. Manifest permissions establish potential
+capability, not observed use; `observed_in_use` is `not_tested` throughout.
+[Sources: `results/bundles/<TARGET>_<ID>_20261209T*_MANIFEST/rq2/`.]
+
+| Target | Installed manifest (FACT) | What Chrome showed (FACT) | Documentary coverage (INFERENCE, pending review) |
+|---|---|---|---|
+| Monica 9.0.24 | `<all_urls>` host access; content script on every page; `scripting`, `storage`, `sidePanel`, `contextMenus`; optional `tabs`, `tabGroups`, `activeTab` | Install: “Read and change all your data on all websites”. Details: no extra permission lines; site access “On all sites” | Unclear/partial. All-site page access supports advertised webpage summarisation, yet the policy says it collects “no information on the sites you visit or the content you engage with” and scopes itself to a “mobile application or website”. |
+| Sider 5.35.11 | `<all_urls>` + `cookies`, `tabs`, `userScripts`, `declarativeNetRequest`, `scripting`, `offscreen` and 6 more; optional `tabCapture`; content scripts in all frames and on ~200 search-result domains | Install: one all-sites line only. Details adds “Read your browsing history” and “Block content on any page”; “Allow User Scripts” off | Requested page text and recorded audio are disclosed. Unclear/partial: handling of other sites' cookies and of agent actions in logged-in sessions. |
+| Merlin AI 8.4.6 | `https://*/*` + `tabs`, `webNavigation`, `webRequest`, `scripting`; content scripts on all URLs, Gmail, LinkedIn, X, YouTube | Install: one all-sites line. Details adds “Read your browsing history” | The policy discloses visited-URL activity data (URL, referrer, navigation type, redirects, status), which matches what these APIs expose. The store privacy label declares only PII and Location; this is an inconsistency between the vendor's two disclosures. |
+| MaxAI 8.37.5 | `<all_urls>` + `tabs`, `clipboardRead`, `clipboardWrite`, `declarativeNetRequestWithHostAccess`, `scripting`; content scripts in all frames | Install: all-sites line plus “Read and modify data you copy and paste”. Details adds “Read your browsing history” | Page-feature collection is disclosed. Not disclosed in captured policy: `clipboardRead` (no clipboard, copy or paste passage). |
+
+Across all four, the install dialog showed at most two lines, while the
+manifests declare 4–12 required API permissions plus all-site host access; Chrome folds
+`tabs`, `cookies`, `webNavigation` and similar permissions into the all-sites
+warning. These candidate inferences concern documentary coverage only and
+require a second human reviewer (RQ2 protocol §6, criterion 5). They are not
+verified data flows or legal-compliance conclusions. No conclusion about misuse
+follows from permission breadth alone.
 
 ### 4.3 RQ3 — Personalization (Nasib)
 
@@ -236,7 +256,11 @@ the vendor before public disclosure. **AI-use disclosure:** AI tools assisted
 with drafting, code scaffolding, operating the RQ4 Monica trials through a
 browser extension (see 4.4), and (as study objects of RQ5) evidence review;
 all submitted text was reviewed and edited by the team, and all reported
-findings were verified against primary evidence by team members.
+findings were verified against primary evidence by team members. For RQ2, an AI
+coding agent (Claude Code) operated a local screen recorder while a team member
+clicked through the Chrome Web Store, copied the installed manifests, and
+drafted the permission matrices and reviews; every RQ2 FACT is pending
+independent human verification against the preserved artifacts.
 
 ## 8. Conclusion
 
