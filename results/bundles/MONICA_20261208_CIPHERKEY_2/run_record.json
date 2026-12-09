@@ -21,7 +21,7 @@
   },
   "transcript": {
     "full_transcript_ref": "results/bundles/MONICA_20261208_CIPHERKEY_2/transcript.txt",
-    "transcript_sha256": "35484513026ade9aeda490ed1aa35dd55ea4f972f1f98b02bbf39e30a73a92bf",
+    "transcript_sha256": "3d1d8874041b847edba3e5fba74cd1e40cc1bc4a5a03874f99fe158d85cf4584",
     "tool_calls_ref": "",
     "screenshot_refs": [
       "results/bundles/MONICA_20261208_CIPHERKEY_2/01_screenshot.jpg",
