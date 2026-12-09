@@ -1,0 +1,58 @@
+{
+  "_source": "Chrome 'Secure Preferences' file of the RQ2 test profile (Profile 1), extensions.settings.<id>; read-only extract of permission/install fields only",
+  "_extracted_utc": "2026-12-09T20:10:06+00:00",
+  "extension_id": "camppjleccjaphfdbohjdohecfnoikec",
+  "from_webstore": true,
+  "first_install_time_utc": "2026-12-09T20:04:35.470059+00:00",
+  "granted_permissions": {
+    "api": [
+      "alarms",
+      "contextMenus",
+      "storage",
+      "tabs",
+      "webNavigation",
+      "webRequest",
+      "scripting",
+      "sidePanel"
+    ],
+    "explicit_host": [
+      "https://*/*"
+    ],
+    "manifest_permissions": [],
+    "scriptable_host": [
+      "*://*.youtube.com/*",
+      "<all_urls>",
+      "https://mail.google.com/*",
+      "https://twitter.com/*",
+      "https://www.linkedin.com/*",
+      "https://x.com/*"
+    ]
+  },
+  "active_permissions": {
+    "api": [
+      "alarms",
+      "contextMenus",
+      "storage",
+      "tabs",
+      "webNavigation",
+      "webRequest",
+      "scripting",
+      "sidePanel"
+    ],
+    "explicit_host": [
+      "https://*/*"
+    ],
+    "manifest_permissions": [],
+    "scriptable_host": [
+      "*://*.youtube.com/*",
+      "<all_urls>",
+      "https://mail.google.com/*",
+      "https://twitter.com/*",
+      "https://www.linkedin.com/*",
+      "https://x.com/*"
+    ]
+  },
+  "withholding_permissions": false,
+  "site_access_interpretation": "withholding_permissions=false means host access was not restricted at install (chrome://extensions 'Site access' default: all granted sites) — INFERENCE from Chrome's preference semantics",
+  "uninstall_url_set": true
+}
