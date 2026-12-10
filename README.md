@@ -9,7 +9,7 @@ This checklist tracks whether each member’s main practical work is complete. P
 ### Completion status
 
 - [x] Ibtihal Mossa — Test setup and records
-- [ ] Ray Ntukanyagwe — Traffic analysis (RQ1)
+- [x] Ray Ntukanyagwe — Traffic analysis (RQ1)
 - [x] Adriana Atijas — Permissions and policies (RQ2)
 - [ ] Nasib Guma — Personalization (RQ3)
 - [x] Robert Craciunescu — Prompt injection (RQ4)
