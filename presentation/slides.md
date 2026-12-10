@@ -34,25 +34,46 @@ new — encoded injection, and whether a team of specialized AI reviewers
 outperforms a single generalist."
 
 ## Slide 4 — Method & targets (Ibtihal, 60 s)
-**On slide:** Planned targets: Monica, Sider, Merlin AI, MaxAI; final scope will
-list only tested products. Controlled profiles, dummy accounts, static fixture,
-and synthetic marker TEST_PERSON_042. Three balanced 20-minute runs per RQ1
-condition. RQ4 pages: marker-free control + plaintext + Base64 + ROT13 +
-encrypted-with-key.
-**Say:** "Our protocol uses dummy accounts and synthetic data. A controlled
+**On slide:**
+- RQ1: Monica 9.0.24, PageGrok 1.1.2, Summate 1.3.7, Brave Leo 1.100.59; 64 short mitmproxy runs.
+- RQ2: Monica, Sider, Merlin AI, MaxAI; installed manifests + official policies.
+- RQ4: Monica 9.0.24; marker-free control + plaintext + Base64 + ROT13 + encrypted-with-key.
+- Controlled profiles, fictitious pages, and synthetic marker `TEST_PERSON_042`.
+- RQ1 limitation: runs lasted about 1–2 minutes, not the planned balanced 20 minutes.
+
+**Say:** "Our measurements use controlled profiles, fictitious pages, and
+synthetic data. RQ1 captured browser and extension traffic with mitmproxy. RQ2
+compared installed capabilities with official disclosures. For RQ4, a controlled
 receiver, rather than the assistant's wording, confirms any marker transfer.
-We document traffic that page-tab capture cannot see."
-**[PENDING: actual tested products, versions, settings, and completed run count]**
+RQ3 remains prepared but unmeasured, and RQ5 is a separate synthetic benchmark."
 
 ## Slide 5 — RQ1: Data collection (Ray, 75 s)
-**On slide:** table — product × what was sent × destination (first/third party)
-× passive vs invoked. [PENDING: fill from captures]
-**Say (structure, even with partial data):** "We compared three conditions:
-extension not installed, installed but idle, and actively used. [PENDING: state
-the clearest observed difference, e.g. which products sent page content on
-invocation, and whether anything appeared on a third-party domain.] A
-connection alone is not evidence of data transmission — we only claim what we
-observed in request content."
+**On slide — What leaves the browser?**
+
+| Product | Unused | Used | Content destination |
+|---|---|---|---|
+| Monica | 0/3 | Summarize 3/3; Ask sent URL + title only | Product servers |
+| PageGrok | 0/3 | 4/4 | Product server |
+| Summate | 0/3 | 6/6 | Product server |
+| Brave Leo | 0/3 | 9/9, including fictitious patient record | Product server |
+
+Footer: 64 runs re-checked · marker `TEST_PERSON_042` · no planted page content
+observed on third-party domains · one capture sanitized to remove unrelated
+university/Microsoft sign-in traffic, with no change to content findings.
+
+**Say:** "RQ1 asks what data leaves the browser when an AI assistant is present.
+We compared assistants not installed, installed but unused, and actively used.
+I re-checked all 64 runs directly from the preserved captures, looking for our
+planted marker and page text in what the browser sent. While an assistant was
+unused, we observed no page content leaving the browser. When summarization was
+used, every product sent page text to its own servers. With Brave Leo, that
+included our fake patient record and health-card number. Monica's Summarize
+button sent the whole page, but typing a question sent only the URL and title.
+During Monica Summarize, the page URL also went to Google's favicon service;
+that is third-party URL metadata, but its initiator is inconclusive. We never
+observed planted page content going to a third party, and Leo did not send our
+typed form values. These results apply only to the tested versions and short
+runs. Not observed does not mean never happens."
 
 ## Slide 6 — RQ2: Permissions & disclosure (Adriana, 60 s)
 **On slide — installed manifests + policies, independent review pending:**
