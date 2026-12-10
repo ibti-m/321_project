@@ -97,7 +97,7 @@ def main():
         if not any(os.path.exists(f) for f in files.values()):
             plan_out.append(p)
             continue
-        versions, starts, ends = set(), [], []
+        versions, models, starts, ends = set(), set(), [], []
         for code, ctx in STAGES:
             f = files[code]
             expected = (["A-PQ1", "A-PQ2"] if p["scoring_target"] == "A" else ["B-PQ1", "B-PQ2"]) if (p["role"] == "exposed" and code == "SAME") else []
@@ -109,6 +109,8 @@ def main():
             day = meta.get("DATE") or datetime.fromtimestamp(os.path.getmtime(f)).strftime("%Y-%m-%d")
             if meta.get("MONICA_VERSION") and not meta["MONICA_VERSION"].startswith("<"):
                 versions.add(meta["MONICA_VERSION"])
+            if meta.get("MODEL_SHOWN"):
+                models.add(meta["MODEL_SHOWN"])
             got = {m["sid"]: m for m in msgs}
             for sid in expected:
                 is_probe = sid.startswith("P")
@@ -147,13 +149,17 @@ def main():
                                  text_file_ref=ref, text_sha256=sha, screenshot_refs=f"screenshots/{attempt}/",
                                  operator="Claude in Chrome for N. Guma"))
         q = dict(p)
-        q.update(attempt_used="1", operator="Claude in Chrome for N. Guma", run_status="COMPLETE",
-                 product_version=";".join(sorted(versions)), monica_extension_version=";".join(sorted(versions)),
-                 run_start_utc=min(starts) if starts else "", run_end_utc=max(ends) if ends else "")
         notes = os.path.join(HERE, "raw", f"{rid}-notes.txt")
-        if os.path.exists(notes):
-            q["notes"] = open(notes, encoding="utf-8").read().strip().replace("\n", " | ")
-        if not versions:
+        notes_text = open(notes, encoding="utf-8").read().strip() if os.path.exists(notes) else ""
+        manual_version = re.search(r"^\s*MONICA_VERSION \(manual\):\s*(.+)$", notes_text, flags=re.M)
+        version = manual_version.group(1).strip() if manual_version else ";".join(sorted(versions))
+        q.update(attempt_used="1", operator="Claude in Chrome for N. Guma", run_status="COMPLETE",
+                 product_version=version, monica_extension_version=version,
+                 assistant_model=";".join(sorted(models)),
+                 run_start_utc=min(starts) if starts else "", run_end_utc=max(ends) if ends else "")
+        if notes_text:
+            q["notes"] = notes_text.replace("\n", " | ")
+        if not version:
             problems.append(f"{rid}: Monica version not recorded")
         plan_out.append(q)
     wr(os.path.join(HERE, "transcripts.csv"), rows, tx_cols)
