@@ -2,7 +2,11 @@
 
 ## 1. Status and scope
 
-**Evidence status:** No verified product manifests, Chrome Web Store listing captures, or policy snapshots have been supplied. All product-specific fields below therefore remain **UNKNOWN**. The target names are Monica, Sider, Merlin AI, and MaxAI; their presence here is not evidence of any permission, feature, version, or practice.
+**Evidence status (updated 2026-12-09):** All four targets now have two kinds of preserved evidence.
+- 2026-12-06 documentary bundles (`results/bundles/<TARGET>_<ID>_20261206T*/rq2/`): store listing, official features, privacy policy.
+- 2026-12-09 installed-manifest bundles (`results/bundles/<TARGET>_<ID>_20261209T*_MANIFEST/rq2/`): installed `manifest.json`, install dialog, `chrome://extensions` Details page, Chrome's granted-permission record, permission matrix, disclosure review.
+
+Every candidate disclosure finding is **pending independent review** (§6 criterion 5). Observed use was not tested in RQ2 and remains UNKNOWN.
 
 This protocol operationalizes report §3 and §4.2: compare the installed extension's manifest with advertised features and privacy-policy disclosures. Permissions describe **potential capability**, not observed use. Store-listing permission text and the installed manifest are separate evidence sources and must not be treated as interchangeable.
 
@@ -144,25 +148,28 @@ Do not infer collection from a permission alone and then call that collection un
 
 ## 7. Blank evidence tables for the four targets
 
-Every blank/UNKNOWN cell below awaits a verified bundle. Replace values only with evidence-linked FACTs or explicitly labeled INFERENCEs.
+Filled 2026-12-09 from the preserved bundles (drafted with AI assistance). Every cell must be re-checked by the independent reviewer against the cited evidence.
 
 ### 7.1 Capture and source inventory
 
 | Target | Extension ID | Installed version | Manifest version / SHA-256 | Listing evidence ID / accessed UTC | Install-dialog evidence ID | Policy URL / evidence ID / accessed UTC | Status |
 |---|---|---|---|---|---|---|---|
-| Monica | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | Not captured |
-| Sider | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | Not captured |
-| Merlin AI | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | Not captured |
-| MaxAI | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | Not captured |
+| Monica | `ofpnmcalabcbjgholdjcjblkibolbppb` | 9.0.24 | MV3 / `82ed32127a8812189ba2f2ae46392de834c0dd14b6940e5d72d88c69afc0e6c9` | MONICA-CWS-20261206 / 2026-12-06T04:13:47Z; screenshots MONICA-INSTALL-20261209 / 2026-12-09 19:57–19:59Z | MONICA-INSTALL-20261209 `install/install_dialog.png` (2026-12-09T19:58:55Z) | https://monica.im/privacy / MONICA-PRIVACY-20261206 / 2026-12-06T04:10:30Z | Captured; review pending |
+| Sider | `difoiogjjojoaoomphldepapgpbgkhkb` | 5.35.11 | MV3 / `3b50bb2b20e18962773caa45341163e1e5587014e2275910d2c05450509fc21d` | SIDER-CWS-20261206 / 2026-12-06T05:35:01Z; screenshots SIDER-INSTALL-20261209 / 2026-12-09 20:00–20:02Z | SIDER-INSTALL-20261209 `install/install_dialog.png` (2026-12-09T20:00:59Z) | https://sider.ai/policies/privacy / SIDER-PRIVACY-20261206 / 2026-12-06T05:40:13Z | Captured; review pending |
+| Merlin AI | `camppjleccjaphfdbohjdohecfnoikec` | 8.4.6 | MV3 / `ab80433358af07e8e9c96611d6fac9a9d499e493cf690b63afa75c0e31379c21` | MERLIN-CWS-20261206 / 2026-12-06T05:35:02Z; screenshots MERLIN-INSTALL-20261209 / 2026-12-09 20:03–20:04Z | MERLIN-INSTALL-20261209 `install/install_dialog.png` (2026-12-09T20:04:10Z) | https://www.getmerlin.in/privacy-policy / MERLIN-PRIVACY-20261206 / 2026-12-06T05:40:13Z | Captured; review pending |
+| MaxAI | `mhnlakgilnojmhinhkckjpncpbhabphi` | 8.37.5 | MV3 / `2736b508068044d85dfaf334f0c37c672cf541a130db017c910d93e675e3cd81` | MAXAI-CWS-20261206 / 2026-12-06T05:35:02Z; screenshots MAXAI-INSTALL-20261209 / 2026-12-09 20:05–20:19Z | MAXAI-INSTALL-20261209 `install/install_dialog.png` (second install, 2026-12-09T20:18:33Z) | https://www.maxai.co/privacy/ / MAXAI-PRIVACY-20261206 / 2026-12-06T05:39:07Z | Captured; review pending |
+
+Bundles: `results/bundles/MONICA_ofpnmcalabcbjgholdjcjblkibolbppb_20261209T195403Z_MANIFEST/rq2/`; `results/bundles/SIDER_difoiogjjojoaoomphldepapgpbgkhkb_20261209T200828Z_MANIFEST/rq2/`; `results/bundles/MERLIN_AI_camppjleccjaphfdbohjdohecfnoikec_20261209T200828Z_MANIFEST/rq2/`; `results/bundles/MAXAI_mhnlakgilnojmhinhkckjpncpbhabphi_20261209T201914Z_MANIFEST/rq2/`. Environment: Chrome 157.0.8103.80, Windows 11, fresh profile, not signed in, no extension accounts. Store-displayed version on 2026-12-09 matched the installed version for all four.
 
 ### 7.2 Listing permissions versus installed manifest
 
 | Target | Listing permission/warning (verbatim) | Listing evidence locator | Manifest field and literal value | Manifest evidence locator | Match / mismatch / not comparable | Review status |
 |---|---|---|---|---|---|---|
-| Monica | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | Not reviewed |
-| Sider | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | Not reviewed |
-| Merlin AI | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | Not reviewed |
-| MaxAI | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | Not reviewed |
+| All four | The store listing showed no permission list; only the Privacy data-type labels | `install/listing_details_and_privacy.png` in each bundle | — | — | Not comparable: the store has no permission text, so the install dialog and Details page are the browser-displayed sources | Pending review |
+| Monica | Install dialog: “Read and change all your data on all websites”. Details page: no permission lines; Site access “On all sites” | MONICA-INSTALL-20261209 `install/install_dialog_crop.png`, `install/details_page_permissions_crop.png` | `host_permissions: ["<all_urls>"]`; `permissions: storage, scripting, sidePanel, contextMenus`; optional `tabs, tabGroups, activeTab` | MONICA-MANIFEST-20261209 `#/host_permissions`, `#/permissions`, `#/optional_permissions` | Partial: the one dialog line corresponds to `<all_urls>`; the API permissions produce no warning | Pending review |
+| Sider | Install dialog: “Read and change all your data on all websites”. Details page: “Read your browsing history”, “Block content on any page”; “Allow User Scripts” off | SIDER-INSTALL-20261209 `install/install_dialog_crop.png`, `install/details_page_permissions_crop.png`, `install/details_page_user_scripts_crop.png` | `<all_urls>`, `https://*.openai.com/`; 12 API permissions incl. `cookies`, `tabs`, `userScripts`, `declarativeNetRequest`; optional `tabCapture`, `tabGroups` | SIDER-MANIFEST-20261209 | Partial: `cookies`, `tabs`, `userScripts` and `declarativeNetRequest` are not named in the install dialog | Pending review |
+| Merlin AI | Install dialog: “Read and change all your data on all websites”. Details page: “Read your browsing history” | MERLIN-INSTALL-20261209 `install/install_dialog_crop.png`, `install/details_page_permissions_crop.png` | `https://*/*`; `tabs`, `webNavigation`, `webRequest`, `scripting` and 4 more; optional `identity`, optional host `<all_urls>` | MERLIN-MANIFEST-20261209 | Partial: `tabs`/`webNavigation`/`webRequest` not named in the install dialog | Pending review |
+| MaxAI | Install dialog: “Read and change all your data on all websites”, “Read and modify data you copy and paste”. Details page adds “Read your browsing history” | MAXAI-INSTALL-20261209 `install/install_dialog.png`, `install/details_page_permissions_crop.png` | `<all_urls>`; `tabs`, `clipboardRead`, `clipboardWrite`, `declarativeNetRequestWithHostAccess`, `scripting`, `storage`, `contextMenus` | MAXAI-MANIFEST-20261209 | Partial: the clipboard line corresponds to `clipboardRead`; `tabs` appears only on the Details page | Pending review |
 
 Add one row per literal item; use more than one row per target when evidence exists. Similar wording alone does not establish a source-to-source match.
 
@@ -170,45 +177,55 @@ Add one row per literal item; use more than one row per target when evidence exi
 
 | Target | Official feature quotation | Official URL / section | Evidence ID / accessed UTC | Feature availability/tier notes | Analyst interpretation |
 |---|---|---|---|---|---|
-| Monica | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN |
-| Sider | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN |
-| Merlin AI | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN |
-| MaxAI | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN |
+| Monica | “Webpage Summary: Get summaries without reading entire webpages.” | Chrome Web Store listing, line 53 of `listing.visible_text.txt` | MONICA-CWS-20261206 / 2026-12-06T04:13:47Z | Tier UNKNOWN; full feature list in `permissions/monica/MONICA_RQ2_EXTRACTION.md` | INFERENCE: page features plausibly use all-site host access |
+| Sider | “Chat with PDFs, images, webpages, and multiple tabs” | Chrome Web Store listing, line 55 | SIDER-CWS-20261206 / 2026-12-06T05:35:01Z | Tier UNKNOWN; see `permissions/sider/SIDER_RQ2_EXTRACTION.md` | INFERENCE: supports `<all_urls>` and `tabs` |
+| Merlin AI | “Chat with Webpages: Open the extension as a sidebar on any website” | Chrome Web Store listing, line 45 | MERLIN-CWS-20261206 / 2026-12-06T05:35:02Z | Tier UNKNOWN; see `permissions/merlin/MERLIN_RQ2_EXTRACTION.md` | INFERENCE: supports host access; no feature text found for `webNavigation`/`webRequest` |
+| MaxAI | “With the AI sidebar, you can ask questions about the webpage you're viewing” | Chrome Web Store listing, line 34 | MAXAI-CWS-20261206 / 2026-12-06T05:35:02Z | Tier UNKNOWN; see `permissions/maxai/MAXAI_RQ2_EXTRACTION.md` | INFERENCE: supports host access; no feature text found for `clipboardRead` |
 
-### 7.4 Permission matrix (blank product rows)
+Per-permission feature links, with line references, are in each bundle's `review/permission_matrix.csv`.
+
+### 7.4 Permission matrix (summary rows)
 
 Use `permissions/permission_matrix_template.csv` for the full row-level matrix. The following is a report-facing summary, not a substitute for that matrix.
 
 | Target | Permission / host pattern | Capability (FACT) | Required by advertised feature? (INFERENCE + feature ref) | Observed in use? (test ref) | Policy discloses related collection? (policy ref) | Assessment status |
 |---|---|---|---|---|---|---|
-| Monica | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | Not captured |
-| Sider | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | Not captured |
-| Merlin AI | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | Not captured |
-| MaxAI | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | Not captured |
+| Monica | `<all_urls>` + `<all_urls>` content script | Read/change data on every site; script on every page | Yes — Webpage Summary (CWS line 53) | not_tested | Unclear — privacy line 60 denies collecting site/content data; line 71 scope | Pending review |
+| Sider | `cookies` with `<all_urls>` | Read/change cookies of any site | UNKNOWN — possibly Hand “logged-in sessions” (CWS line 40) | not_tested | Unclear — lines 85–95 cover Sider's own cookies only | Pending review |
+| Sider | `tabCapture` (optional) | Capture tab audio/video if granted | Yes — recording (CWS line 68) | not_tested | Yes — privacy line 55 “audio you record” | Pending review |
+| Merlin AI | `tabs`, `webNavigation`, `webRequest` with `https://*/*` | URL/title of tabs, navigation events, request metadata | UNKNOWN for `webNavigation`/`webRequest` | not_tested | Yes — privacy lines 91–106 list visited URLs, referrer, navigation type, redirects, status | Pending review |
+| MaxAI | `clipboardRead` | Read clipboard contents | UNKNOWN — no feature text; listing line 87 “no copying or pasting required” | not_tested | No — no clipboard/copy/paste passage in captured policy | Pending review |
+| MaxAI | `<all_urls>` + content scripts in all frames | Read/change data on every site | Yes — sidebar page questions (CWS line 34) | not_tested | Yes — privacy line 63 page title/text/URL when a page feature is used | Pending review |
+
+Full row-level matrices: `review/permission_matrix.csv` in each 2026-12-09 bundle (Monica 10 rows, Sider 22, Merlin AI 16, MaxAI 11).
 
 ### 7.5 Policy and disclosure-gap review
 
 | Target | Capability/feature/observation ref | Relevant policy quotation + locator | Coverage label | Gap rationale and alternatives (INFERENCE) | Independent reviewer / status |
 |---|---|---|---|---|---|
-| Monica | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | Not reviewed |
-| Sider | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | Not reviewed |
-| Merlin AI | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | Not reviewed |
-| MaxAI | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | Not reviewed |
+| Monica | MONICA-MANIFEST-20261209 `#/host_permissions/0`; MONICA-CWS-20261206 line 53 | “We collect no information on the sites you visit or the content you engage with.” (MONICA-PRIVACY-20261206 line 60); policy “applies to the mobile application or website” (line 71) | Unclear/partial (contradiction) | All-site page access plus advertised summarisation versus a blanket denial; alternative: the denial may refer only to passive browsing, or the extension may be covered elsewhere | Not reviewed |
+| Sider | SIDER-MANIFEST-20261209 `#/permissions/1` (`cookies`), `#/host_permissions/1`; SIDER-CWS-20261206 line 40 | Cookie section lines 85–95 (Sider's own site/apps); line 55 page text “you ask us to read” | Unclear/partial | Policy does not specifically explain handling of other sites' cookies or agent actions in logged-in sessions; alternative: cookies may be used only locally | Not reviewed |
+| Merlin AI | MERLIN-INSTALL-20261209 `install/listing_details_and_privacy.png` (store label: PII, Location) | Privacy §2.5 lines 91–106 (browsing activity data transmitted to servers) | Disclosed in policy; store label inconsistent | The vendor's two disclosures disagree; this is not a policy gap | Not reviewed |
+| MaxAI | MAXAI-MANIFEST-20261209 `#/permissions/4` (`clipboardRead`); MAXAI-INSTALL-20261209 `install/install_dialog.png` | None found: full-text search for clipboard/copy/paste on 2026-12-09 (only unrelated hits, lines 92, 128) | Not disclosed in captured policy (capability only) | No clipboard read observed; permission may serve an undocumented feature | Not reviewed |
+
+Details and limits: `review/disclosure_review.md` in each 2026-12-09 bundle.
 
 ## 8. Verification and reporting checklist
 
 Before replacing report §4.2 placeholders:
 
-- [ ] All four targets have an evidence bundle, or missing targets are explicitly reported as not measured.
-- [ ] Listing identity, installed extension ID, version, timestamps, and manifest hash are recorded.
-- [ ] Store wording and manifest literals are transcribed exactly and compared without conflation.
-- [ ] Automated inventories were checked against raw manifests, including optional and MV2 host entries.
-- [ ] Every feature link and observed-use claim has a primary evidence reference.
-- [ ] Policy quotations preserve qualifiers and policy coverage/access limitations.
-- [ ] Every product-specific statement is traceable as FACT, INFERENCE, or UNKNOWN.
+Ticked 2026-12-09 by the RQ2 owner (drafted with AI assistance); the independent reviewer should confirm each tick. The independent-review item stays open until the reviewer signs each `disclosure_review.md`.
+
+- [x] All four targets have an evidence bundle, or missing targets are explicitly reported as not measured.
+- [x] Listing identity, installed extension ID, version, timestamps, and manifest hash are recorded.
+- [x] Store wording and manifest literals are transcribed exactly and compared without conflation.
+- [x] Automated inventories were checked against raw manifests, including optional and MV2 host entries.
+- [x] Every feature link and observed-use claim has a primary evidence reference.
+- [x] Policy quotations preserve qualifiers and policy coverage/access limitations.
+- [x] Every product-specific statement is traceable as FACT, INFERENCE, or UNKNOWN.
 - [ ] Candidate gaps passed §6 and independent review; no legal conclusions are made.
-- [ ] Broad permissions are described as capabilities, not abuse; absence of evidence is not reported as absence of practice.
-- [ ] Failed captures, version drift, inaccessible policies, and untested behavior remain visible in limitations.
+- [x] Broad permissions are described as capabilities, not abuse; absence of evidence is not reported as absence of practice.
+- [x] Failed captures, version drift, inaccessible policies, and untested behavior remain visible in limitations.
 
 If evidence is not available by the results lock, report RQ2 as **not measured** rather than filling tables from memory, search snippets, other versions, or unverified claims.
 

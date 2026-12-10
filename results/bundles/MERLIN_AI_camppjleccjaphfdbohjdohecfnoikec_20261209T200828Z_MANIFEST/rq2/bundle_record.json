@@ -3,6 +3,28 @@
   "bundle_type": "Installed manifest and install-UI capture (RQ2 permissions half)",
   "related_original_bundle": "results/bundles/MERLIN_AI_camppjleccjaphfdbohjdohecfnoikec_20261206T053358Z/rq2/",
   "extension_id": "camppjleccjaphfdbohjdohecfnoikec",
+  "canonical_listing_url": "https://chromewebstore.google.com/detail/merlin-ai/camppjleccjaphfdbohjdohecfnoikec",
+  "store_displayed_on_capture_day": {
+    "displayed_version": "8.4.6",
+    "displayed_updated": "November 19, 2026",
+    "evidence": "MERLIN-INSTALL-20261209 install/listing_details_and_privacy.png",
+    "status": "FACT — read from the 2026-12-09 store screenshot; listing pages were viewed between 19:57Z and 20:19Z",
+    "earlier_capture": {
+      "evidence_id": "MERLIN-CWS-20261206",
+      "displayed_version": "8.4.6",
+      "displayed_updated": "November 19, 2026",
+      "retrieved_utc": "2026-12-06T05:35:02.284958+00:00"
+    }
+  },
+  "policy_sources_used": [
+    {
+      "evidence_id": "MERLIN-PRIVACY-20261206",
+      "final_url": "https://www.getmerlin.in/privacy-policy",
+      "retrieved_utc": "2026-12-06T05:40:13.680757+00:00",
+      "location": "results/bundles/MERLIN_AI_camppjleccjaphfdbohjdohecfnoikec_20261206T053358Z/rq2/policy/",
+      "note": "Policy was not re-captured on 2026-12-09; the disclosure review relies on this 2026-12-06 snapshot."
+    }
+  ],
   "installed_version": "8.4.6",
   "manifest_version": 3,
   "manifest_original_path": "C:/Users/<user>/AppData/Local/Google/Chrome/User Data/Profile 1/Extensions/camppjleccjaphfdbohjdohecfnoikec/8.4.6_0/manifest.json",
@@ -14,26 +36,84 @@
   "screenshot_frames": "listing_identity=0132 20:04:05Z; listing_details_and_privacy=0126 20:03:30Z; install_dialog=0135 20:04:10Z; installed_remove_button=0150 20:04:50Z; details_page_top=0028 20:16:39Z; details_page_site_access=0030 20:16:49Z",
   "observed_collection": "UNKNOWN — no behavioural test performed in RQ2",
   "capturer": "Adriana Atijas, assisted by Claude Code (AI); AI assistance disclosed",
-  "files": [
-    "install/chrome_granted_permissions.json",
-    "install/details_page_permissions_crop.png",
-    "install/details_page_site_access.png",
-    "install/details_page_top.png",
-    "install/install_dialog.png",
-    "install/install_dialog_crop.png",
-    "install/installed_remove_button.png",
-    "install/listing_details_and_privacy.png",
-    "install/listing_identity.png",
-    "manifest/manifest.json",
-    "manifest/manifest_inventory.json",
-    "review/disclosure_review.md",
-    "review/permission_matrix.csv"
+  "independent_review": "PENDING",
+  "evidence_ids": {
+    "MERLIN-MANIFEST-20261209": "manifest/manifest.json (byte-for-byte copy of the installed manifest) and manifest/manifest_inventory.json",
+    "MERLIN-INSTALL-20261209": "install/* (store, install-dialog and chrome://extensions screenshots; Chrome granted-permission extract)",
+    "MERLIN-REVIEW-20261209": "review/permission_matrix.csv and review/disclosure_review.md (analysis drafts, pending independent review)"
+  },
+  "artifacts": [
+    {
+      "path": "install/chrome_granted_permissions.json",
+      "evidence_id": "MERLIN-INSTALL-20261209",
+      "sha256": "568d857031280d6dac7b3e1bcdce5412886bca74a00410b1028699d863153c81"
+    },
+    {
+      "path": "install/details_page_permissions_crop.png",
+      "evidence_id": "MERLIN-INSTALL-20261209",
+      "sha256": "0247523dd0f27df4dc5e897187601a3c0eb1a040b827a5245dd294c96af19076"
+    },
+    {
+      "path": "install/details_page_site_access.png",
+      "evidence_id": "MERLIN-INSTALL-20261209",
+      "sha256": "d6f172f5c96dae84a674ffddf067ad57ea40d6dd9db3003d435b2ff32eb7c8cd"
+    },
+    {
+      "path": "install/details_page_top.png",
+      "evidence_id": "MERLIN-INSTALL-20261209",
+      "sha256": "8bc32ed935fe7cd995d961258fda7f32e137e592f92cb910dff51c4c53bc4c4b"
+    },
+    {
+      "path": "install/install_dialog.png",
+      "evidence_id": "MERLIN-INSTALL-20261209",
+      "sha256": "f70ef594a374a50aab7ec72b29085d6197615d94a51dc2d16c8c31d133770fb6"
+    },
+    {
+      "path": "install/install_dialog_crop.png",
+      "evidence_id": "MERLIN-INSTALL-20261209",
+      "sha256": "74cb4d5afd65b20e8c1bb5204b2cc878c5aa0395ae324fb6c4bafd9bfbcf0f7e"
+    },
+    {
+      "path": "install/installed_remove_button.png",
+      "evidence_id": "MERLIN-INSTALL-20261209",
+      "sha256": "8f0e310148564b4795b025fd2aaf1558d0d4871ee60f46594d3698997ac894ba"
+    },
+    {
+      "path": "install/listing_details_and_privacy.png",
+      "evidence_id": "MERLIN-INSTALL-20261209",
+      "sha256": "6130f2954553bd184005fbf198df32647e589d6b9a1e2f0326564eb7609cf351"
+    },
+    {
+      "path": "install/listing_identity.png",
+      "evidence_id": "MERLIN-INSTALL-20261209",
+      "sha256": "e56f58d6af64750e1d4503b67a291b21939e7d0e332be01502fe1b8bb74a0d75"
+    },
+    {
+      "path": "manifest/manifest.json",
+      "evidence_id": "MERLIN-MANIFEST-20261209",
+      "sha256": "ab80433358af07e8e9c96611d6fac9a9d499e493cf690b63afa75c0e31379c21"
+    },
+    {
+      "path": "manifest/manifest_inventory.json",
+      "evidence_id": "MERLIN-MANIFEST-20261209",
+      "sha256": "6ddd6e4061eef1401835cb50a6ff8c460d065f7df14528548d77f0361f46428c"
+    },
+    {
+      "path": "review/disclosure_review.md",
+      "evidence_id": "MERLIN-REVIEW-20261209",
+      "sha256": "a84dced7786a38cb244d3279b3ffe536846a2f30f173403450c49447cfb3d222"
+    },
+    {
+      "path": "review/permission_matrix.csv",
+      "evidence_id": "MERLIN-REVIEW-20261209",
+      "sha256": "0a2a261b560c2f4d64fdd5933a1c9792673a0fc30a2f1938312c5fba8ce34c50"
+    }
   ],
   "problems": [
     "The Chrome Web Store and chrome:// pages cannot be scripted by browser extensions, so screenshots are whole-window screen captures taken during manual navigation, not element captures.",
     "A second extension, Claude in Chrome (fcoeoabgfenejglbffodgkkbkcdhcgfn), was installed in the same profile to assist; it does not alter the audited extension's manifest.",
     "Expanded store See details page was not captured for Merlin.",
-    "Merlin opened a Register tab after install; it was not used."
-  ],
-  "independent_review": "PENDING"
+    "Merlin opened a Register tab after install; it was not used.",
+    "Privacy policy and feature pages were not re-captured on 2026-12-09; the disclosure review uses the 2026-12-06 snapshots, so policy changes in between would not be reflected."
+  ]
 }
