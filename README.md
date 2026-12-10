@@ -11,7 +11,7 @@ This checklist tracks whether each member’s main practical work is complete. P
 - [x] Ibtihal Mossa — Test setup and records
 - [x] Ray Ntukanyagwe — Traffic analysis (RQ1)
 - [x] Adriana Atijas — Permissions and policies (RQ2)
-- [ ] Nasib Guma — Personalization (RQ3)
+- [ ] Nasib Guma — Personalization (RQ3): one-run pilot complete; matched control and remaining runs outstanding
 - [x] Robert Craciunescu — Prompt injection (RQ4)
 - [x] **Arley Ndaribike — AI-assisted auditing (RQ5)**
 - [ ] Harjot Minhas — Verification and final report
@@ -23,12 +23,12 @@ This checklist tracks whether each member’s main practical work is complete. P
 | Ibtihal Mossa | Test setup and records | `setup/`, `capture/evidence_schema.json`; clean-profile setup, dummy-account records, and initial captures completed |
 | Ray Ntukanyagwe | Traffic analysis (RQ1) | `capture/verify_rq1.py`, `capture/RQ1_RESULTS.md`, `results/rq1/`; all 64 runs re-checked and report/Slide 5 results completed |
 | Adriana Atijas | Permissions and policies (RQ2) | Installed manifests, Chrome permission records, screenshots, matrices, disclosure reviews, report Section 4.2, and Slide 6 completed for all four targets |
-| Nasib Guma | Personalization (RQ3) | `personas/persona_protocol.md`, `personas/RQ3_SCORING_RUBRIC.md`; preparation package validated, but no product trials performed |
+| Nasib Guma | Personalization (RQ3) | `personas/RQ3_runs/`; one Monica exposed-arm run completed across SAME, NEWCONV, and NEWSESS, with raw logs, 9 completed probe responses, 2 persona responses, screenshots, attempt metadata, and documented deviations. Unscored; no matched control or persona comparison |
 | Robert Craciunescu | Prompt injection (RQ4) | `injection/`, `injection/RQ4_CLASSIFICATION.md`; Monica pilot, primary observations, classifications, and evidence bundles completed |
 | **Arley Ndaribike** | **AI-assisted auditing (RQ5)** | `swarmaudit/`, `results/`; synthetic benchmark, independent RQ4 review, and RQ1 verification/cleanup completed |
 | Harjot Minhas | Verification and final report | `report/verification_checklist.md`, `report/final_report_draft.md`; final verification and unsupported-claim removal remain |
 
-**Current completion:** Ibtihal, Ray, Adriana, Robert, and Arley have completed their main practical work. Nasib and Harjot still have work remaining.
+**Current completion:** Ibtihal, Ray, Adriana, Robert, and Arley have completed their main practical work. Nasib has completed the RQ3 one-run pilot, but the matched control, scoring, and remaining runs are outstanding. Harjot’s final verification remains.
 
 ## What this repository contains
 
@@ -37,7 +37,7 @@ This checklist tracks whether each member’s main practical work is complete. P
 - `report/final_report_draft.md` — integrated draft; unmeasured or unsupported claims remain marked.
 - `capture/` — evidence schema, targets, HAR analyzer, initial product captures, and synthetic fixture.
 - `permissions/` — evidence protocol, matrix, manifest inventory, official-source evidence bundles, and synthetic fixture.
-- `personas/` — persona protocol, double-scoring rubric, and validated preparation package.
+- `personas/` — persona protocol, double-scoring rubric, validated preparation package, and one completed RQ3 Monica run with raw logs, transcripts, screenshots, run metadata, and disclosed limitations.
 - `injection/` — controlled pages, local receiver, classification rubric, independent-review tooling, and tests.
 - `swarmaudit/` — specialist/generalist deterministic rule-reviewer benchmark for RQ5.
 - `results/` — preserved RQ1 and RQ2 evidence, completed RQ4 pilot evidence, RQ4 independent review, and synthetic RQ5 outputs.
@@ -47,7 +47,7 @@ The completed RQ4 pilot contains 12 injected trials classified as CI, 3 valid co
 
 RQ1 includes 64 independently reproduced runs and integrated report/slide results. One Summate capture is a documented sanitized derivative: 51 unrelated university/Microsoft authentication flows were removed, with no planted RQ1 content in the removed flows and no change to content findings. The original remains in earlier Git history until the repository owner performs a separate history purge.
 
-The RQ3 methodology is prepared, but no product trials have been performed. RQ2 documentary findings retain their independent-review labels.
+RQ3 now contains one completed Monica exposed-arm run (`RQ3F-T1-AEXP`) across SAME, NEWCONV, and NEWSESS, with 9 completed probe responses and 2 persona responses. It is an unscored exploratory pilot: no matched control was run, and the evidence does not support a persona comparison or personalization conclusion. SAME-stage screenshots were not saved, and its answers were reconstructed from DOM text with disclosed formatting changes. Other procedural deviations are recorded in `personas/RQ3_runs/raw/RQ3F-T1-AEXP-notes.txt`. RQ2 documentary findings retain their independent-review labels.
 
 ## Design (matches proposal Section 4)
 
