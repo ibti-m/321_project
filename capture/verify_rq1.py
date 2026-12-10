@@ -50,10 +50,8 @@ PRODUCT_DOMAINS = {
 }
 GOOGLE = ["google.com", "googleapis.com", "gstatic.com", "gvt1.com", "googleusercontent.com",
           "google", "google.ca", "googleadservices.com", "googlesyndication.com", "withgoogle.com"]
-# Runs flagged during manual review (see capture/RQ1_RESULTS.md).
-FLAGGED = {
-    "EXTC_20261126_ASK_T3": "contaminated: non-test browsing (Moodle/Microsoft sign-in) inside the capture",
-}
+# Runs flagged during manual review (none at present).
+FLAGGED = {}
 
 
 def host_class(host, product):
