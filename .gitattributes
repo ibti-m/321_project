@@ -4,6 +4,9 @@ injection/pages/*.html text eol=lf
 # Keep RQ4 transcript hashes stable on every OS.
 results/bundles/**/*.txt text eol=lf
 
+# Preserve binary mitmproxy captures byte-for-byte on every OS.
+captures/*.flows -text
+
 # Preserve Adriana’s installed-manifest bundles byte-for-byte.
 # Keep this rule last so it also covers .txt files inside these bundles.
 results/bundles/*_MANIFEST/** -text

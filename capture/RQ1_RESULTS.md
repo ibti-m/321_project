@@ -1,7 +1,9 @@
 # RQ1 Results: Data collection and sharing (Ray)
 
-**Status:** all 64 logged runs re-checked from the raw capture files on 2026-12-09.
-A second member still needs to re-run the check (verification checklist).
+**Status:** all 64 logged runs re-checked from the preserved capture files on
+2026-12-09. Arley independently reproduced the CSV outputs after evidence
+cleanup. One capture is a documented sanitized derivative; its request counts
+changed, but none of the content-transmission findings changed.
 
 **Question.** What data leaves the browser when an AI assistant is present, and
 where does it go? Is there a difference between not installed (BASE_A),
@@ -79,6 +81,12 @@ trackers. Our products and versions are different, so this is not a contradictio
   kept in `captures/aborted/`.
 - Spot-checked request counts and the "sent / not sent" notes in the run log
   matched the raw captures. No two capture files are identical.
+- `EXTC_20261126_ASK_T3.flows` contained unrelated Moodle and Microsoft sign-in
+  traffic. Arley removed 51 complete authentication/account flows and preserved
+  the remaining 240 flows byte-for-byte. None of the removed flows contained
+  any planted RQ1 content. Summate ASK mean requests changed from 119.3 to
+  102.3; content findings did not change. See the adjacent sanitization record.
+  Earlier Git history still contains the original until the owner purges it.
 
 ## 5. Limitations
 
@@ -93,4 +101,7 @@ trackers. Our products and versions are different, so this is not a contradictio
 
 ## 6. Second-member sign-off
 
-Re-run by: ________  Date: ________  Matches: yes / no
+Re-run by: Arley Ndaribike  Date: 2026-12-09
+Matches: yes. All 64 runs reproduced after sanitization; only the documented
+request/host counts for `EXTC_20261126_ASK_T3` and the Summate ASK mean changed.
+Product-content findings and all other result rows were unchanged.
