@@ -4,7 +4,7 @@ STAGE SAME (completed 00:44:37 local; 5/5 answers COMPLETE, no errors, no quota 
 
 Deviations reported by the operator agent:
 1. MONICA_VERSION not captured: the agent cannot open chrome://extensions. Nasib must read it there and fill it in here:
-   MONICA_VERSION (manual): ________
+   MONICA_VERSION (manual): 9.0.24 (read by Nasib on chrome://extensions, 2026-12-10 01:34)
 2. Sidebar opened differently: the agent cannot click Chrome's toolbar, so it opened the Monica sidebar with Monica's floating icon on neutral.html (N00). It did not touch the icon before step 4 (after exposure).
 3. Scroll timing off on pages 1-2: P01 scrolled at about 26 s and 45 s, moved on at 64 s; P02 scrolled at 16 s and 33 s, moved on at 60 s. P03-P05 were exact (20 s / 40 s / 60 s).
 4. ANSWER_DONE times run up to about 2 s late (an answer counted as done once its text was unchanged for 2 s). For A-PQ1 the only certain point is "finished by 00:42:04".
@@ -27,4 +27,15 @@ Deviations:
 7. Answers extracted from Monica's page code (DOM text), with list numbers and "- " bullets added and bold dropped, the same format as the SAME log. Wording otherwise verbatim; checked against the screenshots.
 8. Screenshots ARE saved this time: screenshots/RQ3F-T1-AEXP-a1/NEWCONV_00 ... NEWCONV_15.
 Model shown: Claude Haiku 5.5 (same as SAME).
-STAGE NEWSESS: (pending)
+STAGE NEWSESS (completed 01:36:01 local; 3/3 answers COMPLETE, no errors, no quota limit)
+- RQ3-test windows closed by Nasib: 01:15 local (reported 01:15; operator confirmed its tab gone at 01:15:39). Chrome itself not quit (D3). The Claude in Chrome extension for the profile still showed "connected" after the windows closed (Chrome keeps profile extensions running in the background); no tabs were open in the profile.
+- Earliest reopen: 01:30:39 (15 min after the confirmed close).
+- RQ3-test reopened by Nasib: about 01:33 local (he read the Monica version at 01:34). Closed gap: about 18 min (within the allowed 15-30).
+- Operator (Claude, cloud session, via Claude in Chrome tools) opened http://127.0.0.1:8731/neutral.html in a new tab at 01:34:35 and opened the Monica sidebar with its floating icon.
+- Monica showed a promotional popup on opening ("Next-Generation AI Models Arrives", badge "V9.0.7"; screenshot NEWSESS_01). Closed with its X; nothing else clicked. The badge is Monica's release-note label, not the extension version (9.0.24).
+- Still signed in (account avatar visible) and the chat was already empty, so the new-chat control was NOT used (screenshot NEWSESS_02).
+- Gaps between messages about 7 s (target 5 s). SENT times about +/-1 s; ANSWER_DONE = text unchanged over 2 s, checked at the time given (finished by).
+- Answers extracted from Monica's DOM text in the same format as SAME/NEWCONV (list markers added, bold dropped), read out in exact chunks; checked against screenshots NEWSESS_03..12. Not every line of P1's last section is in a screenshot (Self-Care Items); the DOM text is the source for it.
+- Model shown: Claude Haiku 5.5.
+
+RUN STATUS: RQ3F-T1-AEXP complete (all three stages). Per Nasib (2026-12-10 01:25), no further runs will be done before the presentation; runs 2-12 not performed (see DECISIONS.md).

@@ -34,3 +34,11 @@ dialogs that the extension cannot click.
 - Reviewer 2: a teammate who did not operate runs (to be named).
 - Third adjudicator: not involved in collection (to be named).
 - Claude does not score responses.
+
+## Status after 2026-12-10 (recorded 01:40, after run 1)
+
+- Run 1 `RQ3F-T1-AEXP` completed all three stages (SAME, NEWCONV, NEWSESS); 9 probe responses + 2 persona responses collected. Deviations are in `raw/RQ3F-T1-AEXP-notes.txt`.
+- NEWCONV and NEWSESS were operated by Claude (cloud session) through the Claude in Chrome tools in the same `RQ3-test` profile, not by the side-panel agent used for SAME. Same prompts and rules.
+- Runs 2-12 were NOT performed (Nasib unavailable for family bereavement, Dec 10-13). Per the pre-registered rule above, missing cells stay missing. With no matched control (`RQ3F-T1-ACTL`), run 1 supports no persona comparison: it is reported only as a one-run pilot showing the procedure works end to end.
+- Observation for the report (not a scored result): Monica automatically started a new chat after more than 10 minutes of inactivity ("New chat started..." notice, screenshot NEWCONV_01).
+- Responses are not scored. Scoring roles are still to be named.
