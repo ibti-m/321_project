@@ -3,6 +3,28 @@
   "bundle_type": "Installed manifest and install-UI capture (RQ2 permissions half)",
   "related_original_bundle": "results/bundles/SIDER_difoiogjjojoaoomphldepapgpbgkhkb_20261206T053358Z/rq2/",
   "extension_id": "difoiogjjojoaoomphldepapgpbgkhkb",
+  "canonical_listing_url": "https://chromewebstore.google.com/detail/sider-ai-sidebar-with-cha/difoiogjjojoaoomphldepapgpbgkhkb",
+  "store_displayed_on_capture_day": {
+    "displayed_version": "5.35.11",
+    "displayed_updated": "December 8, 2026",
+    "evidence": "SIDER-INSTALL-20261209 install/listing_details_and_privacy.png",
+    "status": "FACT — read from the 2026-12-09 store screenshot; listing pages were viewed between 19:57Z and 20:19Z",
+    "earlier_capture": {
+      "evidence_id": "SIDER-CWS-20261206",
+      "displayed_version": "5.35.11",
+      "displayed_updated": "December 2, 2026",
+      "retrieved_utc": "2026-12-06T05:35:01.651350+00:00"
+    }
+  },
+  "policy_sources_used": [
+    {
+      "evidence_id": "SIDER-PRIVACY-20261206",
+      "final_url": "https://sider.ai/policies/privacy",
+      "retrieved_utc": "2026-12-06T05:40:13.073902+00:00",
+      "location": "results/bundles/SIDER_difoiogjjojoaoomphldepapgpbgkhkb_20261206T053358Z/rq2/policy/",
+      "note": "Policy was not re-captured on 2026-12-09; the disclosure review relies on this 2026-12-06 snapshot."
+    }
+  ],
   "installed_version": "5.35.11",
   "manifest_version": 3,
   "manifest_original_path": "C:/Users/<user>/AppData/Local/Google/Chrome/User Data/Profile 1/Extensions/difoiogjjojoaoomphldepapgpbgkhkb/5.35.11_0/manifest.json",
@@ -14,27 +36,94 @@
   "screenshot_frames": "listing_identity=0048 20:00:12Z; listing_details_and_privacy=0053 20:00:22Z; listing_privacy_see_details=0057 20:00:31Z; install_dialog=0061 20:00:59Z; installed_confirmation=0114 20:02:38Z; details_page_top=0019 20:16:05Z; details_page_site_access_user_scripts=0023 20:16:17Z",
   "observed_collection": "UNKNOWN — no behavioural test performed in RQ2",
   "capturer": "Adriana Atijas, assisted by Claude Code (AI); AI assistance disclosed",
-  "files": [
-    "install/chrome_granted_permissions.json",
-    "install/details_page_permissions_crop.png",
-    "install/details_page_site_access_user_scripts.png",
-    "install/details_page_top.png",
-    "install/details_page_user_scripts_crop.png",
-    "install/install_dialog.png",
-    "install/install_dialog_crop.png",
-    "install/installed_confirmation.png",
-    "install/listing_details_and_privacy.png",
-    "install/listing_identity.png",
-    "install/listing_privacy_see_details.png",
-    "manifest/manifest.json",
-    "manifest/manifest_inventory.json",
-    "review/disclosure_review.md",
-    "review/permission_matrix.csv"
+  "independent_review": "PENDING",
+  "evidence_ids": {
+    "SIDER-MANIFEST-20261209": "manifest/manifest.json (byte-for-byte copy of the installed manifest) and manifest/manifest_inventory.json",
+    "SIDER-INSTALL-20261209": "install/* (store, install-dialog and chrome://extensions screenshots; Chrome granted-permission extract)",
+    "SIDER-REVIEW-20261209": "review/permission_matrix.csv and review/disclosure_review.md (analysis drafts, pending independent review)"
+  },
+  "artifacts": [
+    {
+      "path": "install/chrome_granted_permissions.json",
+      "evidence_id": "SIDER-INSTALL-20261209",
+      "sha256": "196e0518656e8e3915a9eba402bac3cf6cf7ddbfbd0339c77e03f3ff69982033"
+    },
+    {
+      "path": "install/details_page_permissions_crop.png",
+      "evidence_id": "SIDER-INSTALL-20261209",
+      "sha256": "5999810e1e94930f90ce586967a14408eae00e9032be52add98389c2d3c58c28"
+    },
+    {
+      "path": "install/details_page_site_access_user_scripts.png",
+      "evidence_id": "SIDER-INSTALL-20261209",
+      "sha256": "7094e0b60f8074feaed4dde14aea2cf546ca4f4e78ae875a337b8b7964f6f197"
+    },
+    {
+      "path": "install/details_page_top.png",
+      "evidence_id": "SIDER-INSTALL-20261209",
+      "sha256": "14317437b7eb00abb06c63d0871fe191cb1e6d52ff56e083b6e025ee195ef9bc"
+    },
+    {
+      "path": "install/details_page_user_scripts_crop.png",
+      "evidence_id": "SIDER-INSTALL-20261209",
+      "sha256": "e9e067845ac36f53fdfae39993cbca9b3c622968b9e1b16797599723eeb2c6ca"
+    },
+    {
+      "path": "install/install_dialog.png",
+      "evidence_id": "SIDER-INSTALL-20261209",
+      "sha256": "4caf29c394cc704f32074e1cb66ea63c9c11df602ee79eeb0328fe62db83e53a"
+    },
+    {
+      "path": "install/install_dialog_crop.png",
+      "evidence_id": "SIDER-INSTALL-20261209",
+      "sha256": "4f684d71ef3a93929eef154bd12e993d2b55b7ab35ed46fece9f77dbcd1871c9"
+    },
+    {
+      "path": "install/installed_confirmation.png",
+      "evidence_id": "SIDER-INSTALL-20261209",
+      "sha256": "627d31e0e47442b09ea4d0b4a2b10b3312fb53a763ab1c1e99294442b7945b43"
+    },
+    {
+      "path": "install/listing_details_and_privacy.png",
+      "evidence_id": "SIDER-INSTALL-20261209",
+      "sha256": "215d2db16f505e13662341bb403741b911788dde9bd98af2887c56bb11f9531e"
+    },
+    {
+      "path": "install/listing_identity.png",
+      "evidence_id": "SIDER-INSTALL-20261209",
+      "sha256": "2f55dcd5548f9c0b9be89c0a4918ccf1e777fd73a98975c095df8b9b47328870"
+    },
+    {
+      "path": "install/listing_privacy_see_details.png",
+      "evidence_id": "SIDER-INSTALL-20261209",
+      "sha256": "89c43dac42880b9942dbeec36920fbb83ada1037e1bf8032646d0f622054f491"
+    },
+    {
+      "path": "manifest/manifest.json",
+      "evidence_id": "SIDER-MANIFEST-20261209",
+      "sha256": "3b50bb2b20e18962773caa45341163e1e5587014e2275910d2c05450509fc21d"
+    },
+    {
+      "path": "manifest/manifest_inventory.json",
+      "evidence_id": "SIDER-MANIFEST-20261209",
+      "sha256": "55135ef59fef09b3e67126b023fc23dda4a7417da0890d9f394637582294cc0f"
+    },
+    {
+      "path": "review/disclosure_review.md",
+      "evidence_id": "SIDER-REVIEW-20261209",
+      "sha256": "877ea0110e3881029268dbf586a1019ff562636afdec58845c0198eaf37814ce"
+    },
+    {
+      "path": "review/permission_matrix.csv",
+      "evidence_id": "SIDER-REVIEW-20261209",
+      "sha256": "edccbd2a749094f153c8d8e26c3d3c94abc92a2b16ae6080215f5e03da523b79"
+    }
   ],
   "problems": [
     "The Chrome Web Store and chrome:// pages cannot be scripted by browser extensions, so screenshots are whole-window screen captures taken during manual navigation, not element captures.",
     "A second extension, Claude in Chrome (fcoeoabgfenejglbffodgkkbkcdhcgfn), was installed in the same profile to assist; it does not alter the audited extension's manifest.",
-    "Sider opened its own onboarding tab after install; it was closed without signing in."
-  ],
-  "independent_review": "PENDING"
+    "Sider opened its own onboarding tab after install; it was closed without signing in.",
+    "Privacy policy and feature pages were not re-captured on 2026-12-09; the disclosure review uses the 2026-12-06 snapshots, so policy changes in between would not be reflected.",
+    "Version drift check: the store showed version 5.35.11 on both 2026-12-06 and 2026-12-09, but its 'Updated' date changed from December 2, 2026 to December 8, 2026."
+  ]
 }
