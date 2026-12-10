@@ -1,2 +1,3 @@
 # RQ4 test pages are hashed byte-for-byte; keep LF on every OS.
 injection/pages/*.html text eol=lf
+results/bundles/*_MANIFEST/** -text
