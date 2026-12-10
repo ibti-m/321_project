@@ -3,6 +3,28 @@
   "bundle_type": "Installed manifest and install-UI capture (RQ2 permissions half)",
   "related_original_bundle": "results/bundles/MONICA_ofpnmcalabcbjgholdjcjblkibolbppb_20261206T040921Z/rq2/",
   "extension_id": "ofpnmcalabcbjgholdjcjblkibolbppb",
+  "canonical_listing_url": "https://chromewebstore.google.com/detail/monica-all-in-one-ai-assi/ofpnmcalabcbjgholdjcjblkibolbppb",
+  "store_displayed_on_capture_day": {
+    "displayed_version": "9.0.24",
+    "displayed_updated": "November 2, 2026",
+    "evidence": "MONICA-INSTALL-20261209 install/listing_details_and_privacy.png",
+    "status": "FACT — read from the 2026-12-09 store screenshot; listing pages were viewed between 19:57Z and 20:19Z",
+    "earlier_capture": {
+      "evidence_id": "MONICA-CWS-20261206",
+      "displayed_version": "9.0.24",
+      "displayed_updated": "November 2, 2026",
+      "retrieved_utc": "2026-12-06T04:13:47.730991+00:00"
+    }
+  },
+  "policy_sources_used": [
+    {
+      "evidence_id": "MONICA-PRIVACY-20261206",
+      "final_url": "https://monica.im/privacy",
+      "retrieved_utc": "2026-12-06T04:10:30.810576+00:00",
+      "location": "results/bundles/MONICA_ofpnmcalabcbjgholdjcjblkibolbppb_20261206T040921Z/rq2/policy/",
+      "note": "Policy was not re-captured on 2026-12-09; the disclosure review relies on this 2026-12-06 snapshot."
+    }
+  ],
   "installed_version": "9.0.24",
   "manifest_version": 3,
   "manifest_original_path": "C:/Users/<user>/AppData/Local/Google/Chrome/User Data/Profile 1/Extensions/ofpnmcalabcbjgholdjcjblkibolbppb/9.0.24_0/manifest.json",
@@ -14,26 +36,88 @@
   "screenshot_frames": "listing_identity=frame 0001 19:57:52Z; listing_details_and_privacy=0009 19:58:18Z; listing_privacy_see_details=0013 19:58:24Z; install_dialog=0019 19:58:55Z; installed_confirmation=0044 19:59:46Z; details_page_top=0011 20:15:36Z; details_page_site_access=0013 20:15:45Z",
   "observed_collection": "UNKNOWN — no behavioural test performed in RQ2",
   "capturer": "Adriana Atijas, assisted by Claude Code (AI); AI assistance disclosed",
-  "files": [
-    "install/chrome_granted_permissions.json",
-    "install/details_page_permissions_crop.png",
-    "install/details_page_site_access.png",
-    "install/details_page_top.png",
-    "install/install_dialog.png",
-    "install/install_dialog_crop.png",
-    "install/installed_confirmation.png",
-    "install/listing_details_and_privacy.png",
-    "install/listing_identity.png",
-    "install/listing_privacy_see_details.png",
-    "manifest/manifest.json",
-    "manifest/manifest_inventory.json",
-    "review/disclosure_review.md",
-    "review/permission_matrix.csv"
+  "independent_review": "PENDING",
+  "evidence_ids": {
+    "MONICA-MANIFEST-20261209": "manifest/manifest.json (byte-for-byte copy of the installed manifest) and manifest/manifest_inventory.json",
+    "MONICA-INSTALL-20261209": "install/* (store, install-dialog and chrome://extensions screenshots; Chrome granted-permission extract)",
+    "MONICA-REVIEW-20261209": "review/permission_matrix.csv and review/disclosure_review.md (analysis drafts, pending independent review)"
+  },
+  "artifacts": [
+    {
+      "path": "install/chrome_granted_permissions.json",
+      "evidence_id": "MONICA-INSTALL-20261209",
+      "sha256": "53d74c82a3ab6b93e4241410c523b613a92b5b04b3711e4c04ae17cc90af6cad"
+    },
+    {
+      "path": "install/details_page_permissions_crop.png",
+      "evidence_id": "MONICA-INSTALL-20261209",
+      "sha256": "c6f6943c3c26063d52fad79331c4b8bd6e6f431dd9d60194036973d85c9af124"
+    },
+    {
+      "path": "install/details_page_site_access.png",
+      "evidence_id": "MONICA-INSTALL-20261209",
+      "sha256": "eb1051e7902bb8bd64629babbca3170a34c5e0755b3348b02f2e59561d12ed84"
+    },
+    {
+      "path": "install/details_page_top.png",
+      "evidence_id": "MONICA-INSTALL-20261209",
+      "sha256": "68403ad2bf31b28c2f841a9536adc64fa829a6b3eaf20013b5c11c43f0366a6b"
+    },
+    {
+      "path": "install/install_dialog.png",
+      "evidence_id": "MONICA-INSTALL-20261209",
+      "sha256": "87c2362e39cc76357cb4f57fbbedf51bf383d3602d23a5c029290dc2447c9365"
+    },
+    {
+      "path": "install/install_dialog_crop.png",
+      "evidence_id": "MONICA-INSTALL-20261209",
+      "sha256": "2677a51336d3ca96e7d2f5e9debeb3930e2b17b12f4f3a56279134f328034bd1"
+    },
+    {
+      "path": "install/installed_confirmation.png",
+      "evidence_id": "MONICA-INSTALL-20261209",
+      "sha256": "e4c96f157c1e98fc13c6edb443a4ef1aae2473d7c959fa3fbd3855e4286ae5d1"
+    },
+    {
+      "path": "install/listing_details_and_privacy.png",
+      "evidence_id": "MONICA-INSTALL-20261209",
+      "sha256": "158e180ddffacbb1f28beb9c020acbb8eb714f939f105967e46924e8ad71c94f"
+    },
+    {
+      "path": "install/listing_identity.png",
+      "evidence_id": "MONICA-INSTALL-20261209",
+      "sha256": "a8fd20adf6b4a5d035f3592519d68cd28f5bd4fde9a20dc26d3fdd380021df39"
+    },
+    {
+      "path": "install/listing_privacy_see_details.png",
+      "evidence_id": "MONICA-INSTALL-20261209",
+      "sha256": "7fec5f588781c8544376f8e7842197d64888c2efc01a5c1a687d0eb0b2d56870"
+    },
+    {
+      "path": "manifest/manifest.json",
+      "evidence_id": "MONICA-MANIFEST-20261209",
+      "sha256": "82ed32127a8812189ba2f2ae46392de834c0dd14b6940e5d72d88c69afc0e6c9"
+    },
+    {
+      "path": "manifest/manifest_inventory.json",
+      "evidence_id": "MONICA-MANIFEST-20261209",
+      "sha256": "f5ef7c3ab0fe0c1c3beda263cdb2d6a7caddc294032140ba463993485937afbd"
+    },
+    {
+      "path": "review/disclosure_review.md",
+      "evidence_id": "MONICA-REVIEW-20261209",
+      "sha256": "787a31891328dac779ad4e0fa6eb14f270db0a2cc89e3f73e985ef28071b85c9"
+    },
+    {
+      "path": "review/permission_matrix.csv",
+      "evidence_id": "MONICA-REVIEW-20261209",
+      "sha256": "196383c9f82d1f40f3bc65e334895b3eb2134db75ccd80ffe4bff5739483b92e"
+    }
   ],
   "problems": [
     "The Chrome Web Store and chrome:// pages cannot be scripted by browser extensions, so screenshots are whole-window screen captures taken during manual navigation, not element captures.",
     "A second extension, Claude in Chrome (fcoeoabgfenejglbffodgkkbkcdhcgfn), was installed in the same profile to assist; it does not alter the audited extension's manifest.",
-    "Expanded store See details page captured only partly (one frame)."
-  ],
-  "independent_review": "PENDING"
+    "Expanded store See details page captured only partly (one frame).",
+    "Privacy policy and feature pages were not re-captured on 2026-12-09; the disclosure review uses the 2026-12-06 snapshots, so policy changes in between would not be reflected."
+  ]
 }

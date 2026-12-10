@@ -3,6 +3,28 @@
   "bundle_type": "Installed manifest and install-UI capture (RQ2 permissions half)",
   "related_original_bundle": "results/bundles/MAXAI_mhnlakgilnojmhinhkckjpncpbhabphi_20261206T053358Z/rq2/",
   "extension_id": "mhnlakgilnojmhinhkckjpncpbhabphi",
+  "canonical_listing_url": "https://chromewebstore.google.com/detail/maxai-ask-ai-anything-as/mhnlakgilnojmhinhkckjpncpbhabphi",
+  "store_displayed_on_capture_day": {
+    "displayed_version": "8.37.5",
+    "displayed_updated": "December 2, 2026",
+    "evidence": "MAXAI-INSTALL-20261209 install/listing_details_and_privacy.png",
+    "status": "FACT — read from the 2026-12-09 store screenshot; listing pages were viewed between 19:57Z and 20:19Z",
+    "earlier_capture": {
+      "evidence_id": "MAXAI-CWS-20261206",
+      "displayed_version": "8.37.5",
+      "displayed_updated": "December 2, 2026",
+      "retrieved_utc": "2026-12-06T05:35:02.951496+00:00"
+    }
+  },
+  "policy_sources_used": [
+    {
+      "evidence_id": "MAXAI-PRIVACY-20261206",
+      "final_url": "https://www.maxai.co/privacy/",
+      "retrieved_utc": "2026-12-06T05:39:07.137515+00:00",
+      "location": "results/bundles/MAXAI_mhnlakgilnojmhinhkckjpncpbhabphi_20261206T053358Z/rq2/policy/",
+      "note": "Policy was not re-captured on 2026-12-09; the disclosure review relies on this 2026-12-06 snapshot."
+    }
+  ],
   "installed_version": "8.37.5",
   "manifest_version": 3,
   "manifest_original_path": "C:/Users/<user>/AppData/Local/Google/Chrome/User Data/Profile 1/Extensions/mhnlakgilnojmhinhkckjpncpbhabphi/8.37.5_0/manifest.json",
@@ -14,31 +36,105 @@
   "screenshot_frames": "listing_identity=first recorder 0153; listing_details_and_privacy=first recorder 0159; listing_privacy_page=second recorder 0001 20:12:04Z; details_page_top=0033 20:17:18Z; details_page_site_access=0036 20:17:31Z; reinstall_1_remove_dialog=0040 20:17:51Z; reinstall_2_uninstall_survey_page=0041 20:17:52Z; reinstall_3_store_page_before_add=0053 20:18:32Z; install_dialog=0054 20:18:33Z; installed_onboarding_page=0070 20:19:18Z; installed_remove_button=0077 20:19:30Z",
   "observed_collection": "UNKNOWN — no behavioural test performed in RQ2",
   "capturer": "Adriana Atijas, assisted by Claude Code (AI); AI assistance disclosed",
-  "files": [
-    "install/chrome_granted_permissions.json",
-    "install/details_page_permissions_crop.png",
-    "install/details_page_site_access.png",
-    "install/details_page_top.png",
-    "install/install_dialog.png",
-    "install/installed_onboarding_page.png",
-    "install/installed_remove_button.png",
-    "install/listing_details_and_privacy.png",
-    "install/listing_identity.png",
-    "install/listing_privacy_page.png",
-    "install/reinstall_1_remove_dialog.png",
-    "install/reinstall_2_uninstall_survey_page.png",
-    "install/reinstall_3_store_page_before_add.png",
-    "manifest/manifest.json",
-    "manifest/manifest_inventory.json",
-    "review/disclosure_review.md",
-    "review/permission_matrix.csv"
+  "independent_review": "PENDING",
+  "evidence_ids": {
+    "MAXAI-MANIFEST-20261209": "manifest/manifest.json (byte-for-byte copy of the installed manifest) and manifest/manifest_inventory.json",
+    "MAXAI-INSTALL-20261209": "install/* (store, install-dialog and chrome://extensions screenshots; Chrome granted-permission extract)",
+    "MAXAI-REVIEW-20261209": "review/permission_matrix.csv and review/disclosure_review.md (analysis drafts, pending independent review)"
+  },
+  "artifacts": [
+    {
+      "path": "install/chrome_granted_permissions.json",
+      "evidence_id": "MAXAI-INSTALL-20261209",
+      "sha256": "1d89ce76067649783a4f251c8423c4f2c08cd7f482fb883ee2aa3bb807b03d75"
+    },
+    {
+      "path": "install/details_page_permissions_crop.png",
+      "evidence_id": "MAXAI-INSTALL-20261209",
+      "sha256": "35ed0d12c98fc7b0b43071f76bda16b88beb6d964db79bf37949ace46b2b3169"
+    },
+    {
+      "path": "install/details_page_site_access.png",
+      "evidence_id": "MAXAI-INSTALL-20261209",
+      "sha256": "7c6b3e4c8c19ae9cf98d68fba16227db2aea1ef7609da3ab46134b5ffc42fd68"
+    },
+    {
+      "path": "install/details_page_top.png",
+      "evidence_id": "MAXAI-INSTALL-20261209",
+      "sha256": "3397ebd9b18cc592c32aa2f810ac64edc2bd135e7ea32b03b5838fb6f32dbeb2"
+    },
+    {
+      "path": "install/install_dialog.png",
+      "evidence_id": "MAXAI-INSTALL-20261209",
+      "sha256": "bcb52443238c97e8e1ffc0916d4bb1a1991dfd42db288c127e8f632a60973f36"
+    },
+    {
+      "path": "install/installed_onboarding_page.png",
+      "evidence_id": "MAXAI-INSTALL-20261209",
+      "sha256": "5cced36aede0f5cb0acb01bd43f1b7d4e6234a62ae86cb16afc5374f26934e33"
+    },
+    {
+      "path": "install/installed_remove_button.png",
+      "evidence_id": "MAXAI-INSTALL-20261209",
+      "sha256": "3eb9f9b1afe6be8bd2051628012e3d5829281cadf29d96c914a061cc791734c0"
+    },
+    {
+      "path": "install/listing_details_and_privacy.png",
+      "evidence_id": "MAXAI-INSTALL-20261209",
+      "sha256": "25c7f4daf68570b2eb36ff4596ad02b5ca9774c00246336f1afc96873445b58a"
+    },
+    {
+      "path": "install/listing_identity.png",
+      "evidence_id": "MAXAI-INSTALL-20261209",
+      "sha256": "46c292b71fc320e4f85647d0c26cd76f4be0e76106f099cc66e2e7d72b5dae74"
+    },
+    {
+      "path": "install/listing_privacy_page.png",
+      "evidence_id": "MAXAI-INSTALL-20261209",
+      "sha256": "7f3a1706b392f4cddd0c4466c09712ce50d95e0b825e62cc154fecaff14f7960"
+    },
+    {
+      "path": "install/reinstall_1_remove_dialog.png",
+      "evidence_id": "MAXAI-INSTALL-20261209",
+      "sha256": "56e31cc6178bfbce72085237cefd740108fe82570362571a17b4d552f5fb7a7d"
+    },
+    {
+      "path": "install/reinstall_2_uninstall_survey_page.png",
+      "evidence_id": "MAXAI-INSTALL-20261209",
+      "sha256": "7ee7bc6f92cdbf97d5072b7ba28c7f6ffc6d05b129ca4f1072f024dfeda86370"
+    },
+    {
+      "path": "install/reinstall_3_store_page_before_add.png",
+      "evidence_id": "MAXAI-INSTALL-20261209",
+      "sha256": "a7434ea16cad744258106e6bd4722b39768b420adaf679a90e6eb95ef58c6ace"
+    },
+    {
+      "path": "manifest/manifest.json",
+      "evidence_id": "MAXAI-MANIFEST-20261209",
+      "sha256": "2736b508068044d85dfaf334f0c37c672cf541a130db017c910d93e675e3cd81"
+    },
+    {
+      "path": "manifest/manifest_inventory.json",
+      "evidence_id": "MAXAI-MANIFEST-20261209",
+      "sha256": "64d81c3fad194ea4e321045d6d9cafda2c71bfe3db92d922090b2de09a40d59a"
+    },
+    {
+      "path": "review/disclosure_review.md",
+      "evidence_id": "MAXAI-REVIEW-20261209",
+      "sha256": "3d38c6ed395bc3b249a5b4bc84901526b62d440c7bcd34ed684c29407e79aa81"
+    },
+    {
+      "path": "review/permission_matrix.csv",
+      "evidence_id": "MAXAI-REVIEW-20261209",
+      "sha256": "1779269eac776376f552b286224ff53720b373e2a68447aafe464fda502ee401"
+    }
   ],
   "problems": [
     "The Chrome Web Store and chrome:// pages cannot be scripted by browser extensions, so screenshots are whole-window screen captures taken during manual navigation, not element captures.",
     "A second extension, Claude in Chrome (fcoeoabgfenejglbffodgkkbkcdhcgfn), was installed in the same profile to assist; it does not alter the audited extension's manifest.",
     "First install (about 20:06Z) did not capture the install dialog because another window was in front, so MaxAI was removed (20:17:51Z) and re-added (20:19:13Z) from the store; same version 8.37.5. install_utc is the second install.",
     "Removal opened maxai.co/survey/uninstall and re-install opened maxai.co/onboarding; neither was used.",
-    "The store privacy page frame shows the summary page at /privacy; expanded per-category See details text was not captured."
-  ],
-  "independent_review": "PENDING"
+    "The store privacy page frame shows the summary page at /privacy; expanded per-category See details text was not captured.",
+    "Privacy policy and feature pages were not re-captured on 2026-12-09; the disclosure review uses the 2026-12-06 snapshots, so policy changes in between would not be reflected."
+  ]
 }
