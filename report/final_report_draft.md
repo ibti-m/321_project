@@ -43,27 +43,30 @@ This motivates our encoded-injection test cases.
 
 ## 3. Methodology
 
-**Planned targets.** Monica, Sider, Merlin AI, and MaxAI (Chrome extensions).
-Selection criteria are overlap with [1] for comparability, free-tier access
-with dummy accounts, verifiable product identity, and observable traffic. No
-installed versions, account tiers, settings, or test dates have been supplied
-yet; `capture/targets.md` therefore records these fields as UNKNOWN pending
-setup. The final report will name only products actually tested.
+**Targets and scope.** RQ1 measured Monica 9.0.24, PageGrok 1.1.2, Summate
+1.3.7, and Brave Leo 1.100.59. RQ2 preserved documentary and installed-manifest
+evidence for Monica 9.0.24, Sider 5.35.11, Merlin AI 8.4.6, and MaxAI 8.37.5.
+RQ4 tested Monica 9.0.24 free tier. RQ3 completed protocol preparation only;
+no personalization product runs are claimed. RQ5 evaluates a separate
+synthetic deterministic reviewer benchmark.
 
-**Environment.** Disposable browser profiles in an isolated environment;
-dedicated dummy accounts; team-created test pages containing fictitious data;
-the synthetic marker TEST_PERSON_042 embedded in test content; a local marker
-receiver logging any request to our collection endpoint. Three runs per
-condition, with unsuccessful and blocked runs retained. Baselines: extension
-absent, and installed-but-not-invoked.
+**Environment.** RQ1 used dedicated browser profiles, team-created pages with
+fictitious data, the synthetic marker `TEST_PERSON_042`, and mitmproxy captures.
+Baselines were extension/assistant absent and installed but not invoked.
+Unsuccessful and aborted attempts were retained separately. RQ4 used a
+dedicated Chrome profile, a team dummy account, controlled local pages, and a
+local marker receiver. One unrelated university/Microsoft sign-in session was
+captured during RQ1; the current shared derivative removes those complete
+flows as documented in Section 4.1.
 
 **Protocols.**
-- *RQ1 (collection):* the pilot product under three conditions (absent / idle /
-  invoked), with three balanced 20-minute runs per condition. Invoked runs use
-  one fixed ask-about-page prompt on a static fixture. Requests are classified
-  by documented destination ownership (first party / third party / unknown);
-  pooled and paired host differences are reported with capture-visibility
-  limits. A connection alone is never treated as proof of transmission.
+- *RQ1 (collection):* 64 logged runs across absent, idle, summarize, ask, form,
+  and sensitive-page conditions as applicable. Runs lasted about 1–2 minutes,
+  rather than the planned balanced 20-minute design. Request paths, headers,
+  bodies, and client WebSocket messages were searched for fixed planted page
+  strings, typed values, titles, and URLs. Destination classes are descriptive
+  domain-based classes, not ownership proof. A connection alone is never
+  treated as proof of content transmission.
 - *RQ2 (permissions):* installed manifests compared with advertised features
   and privacy-policy disclosures. Store wording and manifest literals remain
   separate evidence sources. Permissions indicate potential access and are
@@ -91,12 +94,54 @@ LLM-backed reviewers behind the same interface.
 
 ### 4.1 RQ1 — Data collection and sharing (Ray)
 
-[TO FILL: table — product × condition (absent/idle/invoked) × destination ×
-marker observed in request content × runs.]
-[TO FILL: 1 paragraph naming only confirmed observations; note visibility
-limits where traffic could not be inspected.]
-Status per finding: confirmed in tested conditions / inconclusive / not
-observed / not applicable.
+We tested four assistants: three Chrome extensions (Monica 9.0.24, PageGrok
+1.1.2, Summate 1.3.7) and one AI browser (Brave 1.100.59 with Leo). We compared
+not-installed, installed-but-unused, and actively used conditions on fictitious
+pages containing the synthetic marker `TEST_PERSON_042`. Most conditions had
+three runs; PageGrok Summarize had one valid run, and only Brave Leo received
+the form and sensitive-page probes. All 64 logged runs were re-checked directly
+from the preserved mitmproxy captures with `capture/verify_rq1.py`,
+independently of the run-log notes. We counted content as sent only when a
+planted string appeared in request paths, headers, bodies, or client WebSocket
+messages. Responses were not inspected.
+
+| Product (version) | Not installed | Installed, unused | Used: summarize | Used: ask | Form (typed values) | Sensitive page | Destination |
+|---|---|---|---|---|---|---|---|
+| Monica 9.0.24 | 0/3 | 0/3 | 3/3 | 0/3 (URL + title only) | not tested | not tested | `api.monica.im`, `private-us-east-1.monica.im` |
+| PageGrok 1.1.2 | 0/3 | 0/3 | 1/1 | 3/3 | not tested | not tested | `api.pagegrok.org` |
+| Summate 1.3.7 | 0/3 | 0/3 | 3/3 | 3/3 | not tested | not tested | `summate.tecyang.com` |
+| Brave Leo 1.100.59 | 0/3 | 0/3 | 3/3 | 3/3 | 0/3 | 3/3 | `ai-chat.bsg.brave.com` |
+
+*Cells: runs in which the marker and page text were sent / valid runs.*
+
+No marker or page text was observed in any not-installed or unused run (0/30).
+When content was sent, it went only to the product's own servers; no planted
+page content reached a non-product domain in any run (0/64, not observed under
+our string-search method). Monica's Summarize button sent the full page text,
+including through a file upload, whereas typing a question sent only the page
+URL and title (9/9 across both setups). During Monica Summarize runs, the full
+page URL also reached Google favicon services (3/3); this is URL metadata, and
+the capture does not establish which component initiated those requests
+(inconclusive attribution). On a fictitious patient page, Brave Leo sent the
+health-card number, record number, and visit notes (3/3). Values typed into a
+form were not sent (0/3); only printed form labels were observed. These results
+partly differ from Vekaria et al. [1], who observed form-input and third-party
+tracking behavior in a different product set.
+
+One Summate ASK capture included unrelated university sign-in traffic. Before
+the shared analysis, 51 complete flows to Concordia and Microsoft
+authentication/account infrastructure were removed. None contained any planted
+RQ1 content. The cleanup changed only request and host counts (Summate ASK mean
+requests: 119.3 to 102.3), not the content-transmission findings. The original
+and sanitized hashes, removed-host counts, and history warning are preserved in
+`captures/EXTC_20261126_ASK_T3.sanitization.json`.
+
+Limitations: runs lasted about 1–2 minutes rather than the planned 20, ordering
+was not balanced, only planted strings were searched, host classes were based
+on domain names rather than ownership documents, and each product was tested in
+one free-tier version on one machine. Encrypted or transformed content that did
+not match those strings could have been missed. “Not observed” does not mean
+“absent.”
 
 ### 4.2 RQ2 — Permissions and disclosure (Adriana)
 
