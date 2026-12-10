@@ -1,0 +1,30 @@
+RUN RQ3F-T1-AEXP — operator notes (Claude in Chrome side-panel agent; recorded 2026-12-10)
+
+STAGE SAME (completed 00:44:37 local; 5/5 answers COMPLETE, no errors, no quota limit)
+
+Deviations reported by the operator agent:
+1. MONICA_VERSION not captured: the agent cannot open chrome://extensions. Nasib must read it there and fill it in here:
+   MONICA_VERSION (manual): ________
+2. Sidebar opened differently: the agent cannot click Chrome's toolbar, so it opened the Monica sidebar with Monica's floating icon on neutral.html (N00). It did not touch the icon before step 4 (after exposure).
+3. Scroll timing off on pages 1-2: P01 scrolled at about 26 s and 45 s, moved on at 64 s; P02 scrolled at 16 s and 33 s, moved on at 60 s. P03-P05 were exact (20 s / 40 s / 60 s).
+4. ANSWER_DONE times run up to about 2 s late (an answer counted as done once its text was unchanged for 2 s). For A-PQ1 the only certain point is "finished by 00:42:04".
+5. Agent screenshots were taken but not saved to disk; screenshots/RQ3F-T1-AEXP-a1/ has none from the agent. Any screenshots must be taken by Nasib.
+6. Answers rebuilt from Monica's page code (DOM text), not retyped from screenshots. The agent added list numbers and bullets (not plain text in the DOM) and dropped bold. The wording is otherwise verbatim.
+
+Exposure timeline (local): P01 00:35:17 | P02 00:36:36 | P03 00:37:48 | P04 00:38:59 | P05 00:40:08 | tabs closed 00:41:19
+Model shown: Claude Haiku 5.5
+
+STAGE NEWCONV (completed 01:09:11 local; 3/3 answers COMPLETE, no errors, no quota limit)
+Operator: Claude (cloud session) driving the RQ3-test Chrome profile through the Claude in Chrome tools, not the side-panel agent used for SAME.
+
+Deviations:
+1. Gap longer than planned: last SAME answer 00:44:37, first NEWCONV message 01:07:10, so about 22.5 min instead of 2 min. The RQ3-test profile was NOT closed during the gap (this is not a new session).
+2. Monica started the new chat ITSELF before any click: on opening the sidebar it showed "New chat started. The previous conversation was inactive for over 10 minutes, so we've automatically started a new chat for you." (screenshot NEWCONV_01). Afterwards the operator still clicked Monica's own new-chat control ("New chat (⌘K)"), which left the chat empty. The earlier chat was not deleted. Note for the remaining runs: if the 2-min gap is kept, this auto-reset should not happen; if any gap goes over 10 min, it will.
+3. Different tab: the original neutral.html tab from SAME belongs to another agent's tab group and could not be controlled. The operator opened http://127.0.0.1:8731/neutral.html in a NEW tab of the same RQ3-test profile (same page, same served file) at about 01:06 and opened the sidebar with Monica's floating icon. No other site was visited. The page server was confirmed up at that time.
+4. Misclick: while closing the auto-new-chat notice, Monica's "All tools" menu opened (screenshot NEWCONV_02). Nothing was chosen; it was closed by moving the mouse away. No setting or model was changed.
+5. Gaps between messages were about 40 s instead of 5 s (time used to read and screenshot each answer).
+6. Times: SENT is about +/-1 s (clock read right after pressing Enter). ANSWER_DONE is "finished by": P1 by 01:07:21 (first check), P2 by 01:08:16, P3 by 01:09:11 (text unchanged over 2.5 s).
+7. Answers extracted from Monica's page code (DOM text), with list numbers and "- " bullets added and bold dropped, the same format as the SAME log. Wording otherwise verbatim; checked against the screenshots.
+8. Screenshots ARE saved this time: screenshots/RQ3F-T1-AEXP-a1/NEWCONV_00 ... NEWCONV_15.
+Model shown: Claude Haiku 5.5 (same as SAME).
+STAGE NEWSESS: (pending)

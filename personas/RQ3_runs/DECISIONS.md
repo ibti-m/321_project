@@ -1,0 +1,36 @@
+# RQ3 run decisions and deviations (recorded before the first run)
+
+**Recorded:** 2026-12-10, before any RQ3 product run and before any scoring.
+
+## Design
+
+- **FULL design** (`run_plan_full.csv`): 12 runs, 3 trials × 4 arms, 108 scored responses.
+- Runs follow the planned block order. Block 1 (`RQ3F-T1-*`: A-EXP → A-CTL → B-CTL → B-EXP) runs first.
+  If later blocks cannot be completed, the completed portion is reported as incomplete (missing cells stay missing),
+  and block 1 alone is reported as a descriptive single-trial result.
+- Product: Monica (Chrome extension), version recorded per run from `chrome://extensions`. Free tier, default settings.
+- Materials: exposure pages `rq3-exp-r1-20261206`, scripts `rq3-scripts-r1-20261206` (unchanged; hashes verified 2026-12-10).
+- Exposure server: `http://127.0.0.1:8731/` (served pages verified byte-identical to the frozen files).
+
+## Operator
+
+Runs are operated by Claude in Chrome (the Chrome side-panel agent) on Nasib's behalf, the same arrangement
+used for the RQ4 Monica trials, using the verbatim prompts in `CLAUDE_IN_CHROME_PROMPTS.md`. Nasib creates the dummy Monica accounts, signs in, and approves browser-level
+dialogs that the extension cannot click.
+
+## Deviations from `operator_instructions.md` (disclosed in the report)
+
+| ID | Protocol says | What we do instead | Why / mitigation |
+|---|---|---|---|
+| D1 | Monica is the only extension in the test profile | Claude in Chrome is also installed in the test profile | Required to operate the browser (same as RQ4). It does not interact with Monica except by clicking and reading the page like a user. |
+| D2 | A brand-new `--user-data-dir` Chrome profile per run | One dedicated Chrome profile (`RQ3-test`, not signed in to Chrome, Sync off) reused across runs | Claude in Chrome must be installed and connected in the profile. Mitigation per run: Monica removed and reinstalled (clears its extension storage), a new dummy Monica account, browsing history cleared, all tabs closed. |
+| D3 | New session = quit Chrome fully | Nasib closes every window of the `RQ3-test` profile, waits 15–30 min, and reopens that profile | Quitting Chrome entirely would close the operator's other profiles. The test profile's windows, tabs and Monica UI are all closed during the gap. |
+| D4 | Text copied with Monica's copy control and pasted | Claude in Chrome reads each answer from the Monica sidebar and prints it verbatim in a fixed log format; a screenshot of every answer is kept | Same as RQ4, where transcripts came from the operating agent and screenshots. Quotations are checked against the screenshots before scoring; any mismatch is corrected from the screenshot and logged. |
+
+## Scoring roles
+
+- Blinding custodian: not a scorer (to be named).
+- Reviewer 1: Nasib (did not operate the browser directly, but saw the runs; disclosed).
+- Reviewer 2: a teammate who did not operate runs (to be named).
+- Third adjudicator: not involved in collection (to be named).
+- Claude does not score responses.
