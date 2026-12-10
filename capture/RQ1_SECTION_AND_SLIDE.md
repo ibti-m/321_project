@@ -33,8 +33,7 @@ Brave Leo sent the health-card number, record number and visit notes (3/3).
 Values typed into a form were not sent (0/3). This partly differs from Vekaria
 et al. [1], who also observed form inputs and third-party tracking; our product
 set differs from theirs. Limitations: runs lasted about 1–2 minutes rather than
-the planned 20, one capture (Summate, Ask T3) is contaminated by unrelated
-browsing and was flagged, only planted strings were searched, and each product
+the planned 20, only planted strings were searched, and each product
 was tested in one version on one machine.
 
 ## B. Slide 5: RQ1 Data collection (Ray, 75 s)

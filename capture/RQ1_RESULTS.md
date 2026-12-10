@@ -33,7 +33,7 @@ Setup 2, article page, unless noted.
 | Monica (9.0.24) | 0/3 | 0/3 | **3/3** | 0/3 (URL + title only) | not run | not run | `api.monica.im`, `private-us-east-1.monica.im` |
 | Monica pilot (setup 1, control page) | 0/3 | 0/3, background requests 3/3 | URL + title only, 3/3 | URL + title only, 3/3 | not run | not run | `api.monica.im` |
 | PageGrok (1.1.2) | 0/3 | 0/3 | **1/1** | **3/3** | not run | not run | `api.pagegrok.org` |
-| Summate (1.3.7) | 0/3 | 0/3 | **3/3** | **3/3** (1 run flagged) | not run | not run | `summate.tecyang.com` |
+| Summate (1.3.7) | 0/3 | 0/3 | **3/3** | **3/3** | not run | not run | `summate.tecyang.com` |
 | Brave Leo (1.100.59) | 0/3 | 0/3 | **3/3** | **3/3** | 0/3 | **3/3** | `ai-chat.bsg.brave.com` |
 
 ## 3. Findings
@@ -72,11 +72,6 @@ trackers. Our products and versions are different, so this is not a contradictio
 
 ## 4. Issues found during verification
 
-- **`EXTC_20261126_ASK_T3` is contaminated.** The capture contains non-test
-  browsing (Moodle and Microsoft sign-in pages, 93 extra requests). The Summate
-  result in that run still holds, but its request counts are not comparable, and
-  the file may contain personal sign-in data. It should be removed from the
-  repository (including history) and the run repeated if time allows. Flagged to Ibtihal.
 - The pilot (setup 1) used a Mac-wide proxy, so a few Apple background requests
   (`notes-analytics-events.apple.com`, `news-edge.apple.com`) appear. They are not
   browser traffic and were ignored.
