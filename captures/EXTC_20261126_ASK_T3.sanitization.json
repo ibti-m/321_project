@@ -1,0 +1,35 @@
+{
+  "run_id": "EXTC_20261126_ASK_T3",
+  "source_git_commit": "02fb1de",
+  "source_sha256": "330edc13363b46f98a5399a06d3055bab713c91d3335310de79167a4a45b2beb",
+  "sanitized_sha256": "8f13a901907cbaa20ac371ff6cd30fa69948c1cd9d0ea35d0c38c34e44ef13ab",
+  "original_flow_count": 291,
+  "retained_flow_count": 240,
+  "removed_flow_count": 51,
+  "removed_flows_by_host": {
+    "aadcdn.msftauth.net": 11,
+    "adsys2.concordia.ca": 1,
+    "browser.events.data.microsoft.com": 4,
+    "fas.concordia.ca": 5,
+    "login.live.com": 1,
+    "login.microsoft.com": 1,
+    "login.microsoftonline.com": 4,
+    "moodle.concordia.ca": 24
+  },
+  "removed_domain_suffixes": [
+    "concordia.ca",
+    "microsoft.com",
+    "microsoftonline.com",
+    "live.com",
+    "live.net",
+    "msauth.net",
+    "msftauth.net"
+  ],
+  "rq1_content_categories_in_removed_flows": {},
+  "method": "Removed complete HTTP flows whose request host was Concordia or Microsoft authentication/account infrastructure. Retained flows were copied byte-for-byte with their original tnetstring framing.",
+  "reason": "The capture included unrelated Moodle and Microsoft sign-in traffic, including session cookies and account-identifying login requests.",
+  "rq1_impact": "Request-count and host-count metrics were regenerated. Product-content findings were independently rechecked after sanitization.",
+  "history_warning": "The original capture remains in earlier Git commits until history is purged by the repository owner. This commit removes it only from the current tree.",
+  "account_action_required": "The account owner must confirm that this was a dedicated test account, sign out active sessions, and change the password if it was real or reused.",
+  "secrets_in_record": false
+}
