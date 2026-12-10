@@ -10,3 +10,12 @@ captures/*.flows -text
 # Preserve Adriana’s installed-manifest bundles byte-for-byte.
 # Keep this rule last so it also covers .txt files inside these bundles.
 results/bundles/*_MANIFEST/** -text
+
+# Keep RQ3 prep-package hashes (MANIFEST.sha256, page and script hashes) stable on every OS.
+personas/RQ3_prep_package/** text eol=lf
+# RQ3 run transcripts are hashed byte-for-byte.
+personas/RQ3_runs/** text eol=lf
+# Screenshots are binary: never convert line endings (keep after the text rules).
+*.jpg binary
+*.jpeg binary
+*.png binary
