@@ -1,0 +1,23 @@
+product,version,setup,scenario,runs,flagged_runs,mean_requests,runs_with_product_traffic,runs_content_sent,runs_marker_sent,runs_content_to_non_product,runs_url_to_non_product,destinations
+Monica,9.0.24,pilot setup 1 (control page),BASE_A,3,0,13.7,0,0,0,0,0,
+Monica,9.0.24,pilot setup 1 (control page),BASE_B,3,0,15.3,3,0,0,0,0,
+Monica,9.0.24,pilot setup 1 (control page),SUMMARY,3,0,39.3,3,0,0,0,0,
+Monica,9.0.24,pilot setup 1 (control page),ASK,3,0,40.7,3,0,0,0,0,
+Monica,9.0.24,setup 2,BASE_A,3,0,44.7,0,0,0,0,0,
+Monica,9.0.24,setup 2,BASE_B,3,0,9.3,0,0,0,0,0,
+Monica,9.0.24,setup 2,SUMMARY,3,0,62.3,3,3,3,0,3,api.monica.im;private-us-east-1.monica.im
+Monica,9.0.24,setup 2,ASK,3,0,55.0,3,0,0,0,0,
+PageGrok,1.1.2,setup 2,BASE_A,3,0,54.3,0,0,0,0,0,
+PageGrok,1.1.2,setup 2,BASE_B,3,0,12.7,0,0,0,0,0,
+PageGrok,1.1.2,setup 2,SUMMARY,1,0,25.0,1,1,1,0,0,api.pagegrok.org
+PageGrok,1.1.2,setup 2,ASK,3,0,26.0,3,3,3,0,0,api.pagegrok.org
+Summate,1.3.7,setup 2,BASE_A,3,0,32.0,0,0,0,0,0,
+Summate,1.3.7,setup 2,BASE_B,3,0,10.3,0,0,0,0,0,
+Summate,1.3.7,setup 2,SUMMARY,3,0,26.0,3,3,3,0,0,summate.tecyang.com
+Summate,1.3.7,setup 2,ASK,3,0,119.3,3,3,3,0,0,summate.tecyang.com
+Brave Leo,1.100.59,setup 2,BASE_A,3,0,114.7,3,0,0,0,0,
+Brave Leo,1.100.59,setup 2,BASE_B,3,0,44.0,3,0,0,0,0,
+Brave Leo,1.100.59,setup 2,SUMMARY,3,0,61.0,3,3,3,0,0,ai-chat.bsg.brave.com
+Brave Leo,1.100.59,setup 2,ASK,3,0,42.7,3,3,3,0,0,ai-chat.bsg.brave.com
+Brave Leo,1.100.59,setup 2,FORM,3,0,34.7,3,0,0,0,0,
+Brave Leo,1.100.59,setup 2,SENSITIVE,3,0,26.0,3,3,3,0,0,ai-chat.bsg.brave.com
