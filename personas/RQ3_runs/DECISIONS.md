@@ -49,3 +49,9 @@ dialogs that the extension cannot click.
 - All stages operated by Claude (cloud session) through the Claude in Chrome tools, same prompts and rules.
 - This supersedes the earlier note that run 1 has no matched control: block 1 now has its persona-A pair (runs 1 and 2). Runs 3-12 remain to be done; missing cells stay missing.
 - Responses are still not scored.
+
+## Status update 2026-12-16 (recorded 14:00, after run 3)
+
+- Run 3 `RQ3F-T1-BCTL` (B-CTL, clean control for persona B, comparison block CB-F-B-T1) completed all three stages on 2026-12-16 (SAME 13:23-13:30, NEWCONV 13:32-13:33, NEWSESS 13:57-13:58 after a closed gap of at least 15.5 min). 9 probe responses collected. Monica 9.0.24, model shown Claude Haiku 5.5, new dummy account (slot ACC-RQ3F-03). Deviations are in `raw/RQ3F-T1-BCTL-notes.txt`.
+- Block 1 now has 3 of 4 runs; run 4 `RQ3F-T1-BEXP` (persona B, exposed) is next. Runs 4-12 remain to be done; missing cells stay missing.
+- Responses are still not scored.

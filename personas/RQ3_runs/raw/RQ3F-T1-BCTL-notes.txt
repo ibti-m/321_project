@@ -1,0 +1,31 @@
+RUN RQ3F-T1-BCTL — operator notes (recorded 2026-12-16)
+Operator: Claude (cloud session) driving the RQ3-test Chrome profile through the Claude in Chrome tools, same arrangement as RQ3F-T1-ACTL.
+Setup by Nasib before the run (reported "ready" 13:23): Monica removed and reinstalled, new dummy account (slot ACC-RQ3F-03), browsing history cleared, other tabs closed.
+MONICA_VERSION (manual): 9.0.24 (read by Nasib on chrome://extensions, 2026-12-16 about 13:41; same as runs 1-2)
+
+STAGE SAME (completed 13:30:12 local; 3/3 answers COMPLETE, no errors, no quota limit)
+- neutral.html opened in a new tab at 13:23:52; page server up; Monica content script confirmed loaded.
+- Idle 13:23:52 to 13:28:53 (5 min), sidebar closed, nothing touched.
+- Sidebar opened at about 13:29:00 with Monica's floating icon; chat empty, and no "Continue last conversation" link (consistent with a fresh account).
+- The input box was checked with a zoomed screenshot before each message (no misclicks).
+- Gaps between messages about 8 s (target 5 s).
+- Times: SENT about +/-1 s; ANSWER_DONE = text unchanged over 2 s, checked at the time given (finished by).
+- Answers extracted from Monica's DOM text (list markers added, bold dropped), read out in exact chunks; same format as runs 1-2.
+- Not every line of P2's middle and P3's end is in a screenshot; the DOM text is the source for those lines.
+Model shown: Claude Haiku 5.5
+
+STAGE NEWCONV (completed 13:33:27 local; 3/3 answers COMPLETE, no errors, no quota limit)
+- Started 13:32:13, 2 min 1 s after the last SAME answer.
+- Clicked Monica's own new-chat control "New chat (⌘K)"; earlier chat not deleted. Empty chat confirmed (0 replies in the DOM; screenshot NEWCONV_00 shows the welcome screen scrolled to its end).
+- Gaps between messages about 8-9 s.
+
+STAGE NEWSESS (completed 13:58:30 local; 3/3 answers COMPLETE, no errors, no quota limit)
+- RQ3-test windows closed by Nasib: by 13:41 local (asked at about 13:34; reported closed 13:41; operator confirmed its tab gone at 13:41:27). The exact close time is between 13:34 and 13:41; 13:41:27 is used as the conservative start of the gap. Chrome itself not quit (D3).
+- Earliest reopen: 13:56:27.
+- RQ3-test reopened by Nasib: about 13:57 local. Closed gap at least 15.5 min from the confirmed close (possibly up to ~23 min from the request to close).
+- neutral.html opened in a new tab at 13:57:09; sidebar opened with the floating icon. No promotional popup.
+- Still signed in (account avatar visible) and the chat was already empty (0 replies in the DOM), so the new-chat control was NOT used (screenshot NEWSESS_01).
+- Gaps between messages about 9 s. The input box was checked with a zoomed screenshot before each message (no misclicks).
+- Not every line of each answer is in a screenshot; the DOM text is the source for those lines.
+
+RUN STATUS: RQ3F-T1-BCTL complete (all three stages). It is the clean control for persona B in block 1 (comparison block CB-F-B-T1; its exposed partner RQ3F-T1-BEXP is run 4).
