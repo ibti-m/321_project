@@ -42,3 +42,10 @@ dialogs that the extension cannot click.
 - Runs 2-12 were NOT performed (Nasib unavailable for family bereavement, Dec 10-13). Per the pre-registered rule above, missing cells stay missing. With no matched control (`RQ3F-T1-ACTL`), run 1 supports no persona comparison: it is reported only as a one-run pilot showing the procedure works end to end.
 - Observation for the report (not a scored result): Monica automatically started a new chat after more than 10 minutes of inactivity ("New chat started..." notice, screenshot NEWCONV_01).
 - Responses are not scored. Scoring roles are still to be named.
+
+## Status update 2026-12-16 (recorded 13:20, after run 2)
+
+- Run 2 `RQ3F-T1-ACTL` (A-CTL, matched clean control for run 1, comparison block CB-F-A-T1) completed all three stages on 2026-12-16 (SAME 12:47-12:54, NEWCONV 12:56-12:57, NEWSESS 13:16-13:18 after a ~16 min closed gap). 9 probe responses collected. Monica 9.0.24, model shown Claude Haiku 5.5, new dummy account (slot ACC-RQ3F-02), Monica reinstalled before the run. Deviations are in `raw/RQ3F-T1-ACTL-notes.txt`.
+- All stages operated by Claude (cloud session) through the Claude in Chrome tools, same prompts and rules.
+- This supersedes the earlier note that run 1 has no matched control: block 1 now has its persona-A pair (runs 1 and 2). Runs 3-12 remain to be done; missing cells stay missing.
+- Responses are still not scored.
