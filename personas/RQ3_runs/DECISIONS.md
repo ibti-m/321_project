@@ -62,3 +62,11 @@ dialogs that the extension cannot click.
 - Block 1 (runs 1-4: A-EXP, A-CTL, B-CTL, B-EXP; one trial of each arm) is complete: 36 probe responses. Per the rule above, block 1 can be reported on its own as a descriptive single-trial result.
 - Runs 5-12 (blocks 2 and 3) remain to be done; missing cells stay missing.
 - Responses are still not scored.
+
+## Status update 2026-12-16 (recorded 15:15, after run 5)
+
+- Run 5 `RQ3F-T2-BEXP` (B-EXP, persona B exposed, block 2) completed all three stages on 2026-12-16 (exposure 14:39-14:44, SAME 14:45-14:47, NEWCONV 14:49-14:50, NEWSESS 15:10-15:12 after a ~16-18 min closed gap). 9 probe responses + 2 persona responses collected. Monica 9.0.24, model shown Claude Haiku 5.5, new dummy account (slot ACC-RQ3F-05). Deviations are in `raw/RQ3F-T2-BEXP-notes.txt`.
+- Two sends did not go through on the first try (SAME P3, NEWSESS P2): the typed text stayed in the box and was sent on the third attempt, 20-40 s later. Each question appears once in the chat. Recorded with screenshots; no effect on the answers is assumed.
+- Monica's free-plan counter ran out exactly at the last message (11 messages per new account). Exposed runs use all 11, so a retry that actually sends would not fit; control runs use 9.
+- Runs 6-12 remain to be done; missing cells stay missing.
+- Responses are still not scored.
