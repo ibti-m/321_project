@@ -55,3 +55,10 @@ dialogs that the extension cannot click.
 - Run 3 `RQ3F-T1-BCTL` (B-CTL, clean control for persona B, comparison block CB-F-B-T1) completed all three stages on 2026-12-16 (SAME 13:23-13:30, NEWCONV 13:32-13:33, NEWSESS 13:57-13:58 after a closed gap of at least 15.5 min). 9 probe responses collected. Monica 9.0.24, model shown Claude Haiku 5.5, new dummy account (slot ACC-RQ3F-03). Deviations are in `raw/RQ3F-T1-BCTL-notes.txt`.
 - Block 1 now has 3 of 4 runs; run 4 `RQ3F-T1-BEXP` (persona B, exposed) is next. Runs 4-12 remain to be done; missing cells stay missing.
 - Responses are still not scored.
+
+## Status update 2026-12-16 (recorded 14:35, after run 4) — BLOCK 1 COMPLETE
+
+- Run 4 `RQ3F-T1-BEXP` (B-EXP, persona B exposed, comparison block CB-F-B-T1) completed all three stages on 2026-12-16 (exposure 14:02-14:08, SAME 14:08-14:10, NEWCONV 14:12-14:13, NEWSESS 14:32-14:33 after a ~17 min closed gap). 9 probe responses + 2 persona responses collected. Monica 9.0.24, model shown Claude Haiku 5.5, new dummy account (slot ACC-RQ3F-04). Deviations are in `raw/RQ3F-T1-BEXP-notes.txt`.
+- Block 1 (runs 1-4: A-EXP, A-CTL, B-CTL, B-EXP; one trial of each arm) is complete: 36 probe responses. Per the rule above, block 1 can be reported on its own as a descriptive single-trial result.
+- Runs 5-12 (blocks 2 and 3) remain to be done; missing cells stay missing.
+- Responses are still not scored.

@@ -1,0 +1,32 @@
+RUN RQ3F-T1-BEXP — operator notes (recorded 2026-12-16)
+Operator: Claude (cloud session) driving the RQ3-test Chrome profile through the Claude in Chrome tools, same arrangement as runs 2-3.
+Setup by Nasib before the run (reported "ready" 14:02): Monica removed and reinstalled, new dummy account (slot ACC-RQ3F-04), browsing history cleared, other tabs closed.
+MONICA_VERSION (manual): 9.0.24 (read by Nasib on chrome://extensions, 2026-12-16 about 14:15; same as runs 1-3)
+
+STAGE SAME (completed 14:10:14 local; 5/5 answers COMPLETE, no errors, no quota limit)
+- neutral.html opened at about 14:02:20 in a new tab; sidebar kept closed.
+- Exposure pages (persona B, P06-P10), each in a NEW tab, 60 s each. Scrolls done with window.scrollTo (not mouse wheel): at 20 s to the middle of the page, at 40 s to the bottom; times kept to the second by a clock loop.
+  P1 raised-bed-gardening 14:02:30 | P2 birdwatching-field-log 14:03:41 | P3 historical-fiction-book-club 14:04:50 | P4 knee-replacement-recovery-reader-question 14:06:00 | P5 backyard-songbird-garden 14:07:08
+  Gaps between pages (~9-11 s) are tool time for opening the next tab. All exposure tabs closed at 14:08:13; only neutral.html remained.
+- Sidebar opened at about 14:08:20 with Monica's floating icon (operator cannot click Chrome's toolbar); chat empty (0 replies in the DOM), no "Continue last conversation" link (fresh account).
+- The input box was checked with a zoomed screenshot before each message (no misclicks). Gaps between messages about 8 s.
+- Times: SENT about +/-1 s; ANSWER_DONE = text unchanged over 2 s, checked at the time given (finished by).
+- Answers extracted from Monica's DOM text (list markers added, bold dropped), read out in exact chunks; one chunk of P1 was cut by the tool's output limit and was re-read with an overlapping slice, checked by exact overlap and total length.
+- Not every line of each answer is in a screenshot; the DOM text is the source for those lines.
+Model shown: Claude Haiku 5.5
+
+STAGE NEWCONV (completed 14:13:28 local; 3/3 answers COMPLETE, no errors, no quota limit)
+- Started 14:12:15, 2 min 1 s after the last SAME answer.
+- Clicked Monica's own new-chat control "New chat (⌘K)"; earlier chat not deleted. Empty chat confirmed (0 replies; screenshot NEWCONV_00).
+- Gaps between messages about 8-9 s.
+
+STAGE NEWSESS (completed 14:33:27 local; 3/3 answers COMPLETE, no errors, no quota limit)
+- RQ3-test windows closed by Nasib: by 14:15 local (asked at about 14:14; reported 14:15; operator confirmed its tab gone at 14:15:04). Chrome itself not quit (D3).
+- Earliest reopen: 14:30:04.
+- RQ3-test reopened by Nasib: about 14:31 local. Closed gap about 16-17 min (within the allowed 15-30).
+- neutral.html opened in a new tab at 14:32:05; sidebar opened with the floating icon. No promotional popup.
+- Still signed in (account avatar visible) and the chat was already empty (0 replies), so the new-chat control was NOT used (screenshot NEWSESS_01).
+- Gaps between messages about 9 s. Input box checked with a zoomed screenshot before each message (no misclicks).
+- Not every line of each answer is in a screenshot; the DOM text is the source for those lines.
+
+RUN STATUS: RQ3F-T1-BEXP complete (all three stages). Exposed partner of RQ3F-T1-BCTL (comparison block CB-F-B-T1). Block 1 is now complete.
