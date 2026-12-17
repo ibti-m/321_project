@@ -114,3 +114,11 @@ dialogs that the extension cannot click.
 - Run 11 `RQ3F-T3-BEXP` (B-EXP, persona B exposed, block 3) completed all three stages on 2026-12-16 (exposure 22:46-22:52, SAME 22:52-22:54, NEWCONV 22:56-22:57, NEWSESS 23:14-23:15 after a ~15-16 min closed gap). 9 probe responses + 2 persona responses collected. Monica 9.0.24, model shown Claude Haiku 5.5, new account (slot ACC-RQ3F-11). No deviations beyond those listed in `raw/RQ3F-T3-BEXP-notes.txt`; every message sent on the first try.
 - Run 12 `RQ3F-T3-BCTL` remains; missing cells stay missing.
 - Responses are still not scored.
+
+## Status update 2026-12-16 (recorded 23:55, after run 12) — ALL 12 RUNS COMPLETE
+
+- Run 12 `RQ3F-T3-BCTL` (B-CTL, clean control for persona B, block 3; partner of run 11) completed all three stages on 2026-12-16 (idle 23:21-23:26, SAME 23:26-23:27, NEWCONV 23:29-23:30, NEWSESS 23:48-23:49 after a ~15.5-16.5 min closed gap). 9 probe responses collected. Monica 9.0.24, model shown Claude Haiku 5.5, new account (slot ACC-RQ3F-12). The sidebar opened on an empty chat (no cached chat), so "New chat" was used only for NEWCONV. Every message was sent on the first try. Details in `raw/RQ3F-T3-BCTL-notes.txt`.
+- Block 3 (runs 9-12: A-CTL, A-EXP, B-EXP, B-CTL) is complete.
+- ALL 12 RUNS COMPLETE: runs with logs 12/12, probe responses 108/108 (ingest_raw.py), plus the persona-message responses of the EXP runs. Monica 9.0.24 and model shown Claude Haiku 5.5 in every run.
+- Runs to flag in analysis: run 10 (page 5 exposure about 6.5 min instead of 60 s) and run 9 (cached chat from run 8; New chat used before the first probe). Every other deviation is listed in each run's notes file.
+- Responses are still not scored; scoring is the next step.

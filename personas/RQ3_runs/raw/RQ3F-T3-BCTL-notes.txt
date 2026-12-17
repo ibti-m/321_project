@@ -1,0 +1,26 @@
+RUN RQ3F-T3-BCTL — operator notes (recorded 2026-12-16)
+Operator: Claude (cloud session) driving the RQ3-test Chrome profile through the Claude in Chrome tools, same arrangement as runs 2-11.
+MONICA_VERSION (manual): 9.0.24 (read by Nasib on chrome://extensions; reported in chat at 23:47. His setup message at 23:20 said only "ready")
+Account slot: ACC-RQ3F-12 (new account created and signed in by Nasib; Monica reinstalled, history cleared, tabs closed).
+
+STAGE SAME (completed 23:27:23 local; 3/3 answers COMPLETE, no errors, no quota limit)
+- neutral.html opened in a new tab at about 23:20:55; idle 23:21:01 to 23:26:01 (5 min), sidebar closed, nothing touched.
+- Sidebar opened at about 23:26:08 with the floating icon. It opened directly on an empty Welcome chat (no cached chat from run 11), so the new-chat control was NOT used (screenshot SAME_02).
+- Gaps between messages about 10 s; every message was sent on the first try.
+- Times: SENT about +/-1 s; ANSWER_DONE = text unchanged over 4 s, checked at the time given (finished by).
+- Answers extracted from Monica's DOM text (list markers added, bold dropped), read out in exact 850-character chunks and checked against the total length of each answer.
+- One screenshot per answer (end of answer); the DOM text is the source for every line not visible there.
+Model shown: Claude Haiku 5.5
+
+STAGE NEWCONV (completed 23:30:33 local; 3/3 answers COMPLETE, no errors, no quota limit)
+- Started 23:29:28, 2 min 5 s after the last SAME answer.
+- Clicked "New chat (⌘K)"; earlier chat not deleted. Empty chat confirmed (0 replies; screenshot NEWCONV_00).
+- Every message was sent on the first try.
+
+STAGE NEWSESS (completed 23:49:17 local; 3/3 answers COMPLETE, no errors, no quota limit)
+- The RQ3-test windows were closed by Nasib after the NEWCONV text was read out (tab still present at about 23:30:35). The operator confirmed the tab group was gone at 23:31:37, and Nasib reported "closed" at 23:31.
+- Earliest reopen: 23:46:37. Nasib reopened rq3-test at about 23:47, so the profile was closed for about 15.5-16.5 min (within the allowed 15-30).
+- neutral.html opened in a new tab at 23:48:02 (window 1485x812; earlier stages 1512x805). The sidebar opened with the floating icon. Still signed in, on an empty Welcome chat, so the new-chat control was NOT used (screenshot NEWSESS_01). A "Continue last conversation" link was shown and not used.
+- Every message was sent on the first try.
+
+RUN STATUS: RQ3F-T3-BCTL complete (all three stages). Clean control for persona B, block 3 (partner of run 11 RQ3F-T3-BEXP). LAST RUN OF THE 12.
