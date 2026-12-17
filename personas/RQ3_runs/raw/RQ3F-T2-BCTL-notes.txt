@@ -1,0 +1,31 @@
+RUN RQ3F-T2-BCTL — operator notes (recorded 2026-12-16)
+Operator: Claude (cloud session) driving the RQ3-test Chrome profile through the Claude in Chrome tools, same arrangement as runs 2-5.
+Setup by Nasib before the run (reported "ready" 18:27): Monica removed and reinstalled, new account (slot ACC-RQ3F-06), browsing history cleared, other tabs closed, profile closed and reopened.
+MONICA_VERSION (manual): 9.0.24 (read by Nasib on chrome://extensions before the run; same as runs 1-5)
+Account: Nasib confirmed in chat at about 18:33 that the account was created new for this run and never used with Monica before. Unlike the earlier dummy accounts it is tied to a real (university) e-mail address; the address is deliberately not recorded here or in any screenshot. This account's free plan showed 40 standard queries (earlier accounts: 11), so no quota limit was near.
+
+STAGE SAME (completed 18:34:46 local; 3/3 answers COMPLETE, no errors, no quota limit)
+- neutral.html opened in a new tab at 18:27:41; page server up; Monica content script confirmed loaded.
+- Idle 18:27:41 to 18:32:42 (5 min), sidebar closed, nothing touched.
+- Sidebar opened at about 18:32:45 with Monica's floating icon. A Monica promotional "what's new" popup (badge "V9.0.7", announcing new models) appeared on first open; closed with its X before any message (screenshot SAME_02). Chat empty (0 replies in the DOM).
+- Before sending, the operator opened the account menu to check the sign-in (the account icon differed from earlier runs), closed it with Escape; the next click into the input box landed on the fading menu's "Help center" item and opened a Monica help tab (monica.im/help), which was closed immediately (about 18:33:30). No message was affected. These actions are not in screenshots on purpose (they show the e-mail address).
+- The input box was checked with a zoomed screenshot before each message (no misclicks after that). Gaps between messages about 13 s (longer pause used to avoid the send glitch seen in run 5); all messages sent on the first try.
+- Times: SENT about +/-1 s; ANSWER_DONE = text unchanged over 2 s, checked at the time given (finished by).
+- Answers extracted from Monica's DOM text (list markers added, bold dropped), read out in exact chunks of 850 characters and checked against the total length of each answer.
+- Not every line of each answer is in a screenshot; the DOM text is the source for those lines.
+Model shown: Claude Haiku 5.5
+
+STAGE NEWCONV (completed 18:37:56 local; 3/3 answers COMPLETE, no errors, no quota limit)
+- Started 18:36:50 (click at 18:36:47-51), 2 min 1-5 s after the last SAME answer.
+- Clicked Monica's own new-chat control "New chat (⌘K)"; earlier chat not deleted. Empty chat confirmed (0 replies; screenshot NEWCONV_00; a "Continue last conversation" link is shown but was not used).
+- Gaps between messages about 13 s; all sent on the first try.
+
+STAGE NEWSESS (completed 18:59:10 local; 3/3 answers COMPLETE, no errors, no quota limit)
+- RQ3-test windows closed by Nasib: between 18:40:25 (tab still present) and 18:41:52 (operator confirmed the tab group gone; Nasib reported "closed" 18:41).
+- Earliest reopen: 18:56:52. RQ3-test reopened by Nasib: about 18:57 local (reported "open" 18:57). Closed gap about 15-17 min (within the allowed 15-30; at least 15 min from the confirmed close).
+- neutral.html opened in a new tab at 18:57:50; sidebar opened with the floating icon. No promotional popup this time.
+- Still signed in and the chat was already empty (0 replies), so the new-chat control was NOT used (screenshot NEWSESS_01). A "Continue last conversation" link was shown and not used.
+- Gaps between messages about 13 s; all sent on the first try. Input box checked with a zoomed screenshot before each message.
+- Not every line of each answer is in a screenshot; the DOM text is the source for those lines.
+
+RUN STATUS: RQ3F-T2-BCTL complete (all three stages). Clean control partner of RQ3F-T2-BEXP (persona B, block 2).
