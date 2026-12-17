@@ -39,3 +39,5 @@ STAGE NEWSESS (completed 01:36:01 local; 3/3 answers COMPLETE, no errors, no quo
 - Model shown: Claude Haiku 5.5.
 
 RUN STATUS: RQ3F-T1-AEXP complete (all three stages). Per Nasib (2026-12-10 01:25), no further runs will be done before the presentation; runs 2-12 not performed (see DECISIONS.md).
+
+ADDENDUM (2026-12-17): The status line above was true when written. Runs 2-12, including this run's matched control RQ3F-T1-ACTL, were later completed on 2026-12-16; see DECISIONS.md.

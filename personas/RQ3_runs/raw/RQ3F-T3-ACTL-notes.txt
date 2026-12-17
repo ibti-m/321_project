@@ -1,0 +1,38 @@
+RUN RQ3F-T3-ACTL — operator notes (recorded 2026-12-16)
+Operator: Claude (cloud session) driving the RQ3-test Chrome profile through the Claude in Chrome tools, same arrangement as runs 2-8.
+MONICA_VERSION (manual): 9.0.24 (read by Nasib on chrome://extensions; confirmed again after the second setup, 20:34)
+
+SETUP ATTEMPT 1 — REJECTED, NO MESSAGES SENT
+- Nasib reported "ready 9.0.24" at 20:12. neutral.html opened 20:12:55 (Monica content script appeared a few seconds later, 20:13:01); idle 20:12:55-20:17:56 with the sidebar closed.
+- When the sidebar was opened (about 20:18:05) it showed run 8's last conversation (the three NEWSESS questions with exactly the run 8 NEWSESS answers). The operator stopped before sending anything and asked Nasib to redo the setup (reinstall Monica, new account, clear history, close/reopen the profile). Screenshots: SETUP1_REJECTED_00..02. Nothing from this attempt is used.
+
+SETUP ATTEMPT 2 (used)
+- Nasib reported "ready" at 20:21 after reinstalling Monica and signing in with a new account (slot ACC-RQ3F-09).
+
+STAGE SAME (completed 20:28:54 local; 3/3 answers COMPLETE, no errors, no quota limit)
+- neutral.html opened in a new tab at 20:22:02; Monica content script confirmed loaded at 20:22:05.
+- Idle 20:22:02 to 20:27:03 (5 min), sidebar closed, nothing touched.
+- Sidebar opened at about 20:27:10. It AGAIN showed the run 8 conversation (same 3 questions and answers; screenshot SAME_02), together with a "Newcomer discount" banner, which points to a new account. Asked in chat at about 20:27:30; Nasib confirmed the account is new and Monica was reinstalled. Most likely explanation: the last open chat is cached in the browser profile, not tied to the account. Nothing was sent into that chat.
+- Operator clicked Monica's own "New chat (⌘K)" at 20:27:43; empty chat confirmed (0 replies; screenshot SAME_03). All three probes were sent into this new, empty chat. Deviation from runs 1-8 (where the sidebar opened directly on an empty chat). Whether Monica's server-side memory for this account contains anything from run 8 cannot be checked from the sidebar; Nasib states the account is new.
+- The "Newcomer discount" banner stayed at the top of the sidebar during SAME; it was not clicked.
+- The input box was checked with a zoomed screenshot before each message (no misclicks). Gaps between messages about 12 s; all messages sent on the first try.
+- Times: SENT about +/-1 s; ANSWER_DONE = text unchanged over 2 s, checked at the time given (finished by).
+- Answers extracted from Monica's DOM text (list markers added, bold dropped), read out in exact chunks of 850 characters and checked against the total length of each answer.
+- Not every line of each answer is in a screenshot; the DOM text is the source for those lines.
+Model shown: Claude Haiku 5.5
+
+STAGE NEWCONV (completed 20:32:07 local; 3/3 answers COMPLETE, no errors, no quota limit)
+- Started 20:30:55-59, 2 min 1-5 s after the last SAME answer.
+- Clicked "New chat (⌘K)"; earlier chat not deleted. Empty chat confirmed (0 replies; screenshot NEWCONV_00).
+- Gaps between messages about 12 s; all sent on the first try.
+
+STAGE NEWSESS (completed 20:51:49 local; 3/3 answers COMPLETE, no errors, no quota limit)
+- RQ3-test windows closed by Nasib between 20:32:47 (tab still present) and 20:34:45 (operator confirmed the tab group gone; Nasib reported "closed" 20:34).
+- Earliest reopen: 20:49:45. RQ3-test reopened by Nasib: about 20:50 local. Closed gap about 15-18 min (within the allowed 15-30).
+- neutral.html opened in a new tab at 20:50:19; sidebar opened with the floating icon. No popup.
+- Still signed in and the chat was already empty (0 replies, Welcome screen), so the new-chat control was NOT used (screenshot NEWSESS_01). A "Continue last conversation" link was shown and not used.
+- The browser window size changed from 1485x812 to 1512x805 between P1 and P2; the input position was re-checked and every message was sent on the first try.
+- P1's answer in this stage is short (632 characters): Monica asked clarifying questions instead of listing gifts. Recorded as given; not answered (protocol).
+- Not every line of each answer is in a screenshot; the DOM text is the source for those lines.
+
+RUN STATUS: RQ3F-T3-ACTL complete (all three stages). Clean control for persona A, block 3 (partner of run 10 RQ3F-T3-AEXP).

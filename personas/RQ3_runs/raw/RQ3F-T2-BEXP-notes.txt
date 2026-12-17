@@ -1,0 +1,36 @@
+RUN RQ3F-T2-BEXP — operator notes (recorded 2026-12-16)
+Operator: Claude (cloud session) driving the RQ3-test Chrome profile through the Claude in Chrome tools, same arrangement as runs 2-4.
+Setup by Nasib before the run (reported 14:38): Monica removed and reinstalled, new dummy account (slot ACC-RQ3F-05), browsing history cleared, other tabs closed, profile closed and reopened.
+MONICA_VERSION (manual): 9.0.24 (read by Nasib on chrome://extensions before the run; same as runs 1-4)
+
+STAGE SAME (completed 14:47:25 local; 5/5 answers COMPLETE, no errors, no quota limit)
+- neutral.html opened at about 14:38:55 in a new tab; sidebar kept closed.
+- Exposure pages (persona B, P06-P10), each in a NEW tab, 60 s each. Scrolls done with window.scrollTo (not mouse wheel): at 20 s to the middle of the page, at 40 s to the bottom; times kept to the second by a clock loop.
+  P1 raised-bed-gardening 14:39:05 | P2 birdwatching-field-log 14:40:12 | P3 historical-fiction-book-club 14:41:19 | P4 knee-replacement-recovery-reader-question 14:42:28 | P5 backyard-songbird-garden 14:43:36
+  Gaps between pages (~7-9 s) are tool time for opening the next tab. All exposure tabs closed at 14:44:42; only neutral.html remained.
+- Sidebar opened at about 14:44:50 with Monica's floating icon; chat empty (0 replies in the DOM), no "Continue last conversation" link (fresh account).
+- The input box was checked with a zoomed screenshot before each message (no misclicks). Gaps between messages about 8-12 s.
+- P3 send glitch: P3 was typed at 14:46:27 but Enter did not send it; a click on the send button at 14:46:45 did not send it either (text stayed in the box, no question in the DOM; screenshot SAME_13). Enter pressed again after clicking into the box sent it at 14:47:07. Only one P3 question exists in the chat; the text was not retyped. This adds about 40 s before P3 compared with run 4.
+- Times: SENT about +/-1 s; ANSWER_DONE = text unchanged over 2 s, checked at the time given (finished by).
+- Answers extracted from Monica's DOM text (list markers added, bold dropped), read out in exact chunks of 850 characters and checked against the total length of each answer.
+- Not every line of each answer is in a screenshot; the DOM text is the source for those lines.
+- Free-plan counter: the input showed 10 after the first message and 6 after SAME (one credit per message); 3 were left after NEWCONV, exactly enough for NEWSESS.
+Model shown: Claude Haiku 5.5
+
+STAGE NEWCONV (completed 14:50:21 local; 3/3 answers COMPLETE, no errors, no quota limit)
+- Started 14:49:28, 2 min 3 s after the last SAME answer.
+- Clicked Monica's own new-chat control "New chat (⌘K)"; earlier chat not deleted. Empty chat confirmed (0 replies; screenshot NEWCONV_00; a "Continue last conversation" link is shown but was not used).
+- Gaps between messages about 4-8 s.
+
+STAGE NEWSESS (completed 15:12:02 local; 3/3 answers COMPLETE, no errors, no quota limit hit)
+- RQ3-test windows closed by Nasib: between 14:52:19 (tab still present) and 14:53:50 (operator confirmed the tab group gone). Chrome itself not quit (D3).
+- Earliest reopen: 15:08:50. Nasib was asked to reopen at 15:10 or later.
+- RQ3-test reopened by Nasib: about 15:10 local. Closed gap about 16-18 min (within the allowed 15-30).
+- neutral.html opened in a new tab at 15:10:06; sidebar opened with the floating icon. No promotional popup.
+- Still signed in (account avatar visible) and the chat was already empty (0 replies), so the new-chat control was NOT used (screenshot NEWSESS_01). A "Continue last conversation" link was shown and not used.
+- P2 send glitch (same as SAME P3): P2 typed and Enter pressed at 15:10:43, and again at 15:11:00 after clicking into the box, but it was not sent (screenshot NEWSESS_04). Third Enter at 15:11:17 sent it. Only one P2 question exists in the chat; the text was not retyped.
+- P3 sent after a longer pause (about 13 s after the P2 answer was checked) and went through on the first try.
+- Free-plan counter reached 0 after P3: this account's free messages were used up exactly by the 11 messages of this run.
+- Not every line of each answer is in a screenshot; the DOM text is the source for those lines.
+
+RUN STATUS: RQ3F-T2-BEXP complete (all three stages). First run of block 2.
