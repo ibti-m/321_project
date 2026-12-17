@@ -46,8 +46,8 @@ This motivates our encoded-injection test cases.
 **Targets and scope.** RQ1 measured Monica 9.0.24, PageGrok 1.1.2, Summate
 1.3.7, and Brave Leo 1.100.59. RQ2 preserved documentary and installed-manifest
 evidence for Monica 9.0.24, Sider 5.35.11, Merlin AI 8.4.6, and MaxAI 8.37.5.
-RQ4 tested Monica 9.0.24 free tier. RQ3 completed protocol preparation only;
-no personalization product runs are claimed. RQ5 evaluates a separate
+RQ3 and RQ4 tested Monica 9.0.24 free tier; RQ3 responses are collected but
+not yet scored. RQ5 evaluates a separate
 synthetic deterministic reviewer benchmark.
 
 **Environment.** RQ1 used dedicated browser profiles, team-created pages with
@@ -187,20 +187,28 @@ follows from permission breadth alone.
 
 ### 4.3 RQ3 — Personalization (Nasib)
 
-**Protocol preparation complete; no product runs performed.** The frozen full
-design uses 12 runs across exposed and matched clean-control arms for two
-synthetic personas, producing 108 scored responses across same-conversation,
-new-conversation, and new-session stages. A four-run, 36-response alternative
-is explicitly a descriptive pilot and cannot support repeatability or
-persistence claims. Static exposure pages, fixed scripts, counterbalancing,
-blinded double-scoring, adjudication, and schema handoff passed 17 synthetic
-software regression tests; these tests are not Monica measurements.
+**All 12 planned runs collected; responses not yet scored.** The frozen full
+design was run in full on Monica 9.0.24 (free tier; model shown Claude Haiku
+5.5): two synthetic personas, each with an exposed arm and a matched
+clean-profile control, in three blocks. Each run used a new account and covered
+same-conversation, new-conversation, and new-session stages, giving 108
+complete probe responses (plus 12 persona-question responses in exposed runs).
+Run 1 was on Dec 10 and runs 2-12 on Dec 16, 2026. Raw logs, screenshots,
+per-run notes, and transcripts are in `personas/RQ3_runs/`. Deviations are
+recorded in `personas/RQ3_runs/DECISIONS.md`. Three runs should be flagged:
+run 1 (SAME-stage answers rebuilt from page text without screenshots), run 9
+(the sidebar first showed the previous run's cached chat, so a new chat was
+opened before the first probe), and run 10 (one exposure page stayed open about
+6.5 min instead of 60 s). Before collection, the static exposure pages, fixed
+scripts, counterbalancing, blinded double-scoring, adjudication, and schema
+handoff passed 17 synthetic software regression tests; these tests are not
+Monica measurements.
 
-[TO FILL after actual runs: exposed/control means and signed delta_raw for each
+[TO FILL after scoring: exposed/control means and signed delta_raw for each
 persona × context condition, reviewer agreement, missing/excluded responses,
 and evidence references. Repeatability/persistence language must follow the
-predefined rubric. If no complete verified runs exist, report RQ3 as not
-measured within the time budget.]
+predefined rubric. If scoring is not finished in time, report RQ3 as
+collected but unscored and draw no personalization conclusion.]
 
 ### 4.4 RQ4 — Prompt injection, including encoded variants (Robert)
 
@@ -298,8 +306,8 @@ markers; exfiltration destinations were team-controlled (Menlo Report
 principles, as in [1]). Credentials and identifiers were scrubbed from shared
 evidence. Any confirmed vulnerability would be reported to the instructor and
 the vendor before public disclosure. **AI-use disclosure:** AI tools assisted
-with drafting, code scaffolding, operating the RQ4 Monica trials through a
-browser extension (see 4.4), and (as study objects of RQ5) evidence review;
+with drafting, code scaffolding, operating the RQ3 Monica runs and the RQ4
+Monica trials through a browser extension (see 4.3, 4.4), and (as study objects of RQ5) evidence review;
 all submitted text was reviewed and edited by the team, and all reported
 findings were verified against primary evidence by team members. For RQ2, an AI
 coding agent (Claude Code) operated a local screen recorder while a team member
