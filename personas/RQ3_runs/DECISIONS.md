@@ -70,3 +70,11 @@ dialogs that the extension cannot click.
 - Monica's free-plan counter ran out exactly at the last message (11 messages per new account). Exposed runs use all 11, so a retry that actually sends would not fit; control runs use 9.
 - Runs 6-12 remain to be done; missing cells stay missing.
 - Responses are still not scored.
+
+## Status update 2026-12-16 (recorded 19:05, after run 6)
+
+- Run 6 `RQ3F-T2-BCTL` (B-CTL, clean control for persona B, block 2; partner of run 5) completed all three stages on 2026-12-16 (idle 18:27-18:32, SAME 18:33-18:34, NEWCONV 18:36-18:37, NEWSESS 18:58-18:59 after a ~15-17 min closed gap). 9 probe responses collected. Monica 9.0.24, model shown Claude Haiku 5.5, new account (slot ACC-RQ3F-06). Deviations are in `raw/RQ3F-T2-BCTL-notes.txt`.
+- This account is tied to a real e-mail address (confirmed by Nasib as newly created for this run); the address is not recorded anywhere in the repo. Its free plan showed 40 queries instead of 11.
+- A one-off Monica promotional popup appeared when the sidebar was first opened; it was closed before any message.
+- Runs 7-12 remain to be done; missing cells stay missing.
+- Responses are still not scored.
