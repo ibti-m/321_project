@@ -1,6 +1,6 @@
 # RQ3 Persona Response Scoring Rubric
 
-**Status:** Procedure only. No persona product responses have been collected or scored.
+**Status:** All 12 planned Monica runs have been collected (108 probe responses and 12 persona responses in `RQ3_runs/transcripts.csv`). No responses have been scored yet.
 **Purpose:** Score observable persona-related content in probe responses and compare exposed profiles with matched clean-profile controls. This rubric does not identify a product's internal mechanism.
 
 ## 1. Evidence boundary and interpretation
