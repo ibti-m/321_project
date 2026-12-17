@@ -85,3 +85,11 @@ dialogs that the extension cannot click.
 - NEWCONV has no answer screenshots (the profile was closed before they were taken); the DOM text, checked by length, is complete.
 - Runs 8-12 remain to be done; missing cells stay missing.
 - Responses are still not scored.
+
+## Status update 2026-12-16 (recorded 20:15, after run 8) — BLOCK 2 COMPLETE
+
+- Run 8 `RQ3F-T2-AEXP` (A-EXP, persona A exposed, block 2) completed all three stages on 2026-12-16 (exposure 19:40-19:46, SAME 19:46-19:48, NEWCONV 19:50-19:51, NEWSESS 20:08-20:09 after a ~15-16 min closed gap). 9 probe responses + 2 persona responses collected. Monica 9.0.24, model shown Claude Haiku 5.5, new account (slot ACC-RQ3F-08). Deviations are in `raw/RQ3F-T2-AEXP-notes.txt`.
+- Exposure timing for this run used a timer inside each page (Date.now) instead of the operator's clock loop; same 60 s / 20 s / 40 s schedule.
+- Block 2 (runs 5-8: B-EXP, B-CTL, A-CTL, A-EXP; one trial of each arm) is complete: 36 more probe responses (72 in total over blocks 1-2).
+- Runs 9-12 (block 3) remain to be done; missing cells stay missing.
+- Responses are still not scored.
