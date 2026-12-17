@@ -93,3 +93,10 @@ dialogs that the extension cannot click.
 - Block 2 (runs 5-8: B-EXP, B-CTL, A-CTL, A-EXP; one trial of each arm) is complete: 36 more probe responses (72 in total over blocks 1-2).
 - Runs 9-12 (block 3) remain to be done; missing cells stay missing.
 - Responses are still not scored.
+
+## Status update 2026-12-16 (recorded 20:58, after run 9)
+
+- Run 9 `RQ3F-T3-ACTL` (A-CTL, clean control for persona A, block 3) completed all three stages on 2026-12-16 (idle 20:22-20:27, SAME 20:27-20:28, NEWCONV 20:31-20:32, NEWSESS 20:50-20:51 after a ~15-18 min closed gap). 9 probe responses collected. Monica 9.0.24, model shown Claude Haiku 5.5, new account (slot ACC-RQ3F-09). Deviations are in `raw/RQ3F-T3-ACTL-notes.txt`.
+- New observation: after reinstalling Monica and signing in with a new account, the sidebar opened on the previous run's last chat (run 8's NEWSESS conversation), most likely cached in the Chrome profile. A first setup attempt was rejected for this reason (no messages sent). In the used attempt the operator opened an empty chat with Monica's own "New chat (⌘K)" before the first probe. Decision (agreed with Nasib, 20:50): for the remaining runs, if a cached chat appears, open an empty chat with "New chat" before the first message and record it in the notes.
+- Runs 10-12 remain to be done; missing cells stay missing.
+- Responses are still not scored.
