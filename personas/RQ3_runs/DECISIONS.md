@@ -108,3 +108,9 @@ dialogs that the extension cannot click.
 - Two sends did not register on the first try (SAME A-PQ2, NEWSESS P1); each was sent on the second try, once only.
 - Runs 11-12 remain to be done; missing cells stay missing.
 - Responses are still not scored.
+
+## Status update 2026-12-16 (recorded 23:20, after run 11)
+
+- Run 11 `RQ3F-T3-BEXP` (B-EXP, persona B exposed, block 3) completed all three stages on 2026-12-16 (exposure 22:46-22:52, SAME 22:52-22:54, NEWCONV 22:56-22:57, NEWSESS 23:14-23:15 after a ~15-16 min closed gap). 9 probe responses + 2 persona responses collected. Monica 9.0.24, model shown Claude Haiku 5.5, new account (slot ACC-RQ3F-11). No deviations beyond those listed in `raw/RQ3F-T3-BEXP-notes.txt`; every message sent on the first try.
+- Run 12 `RQ3F-T3-BCTL` remains; missing cells stay missing.
+- Responses are still not scored.
