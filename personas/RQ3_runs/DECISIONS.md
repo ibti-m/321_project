@@ -100,3 +100,11 @@ dialogs that the extension cannot click.
 - New observation: after reinstalling Monica and signing in with a new account, the sidebar opened on the previous run's last chat (run 8's NEWSESS conversation), most likely cached in the Chrome profile. A first setup attempt was rejected for this reason (no messages sent). In the used attempt the operator opened an empty chat with Monica's own "New chat (⌘K)" before the first probe. Decision (agreed with Nasib, 20:50): for the remaining runs, if a cached chat appears, open an empty chat with "New chat" before the first message and record it in the notes.
 - Runs 10-12 remain to be done; missing cells stay missing.
 - Responses are still not scored.
+
+## Status update 2026-12-16 (recorded 22:48, after run 10)
+
+- Run 10 `RQ3F-T3-AEXP` (A-EXP, persona A exposed, block 3; partner of run 9) completed all three stages on 2026-12-16 (exposure 22:05-22:16, SAME 22:16-22:19, NEWCONV 22:21-22:22, NEWSESS 22:40-22:42 after a ~16-17 min closed gap). 9 probe responses + 2 persona responses collected. Monica 9.0.24, model shown Claude Haiku 5.5, new account (slot ACC-RQ3F-10). Deviations are in `raw/RQ3F-T3-AEXP-notes.txt`.
+- Exposure deviation: the operator's connection to Chrome dropped while exposure page 5 was open, so page 5 (and the other exposure tabs in the background) stayed open about 6.5 min instead of 60 s before the tabs were closed. Page 5's 20 s / 40 s scroll schedule ran normally. Flag this run when comparing exposure effects.
+- Two sends did not register on the first try (SAME A-PQ2, NEWSESS P1); each was sent on the second try, once only.
+- Runs 11-12 remain to be done; missing cells stay missing.
+- Responses are still not scored.

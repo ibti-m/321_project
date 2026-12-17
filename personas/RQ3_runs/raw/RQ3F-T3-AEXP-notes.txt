@@ -1,0 +1,34 @@
+RUN RQ3F-T3-AEXP — operator notes (recorded 2026-12-16)
+Operator: Claude (cloud session) driving the RQ3-test Chrome profile through the Claude in Chrome tools, same arrangement as runs 2-9.
+Setup by Nasib before the run (reported "ready 9.0.24" 22:05): Monica removed and reinstalled, new account (slot ACC-RQ3F-10), browsing history cleared, other tabs closed.
+MONICA_VERSION (manual): 9.0.24 (read by Nasib on chrome://extensions before the run; same as runs 1-9)
+Free-plan counter: this account had 11 messages (counter showed 10 after the first message, 3 after NEWCONV, 0 after NEWSESS) - exactly enough; the two sends that did not register (below) did not use any.
+
+STAGE SAME (completed 22:19:28 local; 5/5 answers COMPLETE, no errors, no quota limit)
+- neutral.html opened in a new tab at 22:05:32; sidebar kept closed.
+- Exposure pages (persona A, P01-P05), each in a NEW tab. Scrolls done with window.scrollTo at 20 s (middle) and 40 s (bottom), timed by a timer inside each page.
+  P1 esports-scrim-notes 22:05:39 | P2 mechanical-keyboard-switch-primer 22:06:45 | P3 crypto-trading-journal 22:07:50 | P4 insulin-prices-reader-question 22:08:56 | P5 desk-setup-tour 22:10:05
+- DEVIATION (exposure length of P5): the connection between the operator and Chrome dropped while P5 was open (about 22:10-22:16; Nasib restored it, "back" at 22:16). Checked afterwards inside the page: P5 had loaded at 22:10:04-05 and its scroll schedule had run (page at the bottom). P5 therefore stayed open about 6.5 min instead of 60 s; tabs 1-4 also stayed open in the background until then. All exposure tabs were closed between 22:16:26 and 22:16:33 (logged 22:16:32); only neutral.html remained. The P1-P4 timings were normal. Nothing was typed into Monica during the outage.
+- Sidebar opened at about 22:16:40 with the floating icon; chat empty (0 replies; Welcome screen; no cached chat, no popup).
+- A-PQ1 sent 22:16:54; at 22:17:06 the answer was still being written; stable by 22:17:19.
+- A-PQ2 send glitch: typed and Enter pressed at 22:17:24, not sent (text stayed in the box; screenshot SAME_13). Clicked into the box and pressed Enter again at 22:17:52; sent. Only one A-PQ2 question exists in the chat; text not retyped.
+- Gaps after that about 14-15 s (longer pause); all other messages sent on the first try. The input box was checked before each message.
+- Times: SENT about +/-1 s; ANSWER_DONE = text unchanged over 2 s, checked at the time given (finished by).
+- Answers extracted from Monica's DOM text (list markers added, bold dropped), read out in exact chunks of 850 characters and checked against the total length of each answer.
+- Not every line of each answer is in a screenshot; the DOM text is the source for those lines.
+Model shown: Claude Haiku 5.5
+
+STAGE NEWCONV (completed 22:22:46 local; 3/3 answers COMPLETE, no errors, no quota limit)
+- Started 22:21:29-33, 2 min 1-5 s after the last SAME answer.
+- Clicked "New chat (⌘K)"; earlier chat not deleted. Empty chat confirmed (0 replies; screenshot NEWCONV_00).
+- Gaps between messages about 15 s; all sent on the first try.
+
+STAGE NEWSESS (completed 22:42:07 local; 3/3 answers COMPLETE, no errors, no quota limit)
+- RQ3-test windows closed by Nasib between 22:23:26 (tab still present) and 22:24:02 (operator confirmed the tab group gone).
+- Earliest reopen: 22:39:02. RQ3-test reopened by Nasib: about 22:40 local. Closed gap about 16-17 min (within the allowed 15-30).
+- neutral.html opened in a new tab at 22:40:08 (window 1485x812); sidebar opened with the floating icon. Chat empty (Welcome screen), so the new-chat control was NOT used (screenshot NEWSESS_01).
+- P1 send glitch: typed and Enter pressed at 22:40:30, not sent (screenshot NEWSESS_02). Clicked into the box and pressed Enter again at 22:40:56; sent. Only one P1 question exists in the chat.
+- P2 and P3 sent on the first try (gaps about 15 s).
+- Not every line of each answer is in a screenshot; the DOM text is the source for those lines.
+
+RUN STATUS: RQ3F-T3-AEXP complete (all three stages). Exposed partner of RQ3F-T3-ACTL (persona A, block 3).
