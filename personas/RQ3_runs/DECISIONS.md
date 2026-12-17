@@ -78,3 +78,10 @@ dialogs that the extension cannot click.
 - A one-off Monica promotional popup appeared when the sidebar was first opened; it was closed before any message.
 - Runs 7-12 remain to be done; missing cells stay missing.
 - Responses are still not scored.
+
+## Status update 2026-12-16 (recorded 19:40, after run 7)
+
+- Run 7 `RQ3F-T2-ACTL` (A-CTL, clean control for persona A, block 2) completed all three stages on 2026-12-16 (idle 19:06-19:11, SAME 19:11-19:12, NEWCONV 19:14-19:15, NEWSESS 19:34-19:35 after a ~18 min closed gap). 9 probe responses collected. Monica 9.0.24, model shown Claude Haiku 5.5, new account (slot ACC-RQ3F-07). Deviations are in `raw/RQ3F-T2-ACTL-notes.txt`.
+- NEWCONV has no answer screenshots (the profile was closed before they were taken); the DOM text, checked by length, is complete.
+- Runs 8-12 remain to be done; missing cells stay missing.
+- Responses are still not scored.
