@@ -11,10 +11,10 @@ This checklist tracks whether each member’s main practical work is complete. P
 - [x] Ibtihal Mossa — Test setup and records
 - [x] Ray Ntukanyagwe — Traffic analysis (RQ1)
 - [x] Adriana Atijas — Permissions and policies (RQ2)
-- [x] Nasib Guma — Personalization (RQ3): all 12 planned runs complete (exposed arms and matched controls); independent double-scoring outstanding
+- [ ] Nasib Guma — Personalization (RQ3): all 12 planned runs complete (exposed arms and matched controls); independent double-scoring outstanding
 - [x] Robert Craciunescu — Prompt injection (RQ4)
 - [x] **Arley Ndaribike — AI-assisted auditing (RQ5)**
-- [x] Harjot Minhas — Verification and final report
+- [ ] Harjot Minhas — Verification and final report
 
 ### Roles and contributions
 
@@ -58,9 +58,38 @@ RQ3 now contains all 12 planned Monica runs: personas A and B, each with an expo
 5. **Evaluation** on a labeled set, with **dev cases separated from eval cases** (thresholds were tuned on dev only).
 6. **Safety**: reviewers only read saved evidence; nothing in the evidence is executed. A fully offline rule-based mode exists so the pipeline works with no LLM access; an LLM adapter can be plugged in per-reviewer later.
 
-## Run it
+## Run RQ5
 
-From the repository root:
+From the repository root, using Python 3.10 or later:
 
 ```bash
 python -m swarmaudit run
+python check_results.py
+```
+
+No network, API key, or third-party package is required. The first command writes `results/findings_specialists.json`, `results/findings_generalist.json`, and `results/metrics.json`. The second writes `results/diagnostics.json`.
+
+### Verified RQ5 results
+
+| Approach | Issues found | False alarms | Reviewer calls |
+|---|---:|---:|---:|
+| Specialists | 25/25 | 0/25 | 250 |
+| Generalist | 19/25 | 0/25 | 50 |
+| Routed specialist with supplied category | 25/25 | 0/25 | 50 |
+
+The follow-up diagnostics found only 20 distinct evidence objects across the 50 evaluation cases, with 34 evaluation rows matching development evidence after bookkeeping fields and labels were ignored. Across seeds 1000–1999, mean generalist recall was 73.69% (range 60%–96%). Routed and full specialist decisions matched for every tested seed.
+
+These are deterministic synthetic-rule results, not live LLM measurements. The original specialist comparison changes both rules and call count; known-category routing saves calls but real unlabeled routing is untested. Repeated evidence and seed sensitivity limit generalization. See `RQ5_REPRODUCIBILITY.md` for the full methodology, limitations, and reproduction instructions.
+
+## Remaining work
+
+- [ ] Nasib and a second independent scorer: complete blinded RQ3 scoring and adjudication before drawing personalization conclusions.
+- [ ] Adriana and a second reviewer: complete the independent RQ2 documentary review.
+- [ ] Harjot and the team: complete final verification and remove any remaining unsupported claims.
+- [ ] Repository owner: confirm that sensitive history and test-account material have been reviewed before treating the public repository as cleaned.
+
+## Academic integrity
+
+AI tools assisted with drafting, code scaffolding, evidence analysis, supplementary RQ5 diagnostics, and operation of the RQ4 Monica trials through Claude in Chrome. These uses are disclosed in the final report.
+
+The RQ5 benchmark uses deterministic rule-based reviewers rather than claiming to measure real LLM reviewers. RQ4 transcripts were transcribed from screenshots because Monica’s panel was not available through the accessibility tree. Robert’s original RQ4 observations and classifications are preserved alongside Arley’s independent reviewer dispositions and disagreements. Final findings must be verified against primary evidence by team members. No real user data was intentionally collected; synthetic accounts and markers were used for testing.

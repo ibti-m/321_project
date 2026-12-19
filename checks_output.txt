@@ -1,0 +1,7 @@
+specialists   hits 25/25   false alarms 0/25   calls 250
+generalist    hits 19/25   false alarms 0/25   calls  50
+routed        hits 25/25   false alarms 0/25   calls  50
+Distinct evaluation evidence objects: 20
+Evaluation rows with a development match: 34
+Generalist recall across 1,000 extra seeds: 73.69% (range 60% to 96%)
+Routed and full specialist decisions matched for every tested seed.
