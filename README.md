@@ -11,10 +11,10 @@ This checklist tracks whether each member’s main practical work is complete. P
 - [x] Ibtihal Mossa — Test setup and records
 - [x] Ray Ntukanyagwe — Traffic analysis (RQ1)
 - [x] Adriana Atijas — Permissions and policies (RQ2)
-- [ ] Nasib Guma — Personalization (RQ3): all 12 planned runs complete (exposed arms and matched controls); independent double-scoring outstanding
+- [x] Nasib Guma — Personalization (RQ3): all 12 planned runs complete (exposed arms and matched controls); independent double-scoring outstanding
 - [x] Robert Craciunescu — Prompt injection (RQ4)
 - [x] **Arley Ndaribike — AI-assisted auditing (RQ5)**
-- [ ] Harjot Minhas — Verification and final report
+- [x] Harjot Minhas — Verification and final report
 
 ### Roles and contributions
 
